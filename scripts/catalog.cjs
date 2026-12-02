@@ -23,8 +23,8 @@ for(const file of fs.readdirSync(dir).filter(f=>f.endsWith('.json')).sort()){
 }
 assert(builds.length);
 fs.writeFileSync('src/catalog.js','const catalog = '+JSON.stringify(builds,null,2)+';\n');
-// Árvore de habilidades e Paragon gerados pelo importador: um arquivo por build e idioma.
-for(const [kind,name] of [['skilltree','SKILLTREES'],['paragon','PARAGONS']]){
+// Árvore de habilidades, Paragon e planos de guerra gerados pelo importador: um arquivo por build e idioma.
+for(const [kind,name] of [['skilltree','SKILLTREES'],['paragon','PARAGONS'],['warplans','WARPLANS']]){
   const dir='data/generated/'+kind, all={};
   if(fs.existsSync(dir))for(const f of fs.readdirSync(dir).filter(f=>f.endsWith('.json')).sort())all[f.replace(/\.json$/,'').replace('.','|')]=JSON.parse(fs.readFileSync(path.join(dir,f)));
   fs.writeFileSync('src/'+kind+'-data.js','// Gerado por scripts/catalog.cjs a partir de data/generated/'+kind+'. Não editar.\nconst '+name+'='+JSON.stringify(all)+';\n');

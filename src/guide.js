@@ -17,6 +17,7 @@ function guidePage(page,ctx){
  const source=button('url','Consultar guia de leveling ↗','action',levelingGuide);
  if(page==='Árvore de habilidades')return skillTreePage(progress,ctx);
  if(page==='Paragon')return paragonPage(progress,ctx.variant.name,ctx.build.id);
+ if(page==='Planos de guerra')return warPlansPage(progress,ctx);
  if(page==='Mapa do mundo')return '<h2>Mapa de Santuário</h2><section class="card"><h3 data-clock>'+bossTime()+'</h3><p>Previsão do calendário · World Boss</p>'+button('worldmap','Abrir mapa do mundo','primary action')+'</section>';
  if(page==='Planejador')return '<h2>Planejador</h2><p class="muted">Escolha o próximo objetivo para acompanhar durante a partida.</p>'+items.filter(i=>!done(i.id)).map(i=>'<div class="card line"><span>'+esc(i.slot)+' · '+esc(i.name)+'</span>'+button('pin',progress.pin===i.id?'◆ Fixado':'◇ Fixar','action',i.id)+'</div>').join('')+(items.every(i=>done(i.id))?'Build concluída.':'');
  if(page==='Aspectos')return '<h2>Aspectos da build</h2>'+items.filter(i=>i.group==='Equipamentos').map(i=>'<section class="card"><h3>'+esc(i.name)+'</h3><p>'+esc(i.slot)+' · '+esc(i.origin||'Origem a confirmar')+'</p>'+check('aspect/'+i.id,'Aspecto obtido')+'</section>').join('');

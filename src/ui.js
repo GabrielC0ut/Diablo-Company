@@ -45,6 +45,8 @@ const NAV=[
  ['Paragon','Paragon','paragon'],['Talismãs','Talismãs','star'],['Guia','Guia da build','book'],['Mapa do mundo','Mapa do mundo','map']
 ];
 const WIDE=['Paragon','Árvore de habilidades','Mapa do mundo','Catálogo','Configurações','Guia'];
+NAV.splice(NAV.findIndex(n=>n[0]==='Paragon')+1,0,['Planos de guerra','Planos de guerra','warplans']);
+WIDE.push('Planos de guerra');
 function frame(i,cls=''){return '<span class="frame '+cls+'"><img src="'+esc(i.image)+'" alt=""></span>';}
 function sidebar(){
  const nav=NAV.map(([id,label,icon])=>button('page',ico(icon)+'<span>'+label+'</span>','nav'+(page===id?' active':''),id)).join('');
@@ -138,6 +140,7 @@ root.onclick=e=>{
  const a=btn.dataset.action,v=btn.dataset.value,{progress,done}=context();
  if(/^st(node|var|zoom)$/.test(a)&&!skillTreeAction(a,v))return;
  if(a.startsWith('pg')){if(paragonAction(a,v))show();return;}
+ if(/^wp(node|variant|tree|zoom)$/.test(a)){if(warPlansAction(a,v))show();return;}
  if(a==='guidecheck'){progress.guideChecks??=[];progress.guideChecks=progress.guideChecks.includes(v)?progress.guideChecks.filter(k=>k!==v):[...progress.guideChecks,v];save();}
  if(a==='select')selected=v;
  if(a==='guidetab')guideTab=v;

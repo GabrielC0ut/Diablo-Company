@@ -176,7 +176,13 @@ const UI_EN = {
 "Glyph leveling priority": "Glyph leveling priority",
 "Prioridade de glifos": "Glyph priority",
 "Requisito (comprado no raio):": "Requirement (purchased in radius):",
-"mais": "more"
+"mais": "more",
+"Planos de guerra ainda não importados para esta build.": "War plans not imported for this build yet.",
+"Escolha a atividade nos ícones acima. Passe o mouse num nó para ver o efeito. Clique para selecionar e marcar como feito. Duplo clique marca direto.": "Pick an activity from the icons above. Hover a node to see its effect. Click to select and mark it as done. Double-click marks directly.",
+"Nós escolhidos": "Chosen nodes",
+"Nenhum ponto nesta árvore.": "No points in this tree.",
+"Feitos": "Done",
+"Escolhido nesta variante": "Chosen in this variant"
 };
 const UI_EN_RULES = [
   [/^(\d+) de (\d+) concluídos$/, "$1 of $2 done"],
@@ -199,5 +205,8 @@ const UI_EN_RULES = [
   [/^Raio (\d+)$/, "Radius $1"],
   [/^Requisito: (.+)$/, "Requires: $1"],
   [/^Rank (.+)$/, "Rank $1"],
-  [/^(.+) · ✓ Concluído$/, "$1 \u00b7 \u2713 Done"]
+  [/^(.+) · ✓ Concluído$/, "$1 \u00b7 \u2713 Done"],
+  [/^(.+) · ✓ Feito$/, "$1 \u00b7 \u2713 Done"],
+  [/^Marcar como feito (.+)$/, "Mark as done $1"],
+  [/^Desmarcar (.+)$/, "Unmark $1"]
 ];

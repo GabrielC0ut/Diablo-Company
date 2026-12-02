@@ -7,7 +7,7 @@
 //
 // Lê o perfil do planner embutido na página (window.__remixContext → plannerProfile), cruza com os
 // dados do jogo do Maxroll (data.min.json, data.enus.json, data.ptbr.json), baixa ícones e retrato,
-// gera data/seasons/<id>.json e os dados de árvore/Paragon em data/generated/.
+// gera data/seasons/<id>.json e os dados de árvore/Paragon/planos de guerra em data/generated/.
 // As notas do guia (texto do autor) usam a memória de tradução data/translations/pt.json; o que
 // faltar é listado em data/translations/pendente-pt.json.
 const fs = require('node:fs');
@@ -19,7 +19,7 @@ const ROOT = path.join(__dirname, '..');
 process.chdir(ROOT);
 const CACHE = '.cache/maxroll', ICON_DIR = 'assets/maxroll', CDN = 'https://assets-ng.maxroll.gg/d4-tools';
 const REGISTRY = 'data/builds.json', TM = 'data/translations/pt.json', PENDING = 'data/translations/pendente-pt.json';
-for (const d of [CACHE, ICON_DIR, 'assets/portraits', 'data/translations', 'data/generated/skilltree', 'data/generated/paragon']) fs.mkdirSync(d, { recursive: true });
+for (const d of [CACHE, ICON_DIR, 'assets/portraits', 'data/translations', 'data/generated/skilltree', 'data/generated/paragon', 'data/generated/warplans', 'assets/warplans']) fs.mkdirSync(d, { recursive: true });
 
 const args = process.argv.slice(2);
 const opt = (name, def) => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : def; };
@@ -221,6 +221,11 @@ async function importBuild(entry, D, T) {
     execFileSync(process.execPath, ['scripts/extract-paragon.cjs', '--profile', prof, '--data', path.join(CACHE, 'data.min.json'), '--enus', text,
       '--out', 'data/generated/paragon/' + buildId + '.' + L + '.json', '--guide', url, '--profiles', variants.map(v => v.name).join(',')], { stdio: ['ignore', 'ignore', 'inherit'] });
   }
+  // planos de guerra, por idioma (rodado de novo depois de baixar ícones novos, para a lista missingIcons ficar certa)
+  const warPlans = () => { for (const L of ['en', 'pt']) execFileSync(process.execPath, ['scripts/extract-warplans.cjs', '--profile', prof, '--data', path.join(CACHE, 'data.min.json'),
+    '--text', path.join(CACHE, L === 'pt' ? 'data.ptbr.json' : 'data.enus.json'), '--lang', L, '--out', 'data/generated/warplans/' + buildId + '.' + L + '.json',
+    '--guide', url, '--profiles', variants.map(v => v.name).join(',')], { stdio: ['ignore', 'ignore', 'ignore'] }); };
+  warPlans();
   // ícones da árvore que ainda não existem em assets/skills
   const st = JSON.parse(fs.readFileSync('data/generated/skilltree/' + buildId + '.en.json'));
   const pg = JSON.parse(fs.readFileSync('data/generated/paragon/' + buildId + '.en.json'));
@@ -231,6 +236,12 @@ async function importBuild(entry, D, T) {
       try { fs.writeFileSync(f, await get(CDN + '/images/webp/' + path.basename(f), 'buffer')); } catch { console.warn('Ícone da árvore indisponível', f); }
     }
   }
+  const wp = JSON.parse(fs.readFileSync('data/generated/warplans/' + buildId + '.en.json'));
+  let wpNew = 0;
+  for (const f of wp.missingIcons || []) {
+    try { fs.writeFileSync(f, await get(CDN + '/images/webp/' + path.basename(f), 'buffer')); wpNew++; } catch { console.warn('Ícone dos planos de guerra indisponível', f); }
+  }
+  if (wpNew) warPlans();
   console.log('✓', build.name, '(' + planner.class + ') →', variants.map(v => v.name + ' ' + v.items.length).join(', '));
   return { id: buildId, url, name: entry.name, nameEn: entry.nameEn, hero: entry.hero, portrait: entry.portrait };
 }

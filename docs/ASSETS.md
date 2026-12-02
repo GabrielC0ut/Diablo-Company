@@ -47,3 +47,15 @@ Limites conhecidos:
 - O bônus do glifo sobre nós normais/mágicos no raio não é somado nos textos dos nós (o Maxroll mostra, por ex., "+12 Strength" em vez de "+5").
 - Os rótulos "Str/Int/Will/Dex" de cada quadro no Maxroll são fixos por quadro e não foram reproduzidos.
 - A antiga fonte d4guides (src/boards.js) foi removida. Os ícones antigos em assets/nodes continuam no repositório, sem uso pela página Paragon.
+
+## Planos de guerra (War Plans, estilo do planner Maxroll)
+
+Coletado em 02/12/2026 das seções "War Plans" de https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide e https://maxroll.gg/d4/build-guides/doom-warlock-guide (Season 16).
+
+- **Build:** `profiles[].warPlans` do perfil do planner (um vetor por árvore, na ordem de `warPlans` de data.min.json; id repetido = rank) e `widgetNotes.warPlans` (notas, já no catálogo).
+- **Dados do jogo:** data.min.json (`warPlans`: árvore, ícone da aba e da raiz; `skillTrees.Warplans_*`: nós, posições, conexões, `group` = nó de escolha em losango; `skillTreeRewards`; `skills[poder].icons[0]` e `tags`) e data.enus.json / data.ptbr.json (`warPlans[i].name`, `skills[poder]` com `sLevel` = rank, `skillTags`).
+- **Geração:** `node scripts/extract-warplans.cjs --profile <perfil> --data data.min.json --text data.enus.json|data.ptbr.json --lang en|pt --out data/generated/warplans/<build>.<lang>.json`. O importador chama nas duas línguas e baixa os ícones; `npm test` agrupa em src/warplans-data.js (global WARPLANS).
+- **Imagens:** ícones em assets/warplans/<id>.webp ← https://assets-ng.maxroll.gg/d4-tools/images/webp/<id>.webp (o 1893504006, "Rune Rewards", dá 404 também no Maxroll: o nó fica sem ícone, listado em `missingIcons`). Molduras: assets/skilltree/frames.webp (regras `.d4t-node-war`, `-war-choice`, `-root`, `-joint` de embed.css). Linha: assets/warplans/line.webp ← data URI da regra `.d4t-TreeGraph .d4t-line` de https://assets-ng.maxroll.gg/d4-tools/static/css/embed.css . A máscara em losango do ícone de escolha (mask-image do sprite) virou clip-path medido no sprite, porque mask-image é bloqueada por CORS em file://.
+- **Validação:** nós, ranks, ícones, nós acesos e linhas acesas conferidos com o DOM do embed renderizado (variante Endgame, 9 árvores, duas builds): 0 diferenças. Capturas: docs/reference/maxroll-warplans-*.png e docs/reference/app-warplans-*.png.
+- **Marcação:** `progress.guideChecks` recebe `wp/<build>/<árvore>:<id do nó>` (o id do nó se repete entre árvores).
+- **Limites:** o texto dos nós com `{icon:…}` perde o ícone inline (ex.: "Ancestral Collection of Chaos ✸"); cores de raridade ({c_legendary}) não são mantidas no tooltip; o painel de palavra-chave do Maxroll aparece como bloco extra no tooltip.
