@@ -1,5 +1,12 @@
 # Sanctuary Companion
 
+**[⬇️ Baixar o instalador para Windows](https://github.com/GabrielC0ut/Diablo-Company/releases/latest/download/Sanctuary-Companion-Setup.exe)** · [todas as versões](https://github.com/GabrielC0ut/Diablo-Company/releases)
+
+Guia de builds de Diablo IV em overlay, em **português ou inglês** (Configurações → Idioma).
+Builds incluídas: **Bárbaro Redemoinho** (Starter, Midgame, Endgame, Push, Speedfarm) e **Bruxo Condenação** (Starter, Midgame, Endgame), importadas do Maxroll.
+
+> O instalador não é assinado: o Windows pode mostrar o aviso do SmartScreen. Clique em "Mais informações" → "Executar assim mesmo". O app se atualiza sozinho pelas releases deste repositório.
+
 Projeto em desenvolvimento. Consulte [o estado do projeto](docs/ESTADO-DO-PROJETO.md) para as correções visuais em andamento e os requisitos ainda pendentes. A [referência aprovada](docs/reference/mockup-aprovado.png) orienta a interface.
 
 Guia visual de Diablo IV para Windows x64. Escolha uma build em Minhas builds e um personagem no menu lateral. Selecione uma peça, runa ou habilidade para ver seu objetivo. Marque a conclusão no painel direito. Fixe um objetivo ou deixe o painel compacto mostrar a primeira pendência.
@@ -28,3 +35,9 @@ A compilação inicial é sem assinatura. Antes de distribuir amplamente, confer
 
 ## Interface 0.2.1
 O Paragon reproduz a seção Paragon do guia Maxroll: quadros ligados, rotação, glifos e caminho alocado das variantes Starter, Midgame, Endgame, Push e Speedfarm, com arrastar, zoom e marcação de nós e quadros (dados do planner Maxroll; ver docs/ASSETS.md). A árvore exibe os ramos da rota de leveling com ícones e níveis. Mapa do mundo abre a cartografia interativa online de Santuário em janela separada dentro do app. Fonte da árvore: https://d4guides.gg/pt-br/build/barbaro-redemoinho-leveling .
+
+## Idioma
+Em Configurações, escolha Português (Brasil) ou English. Itens, aspectos, habilidades, árvore e Paragon usam os textos oficiais do jogo nos dois idiomas (dados do Maxroll). As notas do guia são do autor no Maxroll (em inglês) e têm tradução própria em data/translations/pt.json.
+
+## Adicionar builds
+Veja docs/IMPORTAR-BUILD.md. Resumo: `npm run import -- <link do guia no Maxroll> --id <id> --name "<Nome>" --nameEn "<Name>" --hero "<Classe>"`. Sem argumentos, `npm run import` atualiza todas as builds de data/builds.json.

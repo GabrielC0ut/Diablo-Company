@@ -1,0 +1,17 @@
+[
+  {
+    "id": "barbaro-redemoinho",
+    "url": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
+    "name": "Redemoinho",
+    "nameEn": "Whirlwind",
+    "hero": "Bárbaro",
+    "portrait": "assets/barbarian.webp"
+  },
+  {
+    "id": "bruxo-ruina",
+    "url": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
+    "name": "Condenação",
+    "nameEn": "Doom",
+    "hero": "Bruxo"
+  }
+]

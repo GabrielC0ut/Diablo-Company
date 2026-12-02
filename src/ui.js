@@ -93,13 +93,13 @@ function details(ctx){
  const source=item.source?card('link','gold','Fonte confirmada','<p>Abrir a página de referência deste item.</p>','url',item.source):card('question','muted','Fonte a confirmar','<p>A fonte exata '+(equip?'deste aspecto':'deste item')+' ainda não foi confirmada.</p>','','',false);
  const pinned=progress.pin===item.id;
  return '<aside class="detail"><div class="dhead">'+frame(item,'big')+'<div class="dtitle"><h2>'+esc(item.group==='Runas'?item.name:item.slot)+'</h2><p>'+esc(equip?item.base:item.group==='Runas'?'Runa':item.name)+'</p></div>'+badge(item,s).replace('class="status','class="status pill')+'</div>'+
-  card('checkcircle','ok',equip?'Sua peça':'Seu progresso','<p>'+esc(item.base)+(equip?' · '+esc(/Único|Mítico/.test(item.base)||/^aspecto/i.test(item.name)?item.name:'Aspecto '+item.name):'')+'</p>'+seg,'','',false)+
+  card('checkcircle','ok',equip?'Sua peça':'Seu progresso','<p>'+esc(item.base)+(equip?' · '+esc(/Único|Mítico|Unique|Mythic/.test(item.base)||/^aspec/i.test(item.name)?item.name:'Aspecto '+item.name):'')+'</p>'+seg,'','',false)+
   card('target','gold','Objetivo da build',(goal.startsWith('<ul')?goal:'<p>'+goal+'</p>'),'url',build.guide)+aspect+where+source+
   button('pin',ico('layers','cardico muted')+'<h3>Fixar no overlay</h3><span class="switch'+(pinned?' on':'')+'" role="switch" aria-checked="'+pinned+'"></span>','dcard toggle',item.id)+
   '<div class="dlinks">'+button('compact',ico('overlay')+'Abrir overlay compacto','dlink')+button('url',ico('link')+'Guia no Maxroll','dlink',build.guide)+'</div></aside>';
 }
 function settings(){
- return '<h2 class="pagetitle">Configurações</h2><form class="card" id="prefs"><p>Atalho da visão geral</p><input required name="overview" value="'+esc(data.keys?.[0]||'Ctrl+D')+'"><p>Atalho de interação</p><input required name="interactive" value="'+esc(data.keys?.[1]||'Ctrl+Shift+F10')+'"><p>Opacidade do overlay</p><input name="opacity" type="range" min="45" max="100" value="'+(data.opacity||95)+'"><p><button class="action primary">Salvar preferências</button></p></form>';
+ return '<h2 class="pagetitle">Configurações</h2><form class="card" id="prefs"><p>Idioma / Language</p><select id="lang" name="lang"><option value="pt"'+(LANG==='pt'?' selected':'')+'>Português (Brasil)</option><option value="en"'+(LANG==='en'?' selected':'')+'>English</option></select><p>Atalho da visão geral</p><input required name="overview" value="'+esc(data.keys?.[0]||'Ctrl+D')+'"><p>Atalho de interação</p><input required name="interactive" value="'+esc(data.keys?.[1]||'Ctrl+Shift+F10')+'"><p>Opacidade do overlay</p><input name="opacity" type="range" min="45" max="100" value="'+(data.opacity||95)+'"><p><button class="action primary">Salvar preferências</button></p></form>';
 }
 function show(){
  const ctx=context(),{build,progress,items,done,target}=ctx;
@@ -121,6 +121,7 @@ function show(){
   html='<div class="layout'+(wide?' wide':'')+'">'+sidebar()+titlebar(build)+'<main class="middle page-'+esc(page.replace(/\W+/g,'-'))+'">'+body+'</main>'+(wide?'':details(ctx))+'</div>';
  }
  root.innerHTML=html;
+ translateDom(root);
  if(el('results'))results();
 }
 function results(){el('results').innerHTML=catalog.filter(b=>(b.name+' '+b.hero).toLowerCase().includes(search.toLowerCase())).map(b=>button('build','<img src="'+esc(b.portrait)+'" alt=""><span><b>'+esc(b.name)+'</b><small>'+esc(b.hero)+' · '+b.variants.map(v=>esc(v.name)).join(', ')+'</small></span>','card buildcard',b.id)).join('')||'Nenhuma build encontrada.';}
@@ -157,6 +158,7 @@ root.onchange=e=>{
  if(e.target.id==='profile'){data.profile=e.target.value;selected='';save();}
  else if(e.target.id==='variant'){data.variant=e.target.value;selected='';save();}
  else if(e.target.id==='pending')pendingOnly=e.target.checked;
+ else if(e.target.id==='lang'){data.lang=e.target.value;setLang(data.lang);save();}
  else return;
  show();
 };
@@ -166,7 +168,8 @@ root.onsubmit=async e=>{if(e.target.id!=='prefs')return;e.preventDefault();const
 (async()=>{
  try{data=desktop?await desktop.read():JSON.parse(localStorage.getItem(stateKey)||'{}');}
  catch{el('alert').textContent='Falha ao abrir o progresso salvo. Reinicie o aplicativo.';return;}
- if(desktop){status=await desktop.status();desktop.onStatus(v=>{status=v;show();});desktop.sync(v=>{data=v;show();});desktop.interaction(v=>{unlocked=v;show();});}
+ setLang(data.lang||'pt');
+ if(desktop){status=await desktop.status();desktop.onStatus(v=>{status=v;show();});desktop.sync(v=>{data=v;if((data.lang||'pt')!==LANG)setLang(data.lang);show();});desktop.interaction(v=>{unlocked=v;show();});}
  show();
 })();
 

@@ -8,7 +8,14 @@ const ST_SPRITE = {
   root: [0, 764, 224, 224, 224], ult: [0, 988, 224, 224, 224], skill: [0, 1212, 120, 240, 120],
   mod: [0, 240, 60, 120, 60], minor: [0, 300, 60, 120, 40], joint: [132, 460, 24, 180, 24]
 };
-let stView = null, stVariant = '', stSelected = null, stDrag = null, stMoved = false;
+let stView = null, stVariant = '', stSelected = null, stDrag = null, stMoved = false, stBuild = '', SKILLTREE = null;
+// Dados da build e idioma atuais (SKILLTREES vem de src/skilltree-data.js).
+function stUse(ctx) {
+  const id = ctx?.build?.id || '';
+  SKILLTREE = SKILLTREES[id + '|' + LANG] || SKILLTREES[id + '|en'] || null;
+  if (id !== stBuild) { stBuild = id; stVariant = ''; stSelected = null; stView = null; }
+  return SKILLTREE;
+}
 
 function stVariantData(ctx) {
   const names = Object.keys(SKILLTREE.variants);
@@ -89,7 +96,7 @@ function stTree(v, checks) {
     '<pattern id="st-largefill" patternUnits="userSpaceOnUse" width="158" height="75" y="-37.5"><image href="assets/skilltree/large-line.webp" y="-75" width="158" height="150"/></pattern>' +
     '<linearGradient id="st-rankfade"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset=".5" stop-color="#000"/><stop offset="1" stop-color="#000"/></linearGradient></defs>' +
     '<g id="st-world" transform="translate(' + view.x.toFixed(1) + ' ' + view.y.toFixed(1) + ') scale(' + view.s.toFixed(4) + ')">' +
-    '<image href="assets/skilltree/bg-barbarian.webp" width="' + SKILLTREE.size.w + '" height="' + SKILLTREE.size.h + '"/>' +
+    '<image href="' + esc(SKILLTREE.source.bg || 'assets/skilltree/bg-barbarian.webp') + '" width="' + SKILLTREE.size.w + '" height="' + SKILLTREE.size.h + '"/>' +
     '<g class="st-links">' + links + '</g>' + trunk + nodes + '</g></svg>';
 }
 function stDetail(v, progress) {
@@ -108,6 +115,7 @@ function stDetail(v, progress) {
     (r.pts ? button('guidecheck', (done ? '✓ Feito' : 'Marcar como feito'), 'st-done' + (done ? ' on' : ''), id, ' aria-pressed="' + done + '"') : '<p class="muted st-note">Nó não usado nesta variante.</p>') + '</div>';
 }
 function skillTreePage(progress, ctx) {
+  if (!stUse(ctx)) return '<h2>Árvore de habilidades</h2><p class="muted">Árvore ainda não importada para esta build.</p>';
   const v = stVariantData(ctx), checks = progress.guideChecks || [];
   const tabs = Object.keys(SKILLTREE.variants).map(name => button('stvar', esc(name), 'st-tab' + (name === stVariant ? ' on' : ''), name)).join('');
   const bar = v.bar.map((s, k) => {

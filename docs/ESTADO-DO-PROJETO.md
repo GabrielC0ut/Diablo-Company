@@ -40,3 +40,10 @@ O repositório ainda será informado pelo usuário. O script de release usa GITH
 - IDs de marcação: `s16/node/<BoardId>/<índice no quadro sem rotação>` e `s16/board/<nome do quadro>`.
 - Variante segue a do app (fallback Endgame) e pode ser trocada pelas abas da página.
 - Fontes e limites em docs/ASSETS.md.
+
+## Versão 0.4.0
+- Dados reais do Maxroll (planner) com importador reexecutável: Bárbaro Redemoinho (5 variantes) e Bruxo Condenação (3 variantes).
+- Árvore de habilidades e Paragon no estilo do planner, por build e idioma.
+- Idioma português/inglês em Configurações: conteúdo do jogo pelos textos oficiais, notas do guia com tradução própria, interface traduzida.
+- Tooltip de item no estilo do jogo; páginas Talismãs e Guia da build.
+- Instalador com nome fixo (Sanctuary-Companion-Setup.exe) para o link de download do README.
