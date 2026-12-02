@@ -32,7 +32,7 @@ function create(compact) {
   const bounds = screen.getPrimaryDisplay().workArea;
   const win = new BrowserWindow({
     width:compact ? 320 : 1420, height:compact ? 235 : 850,
-    ...(compact ? {x:bounds.x+bounds.width-342,y:bounds.y+72,frame:false,transparent:true,alwaysOnTop:true,resizable:false,skipTaskbar:true} : {minWidth:880,minHeight:610}),
+    ...(compact ? {x:bounds.x+bounds.width-342,y:bounds.y+72,frame:false,transparent:true,alwaysOnTop:true,resizable:false,skipTaskbar:true} : {minWidth:880,minHeight:610,titleBarStyle:'hidden',titleBarOverlay:{color:'#0f0e0d',symbolColor:'#cfc7b8',height:40}}),
     backgroundColor:compact?'#00000000':'#11110f',show:false,autoHideMenuBar:true,
     webPreferences:{preload:path.join(__dirname,'preload.cjs'),sandbox:true,contextIsolation:true,nodeIntegration:false}
   });

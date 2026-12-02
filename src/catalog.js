@@ -8,11 +8,23 @@ const catalog = [
     "variants": [
       {
         "id": "referencia",
-        "name": "Referência visual",
+        "name": "Endgame",
         "items": [
+          {
+            "id": "helm",
+            "slot": "Elmo",
+            "base": "Elmo Lendário",
+            "name": "Aspecto a confirmar",
+            "group": "Equipamentos",
+            "side": "left",
+            "image": "assets/helm.svg",
+            "origin": "",
+            "source": ""
+          },
           {
             "id": "strength",
             "slot": "Peitoral",
+            "base": "Armadura de Peito Lendária",
             "name": "Strength",
             "group": "Equipamentos",
             "side": "left",
@@ -23,6 +35,7 @@ const catalog = [
           {
             "id": "crushing",
             "slot": "Luvas",
+            "base": "Luvas Lendárias",
             "name": "Crushing",
             "group": "Equipamentos",
             "side": "left",
@@ -33,6 +46,7 @@ const catalog = [
           {
             "id": "might",
             "slot": "Calças",
+            "base": "Calças Lendárias",
             "name": "Might",
             "group": "Equipamentos",
             "side": "left",
@@ -43,6 +57,7 @@ const catalog = [
           {
             "id": "steadfast",
             "slot": "Botas",
+            "base": "Botas Lendárias",
             "name": "Steadfast Berserker’s",
             "group": "Equipamentos",
             "side": "left",
@@ -52,7 +67,8 @@ const catalog = [
           },
           {
             "id": "channeling",
-            "slot": "Maça de duas mãos",
+            "slot": "Arma de duas mãos",
+            "base": "Maça de Duas Mãos Lendária",
             "name": "Channeling",
             "group": "Equipamentos",
             "side": "left",
@@ -61,18 +77,20 @@ const catalog = [
             "source": ""
           },
           {
-            "id": "edgemaster",
-            "slot": "Espada I",
-            "name": "Edgemaster’s",
+            "id": "amulet",
+            "slot": "Amuleto",
+            "base": "Amuleto Lendário",
+            "name": "Aspecto a confirmar",
             "group": "Equipamentos",
-            "side": "left",
-            "image": "assets/edgemaster.webp",
-            "origin": "Complete Oldstones para desbloquear o aspecto no Códice.",
-            "source": "https://d4guides.gg/en/database/aspects/edgemasters-aspect"
+            "side": "right",
+            "image": "assets/amulet.svg",
+            "origin": "",
+            "source": ""
           },
           {
             "id": "empowerment",
-            "slot": "Anel I",
+            "slot": "Anel 1",
+            "base": "Anel Lendário",
             "name": "Empowerment",
             "group": "Equipamentos",
             "side": "right",
@@ -82,7 +100,8 @@ const catalog = [
           },
           {
             "id": "fury",
-            "slot": "Anel II",
+            "slot": "Anel 2",
+            "base": "Anel Lendário",
             "name": "Berserk Fury",
             "group": "Equipamentos",
             "side": "right",
@@ -93,6 +112,7 @@ const catalog = [
           {
             "id": "heavy",
             "slot": "Arma de haste",
+            "base": "Arma de Haste Lendária",
             "name": "Heavy Hitting",
             "group": "Equipamentos",
             "side": "right",
@@ -101,8 +121,20 @@ const catalog = [
             "source": ""
           },
           {
+            "id": "edgemaster",
+            "slot": "Arma de uma mão",
+            "base": "Espada Lendária",
+            "name": "Edgemaster’s",
+            "group": "Equipamentos",
+            "side": "right",
+            "image": "assets/edgemaster.webp",
+            "origin": "Complete Oldstones para desbloquear o aspecto no Códice.",
+            "source": "https://d4guides.gg/en/database/aspects/edgemasters-aspect"
+          },
+          {
             "id": "fate",
-            "slot": "Espada II",
+            "slot": "Arma de uma mão II",
+            "base": "Espada Lendária",
             "name": "Elemental Fate",
             "group": "Equipamentos",
             "side": "right",
@@ -113,6 +145,7 @@ const catalog = [
           {
             "id": "cir",
             "slot": "Runa",
+            "base": "Runa",
             "name": "Cir",
             "group": "Runas",
             "side": "",
@@ -123,6 +156,7 @@ const catalog = [
           {
             "id": "qua",
             "slot": "Runa",
+            "base": "Runa",
             "name": "Qua",
             "group": "Runas",
             "side": "",
@@ -133,6 +167,7 @@ const catalog = [
           {
             "id": "moni",
             "slot": "Runa",
+            "base": "Runa",
             "name": "Moni",
             "group": "Runas",
             "side": "",
@@ -143,6 +178,7 @@ const catalog = [
           {
             "id": "gar",
             "slot": "Runa",
+            "base": "Runa",
             "name": "Gar",
             "group": "Runas",
             "side": "",
@@ -153,6 +189,7 @@ const catalog = [
           {
             "id": "skill1",
             "slot": "Habilidade",
+            "base": "Habilidade da barra",
             "name": "Posição 1",
             "group": "Habilidades",
             "side": "",
@@ -163,6 +200,7 @@ const catalog = [
           {
             "id": "skill2",
             "slot": "Habilidade",
+            "base": "Habilidade da barra",
             "name": "Posição 2",
             "group": "Habilidades",
             "side": "",
@@ -173,6 +211,7 @@ const catalog = [
           {
             "id": "skill3",
             "slot": "Habilidade",
+            "base": "Habilidade da barra",
             "name": "Posição 3",
             "group": "Habilidades",
             "side": "",
@@ -183,6 +222,7 @@ const catalog = [
           {
             "id": "skill4",
             "slot": "Habilidade",
+            "base": "Habilidade da barra",
             "name": "Posição 4",
             "group": "Habilidades",
             "side": "",
@@ -193,6 +233,7 @@ const catalog = [
           {
             "id": "skill5",
             "slot": "Habilidade",
+            "base": "Habilidade da barra",
             "name": "Posição 5",
             "group": "Habilidades",
             "side": "",
@@ -203,6 +244,7 @@ const catalog = [
           {
             "id": "skill6",
             "slot": "Habilidade",
+            "base": "Habilidade da barra",
             "name": "Posição 6",
             "group": "Habilidades",
             "side": "",

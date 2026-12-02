@@ -21,3 +21,14 @@ Visão geral com equipamentos, runas e habilidades, seleção de builds, planeja
 O pacote atual contém alterações posteriores ao instalador 0.2.1. Fazer nova revisão e incrementar a versão antes de publicar uma release. O primeiro envio ao GitHub deve levar o código e a documentação. Publicar uma release exige uma tag vX.Y.Z correspondente à versão em package.json.
 
 O repositório ainda será informado pelo usuário. O script de release usa GITHUB_REPOSITORY para incorporar o proprietário e o nome reais no instalador, sem placeholders de destino. A atualização automática começa com a primeira instalação gerada pelo workflow desse repositório.
+
+## Versão 0.3.0 (refação visual)
+- Visão geral refeita sobre o mockup aprovado: menu com ícones em linha, barra de título com trilha, título com emblema e seletor de variante, 6 slots de cada lado do retrato, runas e barra de habilidades com moldura, painel de detalhes com cartões (Sua peça, Objetivo, Aspecto, Onde conseguir, Fonte, Fixar no overlay).
+- Layout escala a partir de 1672 × 941 (zoom mínimo 0,62, máximo 1,4). Testado em 1672 × 941, 1420 × 850 e 880 × 610 no Chromium.
+- Estados por peça: Equipado (progress.done, compatível com saves antigos), Na mochila e A conferir (progress.state), Falta (padrão).
+- Slots reorganizados para os 12 do Bárbaro no jogo. Elmo e Amuleto adicionados com aspecto a confirmar e ícone provisório em SVG.
+- Ícones de equipamentos e runas recortados para preencher a moldura.
+- Fontes Cinzel e Marcellus (OFL) incluídas em assets/fonts.
+- Janela principal com barra de título própria (titleBarOverlay do Electron). Falta conferir no Windows.
+- Prompts das imagens que faltam em docs/PROMPTS-IMAGENS.md.
+- Ainda pendente: árvore de habilidades e Paragon no estilo Maxroll.

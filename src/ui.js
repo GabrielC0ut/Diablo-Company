@@ -16,48 +16,121 @@ function context(){
   const variant=build.variants.find(v=>v.id===data.variant)||build.variants[0];
   const key=JSON.stringify([data.profile,build.id,variant.id]);
   const progress=data.progress[key]??={done:[],pin:''};
+  progress.state??={};
   const items=variant.items, done=id=>progress.done.includes(id);
   const target=items.find(i=>i.id===progress.pin)||items.find(i=>!done(i.id))||items[0];
   const item=items.find(i=>i.id===selected)||target;
   return {build,variant,progress,items,done,target,item};
 }
-function button(a,label,cls='',val=''){return '<button class="'+cls+'" data-action="'+a+'" data-value="'+esc(val)+'">'+label+'</button>';}
+// Item states. "Equipado" is stored in progress.done to stay compatible with earlier saves.
+const STATES={
+ equipado:{label:'Equipado',skill:'Na barra',icon:'check',cls:'st-ok'},
+ mochila:{label:'Na mochila',skill:'Na mochila',icon:'bag',cls:'st-bag'},
+ falta:{label:'Falta',skill:'Falta',icon:'dash',cls:'st-miss'},
+ conferir:{label:'A conferir',skill:'A conferir',icon:'qmark',cls:'st-check'}
+};
+function stateOf(progress,i){return progress.done.includes(i.id)?'equipado':(STATES[progress.state[i.id]]?progress.state[i.id]:'falta');}
+function setState(progress,id,s){
+ progress.done=progress.done.filter(x=>x!==id);delete progress.state[id];
+ if(s==='equipado')progress.done.push(id);
+ else if(s==='mochila'||s==='conferir')progress.state[id]=s;
+}
+function stateLabel(i,s){return i.group==='Habilidades'?STATES[s].skill:STATES[s].label;}
+function badge(i,s){return '<span class="status '+STATES[s].cls+'">'+ico(STATES[s].icon)+stateLabel(i,s)+'</span>';}
+function button(a,label,cls='',val='',extra=''){return '<button class="'+cls+'" data-action="'+a+'" data-value="'+esc(val)+'"'+extra+'>'+label+'</button>';}
 function options(list,current){return list.map(([id,name])=>'<option value="'+esc(id)+'" '+(current===id?'selected':'')+'>'+esc(name)+'</option>').join('');}
-function show(){
- const {build,variant,progress,items,done,target,item}=context();
+const NAV=[
+ ['Visão geral','Minhas builds','builds'],['Planejador','Planejador','planner'],['Equipamentos','Itens','items'],
+ ['Aspectos','Aspectos','aspects'],['Runas','Runas','runes'],['Árvore de habilidades','Habilidades','skills'],
+ ['Paragon','Paragon','paragon'],['Mapa do mundo','Mapa do mundo','map']
+];
+const WIDE=['Paragon','Árvore de habilidades','Mapa do mundo','Catálogo','Configurações'];
+function frame(i,cls=''){return '<span class="frame '+cls+'"><img src="'+esc(i.image)+'" alt=""></span>';}
+function sidebar(){
+ const nav=NAV.map(([id,label,icon])=>button('page',ico(icon)+'<span>'+label+'</span>','nav'+(page===id?' active':''),id)).join('');
+ return '<aside class="side"><div class="brand"><b>SANCTUARY</b><small>COMPANION</small></div><nav>'+nav+'</nav>'+
+  '<footer><label for="profile">'+ico('user')+'Personagem</label><select id="profile">'+options(data.profiles.map(p=>[p,p]),data.profile)+'</select>'+
+  button('new','+ Novo personagem','sidelink')+button('page',ico('settings')+'<span>Configurações</span>','nav'+(page==='Configurações'?' active':''),'Configurações')+
+  (status?button('update',esc(status),'sidelink muted'):'')+'</footer></aside>';
+}
+function titlebar(build){
+ const controls=desktop?'':'<span class="winctl" aria-hidden="true"><i>&#8211;</i><i>&#9744;</i><i>&#10005;</i></span>';
+ return '<header class="titlebar"><nav class="crumb">'+button('page',ico('home'),'crumbhome','Catálogo',' aria-label="Catálogo de builds"')+'<span class="sep">›</span>'+
+  button('page','Minhas builds','crumblink','Catálogo')+'<span class="sep">/</span><b>'+esc(build.hero)+'</b></nav>'+controls+'</header>';
+}
+function overview(ctx){
+ const {build,variant,progress,items,done,item}=ctx;
  const count=items.filter(i=>done(i.id)).length;
- const pic=i=>'<img src="'+esc(i.image)+'" alt="">';
- const marker=i=>done(i.id)?'✓ Concluído':'○ Pendente';
- const state=i=>(done(i.id)&&pendingOnly?' dim':'')+(i.id===item.id?' selected':'');
- const slot=i=>button('select',pic(i)+'<span><b>'+esc(i.slot)+'</b><small>'+esc(i.name)+'</small><small class="'+(done(i.id)?'ok':'')+'">'+marker(i)+'</small></span>','slot'+state(i),i.id);
- const tile=i=>button('select',pic(i)+'<small>'+esc(i.name)+'</small>'+(done(i.id)?'<b class="tick">✓</b>':''),'tile'+state(i),i.id);
+ const slot=i=>{const s=stateOf(progress,i);return button('select',frame(i)+'<span class="slottext"><b>'+esc(i.slot)+'</b><small>'+esc(i.base)+'</small>'+badge(i,s)+'</span>','slot'+(i.id===item.id?' selected':'')+(pendingOnly&&s==='equipado'?' dim':''),i.id);};
+ const tile=i=>button('select',frame(i)+(i.group==='Runas'?'<b>'+esc(i.name)+'</b>':'')+(done(i.id)?'<i class="tick">'+ico('check')+'</i>':''),'tile'+(i.id===item.id?' selected':''),i.id,' title="'+esc(i.name)+'"');
+ const group=g=>items.filter(i=>i.group===g);
+ return '<div class="top">'+classEmblem+'<h1>'+esc(build.name)+'</h1><label class="variant">'+'<select aria-label="Variante" id="variant">'+options(build.variants.map(v=>[v.id,v.name]),variant.id)+'</select>'+ico('down')+'</label>'+
+  '<span class="count">'+count+' de '+items.length+' concluídos</span></div>'+
+  '<div class="board"><img class="portrait" src="'+esc(build.portrait)+'" alt="">'+['left','right'].map(s=>'<div class="rail '+s+'">'+group('Equipamentos').filter(i=>i.side===s).map(slot).join('')+'</div>').join('')+'</div>'+
+  '<section class="band"><h3 class="label">Runas</h3><div class="runes">'+group('Runas').map(tile).join('')+'</div></section>'+
+  '<section class="band"><h3 class="label">Habilidades</h3><div class="skillbar">'+group('Habilidades').map(tile).join('')+'</div></section>';
+}
+function listPage(title,list,ctx){
+ const {progress,item}=ctx;
+ return '<h2 class="pagetitle">'+title+'</h2><label class="filter"><input id="pending" type="checkbox" '+(pendingOnly?'checked':'')+'> Só pendentes</label><div class="list">'+
+  list.filter(i=>!pendingOnly||stateOf(progress,i)!=='equipado').map(i=>button('select',frame(i)+'<span class="slottext"><b>'+esc(i.slot)+'</b><small>'+esc(i.base)+' · '+esc(i.name)+'</small>'+badge(i,stateOf(progress,i))+'</span>','slot row'+(i.id===item.id?' selected':''),i.id)).join('')+'</div>';
+}
+function details(ctx){
+ const {build,progress,item}=ctx, s=stateOf(progress,item), equip=item.group==='Equipamentos';
+ const card=(icon,cls,title,body,action='',val='',chev=true)=>{
+  const inner=ico(icon,'cardico '+cls)+'<div class="cardbody"><h3>'+title+'</h3>'+body+'</div>'+(chev&&action?ico('chevron','chev'):'');
+  return action?button(action,inner,'dcard',val):'<section class="dcard">'+inner+'</section>';
+ };
+ const seg='<div class="seg" role="group" aria-label="Estado da peça">'+Object.keys(STATES).map(k=>button('state',ico(STATES[k].icon)+stateLabel(item,k),'segbtn '+STATES[k].cls+(k===s?' on':''),item.id+'|'+k,' aria-pressed="'+(k===s)+'"')).join('')+'</div>';
+ const goal=equip?esc(item.base)+' com o aspecto '+esc(item.name)+'. Afixos ideais a conferir no guia da build.'
+  :item.group==='Runas'?'Engastar a runa '+esc(item.name)+' conforme o guia da build.':'Colocar esta habilidade na barra conforme o guia da build.';
+ const aspectId='aspect/'+item.id, aspectDone=progress.guideChecks?.includes(aspectId);
+ const aspect=equip?button('guidecheck',ico('flame','cardico fire')+'<div class="cardbody"><h3>'+(aspectDone?'Aspecto obtido':'Aspecto pendente')+'</h3><div class="aspect"><span class="frame small">'+ico('aspects')+'</span><div><b>'+esc(item.name)+'</b><p>'+(aspectDone?'Marcado como obtido. Clique para desmarcar.':'Clique quando tiver o aspecto no Códice ou numa peça.')+'</p></div></div></div>'+ico(aspectDone?'check':'chevron','chev'),'dcard',aspectId):'';
+ const chips=item.origin?'<p>'+esc(item.origin)+'</p>':'<div class="chips"><span class="chip">'+ico('dungeon')+'Origem ainda não cadastrada</span></div>';
+ const where=card('pin','gold','Onde conseguir',chips,'','',false);
+ const source=item.source?card('link','gold','Fonte confirmada','<p>Abrir a página de referência deste item.</p>','url',item.source):card('question','muted','Fonte a confirmar','<p>A fonte exata '+(equip?'deste aspecto':'deste item')+' ainda não foi confirmada.</p>','','',false);
+ const pinned=progress.pin===item.id;
+ return '<aside class="detail"><div class="dhead">'+frame(item,'big')+'<div class="dtitle"><h2>'+esc(item.group==='Runas'?item.name:item.slot)+'</h2><p>'+esc(equip?item.base:item.group==='Runas'?'Runa':item.name)+'</p></div>'+badge(item,s).replace('class="status','class="status pill')+'</div>'+
+  card('checkcircle','ok',equip?'Sua peça':'Seu progresso','<p>'+esc(item.base)+(equip?' · '+esc(/^aspecto/i.test(item.name)?item.name:'Aspecto '+item.name):'')+'</p>'+seg,'','',false)+
+  card('target','gold','Objetivo da build','<p>'+goal+'</p>','url',build.guide)+aspect+where+source+
+  button('pin',ico('layers','cardico muted')+'<h3>Fixar no overlay</h3><span class="switch'+(pinned?' on':'')+'" role="switch" aria-checked="'+pinned+'"></span>','dcard toggle',item.id)+
+  '<div class="dlinks">'+button('compact',ico('overlay')+'Abrir overlay compacto','dlink')+button('url',ico('link')+'Guia no Maxroll','dlink',build.guide)+'</div></aside>';
+}
+function settings(){
+ return '<h2 class="pagetitle">Configurações</h2><form class="card" id="prefs"><p>Atalho da visão geral</p><input required name="overview" value="'+esc(data.keys?.[0]||'Ctrl+D')+'"><p>Atalho de interação</p><input required name="interactive" value="'+esc(data.keys?.[1]||'Ctrl+Shift+F10')+'"><p>Opacidade do overlay</p><input name="opacity" type="range" min="45" max="100" value="'+(data.opacity||95)+'"><p><button class="action primary">Salvar preferências</button></p></form>';
+}
+function show(){
+ const ctx=context(),{build,progress,items,done,target}=ctx;
+ const count=items.filter(i=>done(i.id)).length;
  let html='';
  if(compact){
- html='<section class="compact"><header class="line"><b>'+esc(build.name)+'</b><small>'+count+' / '+items.length+'</small></header><h2>'+esc(target.slot)+' · '+esc(target.name)+'</h2><p>'+esc(target.origin||'Origem a confirmar')+'</p>'+button('done',done(target.id)?'Desmarcar':'Marcar concluído','action',target.id)+' '+button('overview','Visão geral','action')+'<footer><span data-clock>'+bossTime()+'</span><br>'+esc(data.keys?.[1]||'Ctrl+Shift+F10')+' · '+(unlocked?'Interativo':'Ativar interação')+'</footer></section>';
+  html='<section class="compact"><header class="line"><b>'+esc(build.name)+'</b><small>'+count+' / '+items.length+'</small></header><div class="ctarget">'+frame(target)+'<div><h2>'+esc(target.slot)+'</h2><p>'+esc(target.base)+' · '+esc(target.name)+'</p>'+badge(target,stateOf(progress,target))+'</div></div><p class="corigin">'+esc(target.origin||'Origem a confirmar')+'</p>'+button('done',done(target.id)?'Desmarcar':'Marcar equipado','action',target.id)+' '+button('overview','Visão geral','action')+'<footer><span data-clock>'+bossTime()+'</span><br>'+esc(data.keys?.[1]||'Ctrl+Shift+F10')+' · '+(unlocked?'Interativo':'Ativar interação')+'</footer></section>';
  }else{
- const nav=['Minhas builds','Visão geral','Planejador','Equipamentos','Aspectos','Runas','Habilidades','Árvore de habilidades','Paragon','Mapa do mundo','Configurações'];
- const side='<aside class="side"><div class="brand">SANCTUARY<small>COMPANION</small></div>'+nav.map((n,k)=>button('page','<img alt="" src="assets/nav'+[0,0,1,2,3,4,5,5,3,6,1][k]+'.webp">'+n,'nav '+(page===n?'active':''),n)).join('')+'<footer><label for="profile">Personagem</label><select id="profile">'+options(data.profiles.map(p=>[p,p]),data.profile)+'</select>'+button('new','+ Novo personagem','')+button('update',esc(status),'muted')+'</footer></aside>';
- const head='<div class="crumb">Minhas builds　/　'+esc(build.hero)+'</div><div class="top"><h1>'+esc(build.name)+'</h1><select aria-label="Variante" id="variant">'+options(build.variants.map(v=>[v.id,v.name]),variant.id)+'</select></div>';
- const tools='<div class="tools"><span>'+count+' de '+items.length+' concluídos</span><label><input id="pending" type="checkbox" '+(pendingOnly?'checked':'')+'> Só pendentes</label></div>';
- const band=g=>'<section class="band"><h3>'+g+'</h3>'+items.filter(i=>i.group===g).map(tile).join('')+'</section>';
- let body='';
- if(page==='Visão geral')body=tools+'<div class="board"><img class="portrait" src="'+esc(build.portrait)+'" alt="">'+['left','right'].map(s=>'<div class="rail">'+items.filter(i=>i.side===s).map(slot).join('')+'</div>').join('')+'</div>'+band('Runas')+band('Habilidades');
- else if(page==='Minhas builds')body='<h2>Catálogo</h2><input id="search" placeholder="Buscar build ou classe" value="'+esc(search)+'"><div class="list" id="results"></div>';
- else if(page==='Configurações')body='<h2>Configurações</h2><form class="card" id="prefs"><p>Atalho da visão geral</p><input required name="overview" value="'+esc(data.keys?.[0]||'Ctrl+D')+'"><p>Atalho de interação</p><input required name="interactive" value="'+esc(data.keys?.[1]||'Ctrl+Shift+F10')+'"><p>Opacidade do overlay</p><input name="opacity" type="range" min="45" max="100" value="'+(data.opacity||95)+'"><p><button class="action">Salvar preferências</button></p></form>';
- else if(['Planejador','Aspectos','Mapa do mundo','Paragon','Árvore de habilidades'].includes(page))body=guidePage(page,context());
- else body=tools+'<div class="list">'+items.filter(i=>i.group===page&&(!pendingOnly||!done(i.id))).map(slot).join('')+'</div>';
- const card=(title,body)=>'<section class="card"><h3>'+title+'</h3>'+body+'</section>';
- const details='<aside class="detail"><div class="itemhead">'+pic(item)+'<div><h2>'+esc(item.slot)+'</h2>'+esc(item.name)+'</div></div>'+card('Meu progresso',button('done',marker(item),'action '+(done(item.id)?'ok':''),item.id))+card('Objetivo da build','<p>'+esc(item.group==='Equipamentos'?'Usar '+item.slot.toLowerCase()+' com '+item.name:item.group==='Runas'?'Adicionar a runa '+item.name:'Conferir o ícone da habilidade na '+item.name.toLowerCase())+'.</p>')+card('Onde conseguir','<p>'+esc(item.origin||'Origem a confirmar')+'</p>'+(item.source?button('url','Consultar fonte ↗','action',item.source):''))+button('pin',progress.pin===item.id?'◆ Desafixar objetivo':'◇ Fixar no overlay','action full',item.id)+button('compact','Abrir overlay compacto','primary action full')+button('url','Abrir guia no Maxroll ↗','action full',build.guide)+'</aside>';
- html='<div class="layout '+(['Paragon','Árvore de habilidades','Mapa do mundo'].includes(page)?'wide':'')+'">'+side+'<main class="middle">'+head+body+'</main>'+(['Paragon','Árvore de habilidades','Mapa do mundo'].includes(page)?'':details)+'</div>';
+  let body='';
+  if(page==='Visão geral')body=overview(ctx);
+  else if(page==='Catálogo')body='<h2 class="pagetitle">Minhas builds</h2><input id="search" placeholder="Buscar build ou classe" value="'+esc(search)+'"><div class="list" id="results"></div>';
+  else if(page==='Configurações')body=settings();
+  else if(page==='Equipamentos')body=listPage('Itens',items.filter(i=>i.group==='Equipamentos'),ctx);
+  else if(page==='Runas')body=listPage('Runas',items.filter(i=>i.group==='Runas'),ctx);
+  else body='<div class="guide">'+guidePage(page,ctx)+'</div>';
+  const wide=WIDE.includes(page);
+  html='<div class="layout'+(wide?' wide':'')+'">'+sidebar()+titlebar(build)+'<main class="middle page-'+esc(page.replace(/\W+/g,'-'))+'">'+body+'</main>'+(wide?'':details(ctx))+'</div>';
  }
  root.innerHTML=html;
  if(el('results'))results();
 }
-function results(){el('results').innerHTML=catalog.filter(b=>(b.name+' '+b.hero).toLowerCase().includes(search.toLowerCase())).map(b=>button('build','<b>'+esc(b.name)+'</b> · '+esc(b.hero),'card',b.id)).join('')||'Nenhuma build encontrada.';}
+function results(){el('results').innerHTML=catalog.filter(b=>(b.name+' '+b.hero).toLowerCase().includes(search.toLowerCase())).map(b=>button('build','<img src="'+esc(b.portrait)+'" alt=""><span><b>'+esc(b.name)+'</b><small>'+esc(b.hero)+' · '+b.variants.map(v=>esc(v.name)).join(', ')+'</small></span>','card buildcard',b.id)).join('')||'Nenhuma build encontrada.';}
+// Scale the whole layout from the approved 1672 × 941 composition so proportions hold at any window size.
+function fit(){
+ if(compact)return;
+ const z=Math.max(.62,Math.min(1.4,Math.min(innerWidth/1672,innerHeight/941)));
+ root.style.zoom=z;root.style.width=innerWidth/z+'px';root.style.height=innerHeight/z+'px';
+ root.classList.toggle('narrow',innerWidth/z<1560);
+}
+addEventListener('resize',fit);fit();
 root.onclick=e=>{
  const btn=e.target.closest('[data-action]');if(!btn)return;
  const a=btn.dataset.action,v=btn.dataset.value,{progress,done}=context();
- if(a==='arena')arena=Number(v);
  if(a==='guidecheck'){progress.guideChecks??=[];progress.guideChecks=progress.guideChecks.includes(v)?progress.guideChecks.filter(k=>k!==v):[...progress.guideChecks,v];save();}
  if(a==='select')selected=v;
  if(a==='page'){page=v;if(v==='Mapa do mundo')openWorldMap();}
@@ -65,7 +138,8 @@ root.onclick=e=>{
  if(a==='branch')branchIndex=Number(v);
  if(a==='paraboard'){boardIndex=Number(v);nodeIndex=0;}
  if(a==='paranode')nodeIndex=Number(v);
- if(a==='done'){progress.done=done(v)?progress.done.filter(id=>id!==v):[...progress.done,v];save();}
+ if(a==='done'){setState(progress,v,done(v)?'falta':'equipado');save();}
+ if(a==='state'){const [id,s]=v.split('|');setState(progress,id,s);save();}
  if(a==='pin'){progress.pin=progress.pin===v?'':v;save();}
  if(a==='build'){data.build=v;data.variant='';selected='';page='Visão geral';save();}
  if(a==='new'){const dialog=document.createElement('dialog');dialog.innerHTML='<form><label>Nome do personagem <input required maxlength="50"></label><button class="action">Criar</button><button type="button" class="action">Cancelar</button></form>';document.body.append(dialog);dialog.querySelector('[type=button]').onclick=()=>dialog.close();dialog.onclose=()=>dialog.remove();dialog.querySelector('form').onsubmit=ev=>{ev.preventDefault();const name=dialog.querySelector('input').value.trim();if(!name)return;if(!data.profiles.includes(name))data.profiles.push(name);data.profile=name;selected='';save();dialog.close();show();};dialog.showModal();return;}
