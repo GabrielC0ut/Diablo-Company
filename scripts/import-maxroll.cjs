@@ -173,6 +173,9 @@ async function importBuild(entry, D, T) {
     const image = await icon(def.images?.[classIdx]?.male || def.image);
     const sock = {};
     for (const s of it.sockets || []) if (s) sock[s] = await icon(D.items[s]?.image);
+    // Engastes como aparecem no ícone do item (gema/runa encaixada ou espaço vazio).
+    const socketIcons = [];
+    for (const s of it.sockets || []) socketIcons.push(s ? await icon(D.items[s]?.socketedImage || D.items[s]?.image) : '');
     const i18n = {};
     for (const L of ['en', 'pt']) {
       const X = T[L], txt = X.items[it.id] || {}, typeName = clean(X.itemTypes[def.type]?.name || def.type || '');
@@ -221,7 +224,7 @@ async function importBuild(entry, D, T) {
           affixes, sockets, set: setInfo(def, L), flavor: clean(txt.flavor) }
       };
     }
-    return { id, side, rarity, group: slotNo >= 20 ? 'Talismãs' : 'Equipamentos', image, origin: '', source: '', ...i18n.pt, i18n };
+    return { id, side, rarity, group: slotNo >= 20 ? 'Talismãs' : 'Equipamentos', image, sockets: socketIcons, origin: '', source: '', ...i18n.pt, i18n };
   }
   async function rune(s, slotNo) {
     const i18n = {};

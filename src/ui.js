@@ -46,7 +46,11 @@ const NAV=[
 const WIDE=['Paragon','Árvore de habilidades','Mapa do mundo','Catálogo','Configurações','Guia'];
 NAV.splice(NAV.findIndex(n=>n[0]==='Paragon')+1,0,['Planos de guerra','Planos de guerra','warplans']);
 WIDE.push('Planos de guerra');
-function frame(i,cls=''){return '<span class="frame '+cls+(i.rarity?' r-'+i.rarity:'')+'"><img src="'+esc(i.image)+'" alt=""></span>';}
+// Ícone do item com os engastes por cima (gemas/runas encaixadas ou espaços vazios), como no Maxroll.
+function frame(i,cls=''){
+ const socks=Array.isArray(i.sockets)&&i.sockets.length?'<span class="gsocks n'+i.sockets.length+'">'+i.sockets.map(s=>'<i class="gsock'+(s?'':' empty')+'">'+(s?'<img src="'+esc(s)+'" alt="">':'')+'</i>').join('')+'</span>':'';
+ return '<span class="frame '+cls+(i.rarity?' r-'+i.rarity:'')+'"><img src="'+esc(i.image)+'" alt="">'+socks+'</span>';
+}
 function sidebar(){
  const nav=NAV.map(([id,label,icon])=>button('page',ico(icon)+'<span>'+label+'</span>','nav'+(page===id?' active':''),id)).join('');
  return '<aside class="side"><div class="brand"><b>SANCTUARY</b><small>COMPANION</small></div><nav>'+nav+'</nav>'+

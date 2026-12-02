@@ -8,9 +8,9 @@ const catalog = [
     "guide": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
     "source": {
       "profile": "n42m2s0u",
-      "updated": "2026-12-02 02:51:29",
+      "updated": "2026-12-02 18:34:11",
       "season": "16",
-      "importedAt": "2026-12-02T17:41:54.532Z"
+      "importedAt": "2026-12-02T19:56:29.814Z"
     },
     "intro": [
       {
@@ -82,6 +82,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3213589192.webp",
+            "sockets": [
+              "assets/maxroll/2395044497.webp",
+              "assets/maxroll/4013241760.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/anger-management",
             "slot": "Elmo",
@@ -282,6 +286,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/184867232.webp",
+            "sockets": [
+              "assets/maxroll/938245433.webp",
+              "assets/maxroll/3494311289.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/heavenly-strength",
             "slot": "Peitoral",
@@ -482,6 +490,7 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1378582416.webp",
+            "sockets": [],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/crushing",
             "slot": "Luvas",
@@ -610,6 +619,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2242550719.webp",
+            "sockets": [
+              "assets/maxroll/2593128733.webp",
+              "assets/maxroll/2593128733.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/might",
             "slot": "Calças",
@@ -789,6 +802,7 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/301491024.webp",
+            "sockets": [],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/steadfast-berserkers",
             "slot": "Botas",
@@ -917,6 +931,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2591328077.webp",
+            "sockets": [
+              "assets/maxroll/41568262.webp",
+              "assets/maxroll/41568262.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/channeling",
             "slot": "Arma de duas mãos",
@@ -1096,6 +1114,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3125733805.webp",
+            "sockets": [
+              "assets/maxroll/1150731319.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/bold-chieftains",
             "slot": "Amuleto",
@@ -1251,6 +1272,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
+            "sockets": [
+              "assets/maxroll/1150731319.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/berserk-fury",
             "slot": "Anel 1",
@@ -1406,6 +1430,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
+            "sockets": [
+              "assets/maxroll/1150731319.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/vocalized-empowerment",
             "slot": "Anel 2",
@@ -1561,6 +1588,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3423790466.webp",
+            "sockets": [
+              "assets/maxroll/41568262.webp",
+              "assets/maxroll/41568262.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/heavy-hitting",
             "slot": "Arma de duas mãos II",
@@ -1740,6 +1771,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813484.webp",
+            "sockets": [
+              "assets/maxroll/41568262.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/edgemasters",
             "slot": "Arma de uma mão",
@@ -1895,6 +1929,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813484.webp",
+            "sockets": [
+              "assets/maxroll/41568262.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/elemental-fate",
             "slot": "Arma de uma mão II",
@@ -2050,6 +2087,7 @@ const catalog = [
             "rarity": "rare",
             "group": "Talismãs",
             "image": "assets/maxroll/3708723295.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Selo",
@@ -2140,6 +2178,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/2921518258.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 1",
@@ -2227,6 +2266,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/2921518257.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 2",
@@ -2314,6 +2354,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737296.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 3",
@@ -2413,6 +2454,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737297.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 4",
@@ -2512,6 +2554,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/2921518259.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 5",
@@ -2599,7 +2642,7 @@ const catalog = [
             "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/3128664768.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Cir",
@@ -2659,7 +2702,7 @@ const catalog = [
             "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096143.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Qua",
@@ -2719,7 +2762,7 @@ const catalog = [
             "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/3128664776.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Moni",
@@ -2779,7 +2822,7 @@ const catalog = [
             "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096072.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Gar",
@@ -4686,6 +4729,10 @@ const catalog = [
             "rarity": "unique",
             "group": "Equipamentos",
             "image": "assets/maxroll/3033665540.webp",
+            "sockets": [
+              "assets/maxroll/2593128734.webp",
+              "assets/maxroll/2593128734.webp"
+            ],
             "origin": "Chefe de covil: Bartuc. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/tuskhelm-of-joritz-the-mighty",
             "slot": "Elmo",
@@ -4865,6 +4912,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/184867232.webp",
+            "sockets": [
+              "assets/maxroll/2904485366.webp",
+              "assets/maxroll/3494311289.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/heavenly-strength",
             "slot": "Peitoral",
@@ -5065,6 +5116,7 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/3436104238.webp",
+            "sockets": [],
             "origin": "Chefe de covil: Grigoire, The Galvanic Saint — covil: Hall of the Penitent. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/gohrs-devastating-grips",
             "slot": "Luvas",
@@ -5193,6 +5245,10 @@ const catalog = [
             "rarity": "unique",
             "group": "Equipamentos",
             "image": "assets/maxroll/4120148889.webp",
+            "sockets": [
+              "assets/maxroll/2395044497.webp",
+              "assets/maxroll/4013241760.webp"
+            ],
             "origin": "Sem chefe fixo: drop aleatório ou cubo horádrico (transformar um item comum do mesmo espaço em Único). Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/tibaults-will",
             "slot": "Calças",
@@ -5396,6 +5452,7 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/301491024.webp",
+            "sockets": [],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/anger-management",
             "slot": "Botas",
@@ -5524,6 +5581,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2591328077.webp",
+            "sockets": [
+              "assets/maxroll/41568263.webp",
+              "assets/maxroll/41568263.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/channeling",
             "slot": "Arma de duas mãos",
@@ -5703,6 +5764,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3125733805.webp",
+            "sockets": [
+              "assets/maxroll/1150731320.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/heavy-hitting",
             "slot": "Amuleto",
@@ -5870,6 +5934,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
+            "sockets": [
+              "assets/maxroll/1150731320.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/edgemasters",
             "slot": "Anel 1",
@@ -6037,6 +6104,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
+            "sockets": [
+              "assets/maxroll/1150731320.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/elemental-fate",
             "slot": "Anel 2",
@@ -6204,6 +6274,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3423790466.webp",
+            "sockets": [
+              "assets/maxroll/41568263.webp",
+              "assets/maxroll/41568263.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/crushing",
             "slot": "Arma de duas mãos II",
@@ -6386,6 +6460,9 @@ const catalog = [
             "rarity": "unique",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813492.webp",
+            "sockets": [
+              "assets/maxroll/41568263.webp"
+            ],
             "origin": "Chefe de covil: The Butcher. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/ramaladnis-magnum-opus",
             "slot": "Arma de uma mão",
@@ -6541,6 +6618,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813484.webp",
+            "sockets": [
+              "assets/maxroll/41568263.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/walloping",
             "slot": "Arma de uma mão II",
@@ -6696,6 +6776,7 @@ const catalog = [
             "rarity": "legendary",
             "group": "Talismãs",
             "image": "assets/maxroll/3708723295.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Selo",
@@ -6798,6 +6879,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501337.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 1",
@@ -6924,6 +7006,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737293.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 2",
@@ -7050,6 +7133,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501339.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 3",
@@ -7176,6 +7260,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501338.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 4",
@@ -7302,6 +7387,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737294.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 5",
@@ -7428,6 +7514,7 @@ const catalog = [
             "rarity": "unique",
             "group": "Talismãs",
             "image": "assets/maxroll/1332695357.webp",
+            "sockets": [],
             "origin": "Sem chefe fixo: drop aleatório ou cubo horádrico (transformar um item comum do mesmo espaço em Único).",
             "source": "https://d4guides.gg/en/database/items/fists-of-fate",
             "slot": "Berloque 6",
@@ -7520,7 +7607,7 @@ const catalog = [
             "rarity": "magic",
             "group": "Runas",
             "image": "assets/maxroll/3128664805.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Poc",
@@ -7580,7 +7667,7 @@ const catalog = [
             "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096072.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Gar",
@@ -7640,7 +7727,7 @@ const catalog = [
             "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/3128664768.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Cir",
@@ -7700,7 +7787,7 @@ const catalog = [
             "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096143.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Qua",
@@ -9695,6 +9782,10 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/3033665540.webp",
+            "sockets": [
+              "assets/maxroll/2593128735.webp",
+              "assets/maxroll/2593128735.webp"
+            ],
             "origin": "Chefe de covil: Bartuc. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/tuskhelm-of-joritz-the-mighty",
             "slot": "Elmo",
@@ -9877,6 +9968,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/184867232.webp",
+            "sockets": [
+              "assets/maxroll/3040088120.webp",
+              "assets/maxroll/1504590811.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/heavenly-strength",
             "slot": "Peitoral",
@@ -10092,6 +10187,7 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/3436104238.webp",
+            "sockets": [],
             "origin": "Chefe de covil: Grigoire, The Galvanic Saint — covil: Hall of the Penitent. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/gohrs-devastating-grips",
             "slot": "Luvas",
@@ -10223,6 +10319,10 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/4120148889.webp",
+            "sockets": [
+              "assets/maxroll/2701081235.webp",
+              "assets/maxroll/3494311289.webp"
+            ],
             "origin": "Sem chefe fixo: drop aleatório ou cubo horádrico (transformar um item comum do mesmo espaço em Único). Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/tibaults-will",
             "slot": "Calças",
@@ -10426,6 +10526,7 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/301491024.webp",
+            "sockets": [],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/battle-mad",
             "slot": "Botas",
@@ -10569,6 +10670,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2591328077.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp",
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/channeling",
             "slot": "Arma de duas mãos",
@@ -10763,6 +10868,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3125733805.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/crushing",
             "slot": "Amuleto",
@@ -10945,6 +11053,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/elemental-fate",
             "slot": "Anel 1",
@@ -11115,6 +11226,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/walloping",
             "slot": "Anel 2",
@@ -11285,6 +11399,10 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/2952066822.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp",
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Chefe de covil: Lord Zir. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/the-grandfather",
             "slot": "Arma de duas mãos II",
@@ -11479,6 +11597,9 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813492.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Chefe de covil: The Butcher. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/ramaladnis-magnum-opus",
             "slot": "Arma de uma mão",
@@ -11637,6 +11758,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813484.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/heavy-hitting",
             "slot": "Arma de uma mão II",
@@ -11807,6 +11931,7 @@ const catalog = [
             "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/2547402034.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Selo",
@@ -11921,6 +12046,7 @@ const catalog = [
             "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/3921422163.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 1",
@@ -12035,6 +12161,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737293.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 2",
@@ -12164,6 +12291,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501339.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 3",
@@ -12293,6 +12421,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501338.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 4",
@@ -12422,6 +12551,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737294.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 5",
@@ -12551,6 +12681,7 @@ const catalog = [
             "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/1332695357.webp",
+            "sockets": [],
             "origin": "Masmorras finais de Baal, Mefisto e Diablo · Rare itens (~5% drop rate).",
             "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
             "slot": "Berloque 6",
@@ -12646,7 +12777,7 @@ const catalog = [
             "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/3128664807.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Igni",
@@ -12706,7 +12837,7 @@ const catalog = [
             "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/2231096106.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Jah",
@@ -12766,7 +12897,7 @@ const catalog = [
             "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/3128664802.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Bac",
@@ -12826,7 +12957,7 @@ const catalog = [
             "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096072.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Gar",
@@ -13359,7 +13490,7 @@ const catalog = [
             },
             {
               "t": "li",
-              "text": "Sources: One-Handed Axe Expertise, Weapon Tempers, Gear Affixes (specially The Grandfather), Paragon."
+              "text": "Sources: Gar, Weapon Tempers, Gear Affixes (specially The Grandfather), Paragon."
             },
             {
               "t": "li",
@@ -14204,7 +14335,7 @@ const catalog = [
                 },
                 {
                   "t": "li",
-                  "text": "Fontes: Perícia com Machado de Uma Mão, Têmperas de arma, afixos do equipamento (principalmente O Avô), Paragon."
+                  "text": "Sources: Gar, Weapon Tempers, Gear Affixes (specially The Grandfather), Paragon."
                 },
                 {
                   "t": "li",
@@ -14957,6 +15088,10 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/3033665540.webp",
+            "sockets": [
+              "assets/maxroll/2593128735.webp",
+              "assets/maxroll/2593128735.webp"
+            ],
             "origin": "Chefe de covil: Bartuc. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/tuskhelm-of-joritz-the-mighty",
             "slot": "Elmo",
@@ -15151,6 +15286,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/184867232.webp",
+            "sockets": [
+              "assets/maxroll/3040088120.webp",
+              "assets/maxroll/3742036252.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/heavenly-strength",
             "slot": "Peitoral",
@@ -15378,6 +15517,7 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/3436104238.webp",
+            "sockets": [],
             "origin": "Chefe de covil: Grigoire, The Galvanic Saint — covil: Hall of the Penitent. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/gohrs-devastating-grips",
             "slot": "Luvas",
@@ -15521,6 +15661,10 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/4120148889.webp",
+            "sockets": [
+              "assets/maxroll/2701081235.webp",
+              "assets/maxroll/3629914043.webp"
+            ],
             "origin": "Sem chefe fixo: drop aleatório ou cubo horádrico (transformar um item comum do mesmo espaço em Único). Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/tibaults-will",
             "slot": "Calças",
@@ -15736,6 +15880,7 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/301491024.webp",
+            "sockets": [],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/battle-mad",
             "slot": "Botas",
@@ -15891,6 +16036,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2591328077.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp",
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/channeling",
             "slot": "Arma de duas mãos",
@@ -16097,6 +16246,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3125733805.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/crushing",
             "slot": "Amuleto",
@@ -16291,6 +16443,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/elemental-fate",
             "slot": "Anel 1",
@@ -16473,6 +16628,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/walloping",
             "slot": "Anel 2",
@@ -16655,6 +16813,10 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/2952066822.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp",
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Chefe de covil: Lord Zir. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/the-grandfather",
             "slot": "Arma de duas mãos II",
@@ -16861,6 +17023,9 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813492.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Chefe de covil: The Butcher. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/ramaladnis-magnum-opus",
             "slot": "Arma de uma mão",
@@ -17031,6 +17196,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813484.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/heavy-hitting",
             "slot": "Arma de uma mão II",
@@ -17213,6 +17381,7 @@ const catalog = [
             "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/2547402034.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Selo",
@@ -17327,6 +17496,7 @@ const catalog = [
             "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/3921422163.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 1",
@@ -17441,6 +17611,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737293.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 2",
@@ -17570,6 +17741,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501339.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 3",
@@ -17699,6 +17871,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501338.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 4",
@@ -17828,6 +18001,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737294.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 5",
@@ -17957,6 +18131,7 @@ const catalog = [
             "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/1332695357.webp",
+            "sockets": [],
             "origin": "Masmorras finais de Baal, Mefisto e Diablo · Rare itens (~5% drop rate).",
             "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
             "slot": "Berloque 6",
@@ -18052,7 +18227,7 @@ const catalog = [
             "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/3128664807.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Igni",
@@ -18112,7 +18287,7 @@ const catalog = [
             "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/2231096139.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Ohm",
@@ -18172,7 +18347,7 @@ const catalog = [
             "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/3128664802.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Bac",
@@ -18232,7 +18407,7 @@ const catalog = [
             "rarity": "magic",
             "group": "Runas",
             "image": "assets/maxroll/2231096074.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Que",
@@ -20075,6 +20250,10 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/3033665540.webp",
+            "sockets": [
+              "assets/maxroll/2593128735.webp",
+              "assets/maxroll/2593128735.webp"
+            ],
             "origin": "Chefe de covil: Bartuc. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/tuskhelm-of-joritz-the-mighty",
             "slot": "Elmo",
@@ -20269,6 +20448,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/184867232.webp",
+            "sockets": [
+              "assets/maxroll/3040088120.webp",
+              "assets/maxroll/1504590811.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/heavenly-strength",
             "slot": "Peitoral",
@@ -20496,6 +20679,7 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/3436104238.webp",
+            "sockets": [],
             "origin": "Chefe de covil: Grigoire, The Galvanic Saint — covil: Hall of the Penitent. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/gohrs-devastating-grips",
             "slot": "Luvas",
@@ -20639,6 +20823,10 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/4120148889.webp",
+            "sockets": [
+              "assets/maxroll/2701081235.webp",
+              "assets/maxroll/3629914043.webp"
+            ],
             "origin": "Sem chefe fixo: drop aleatório ou cubo horádrico (transformar um item comum do mesmo espaço em Único). Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/tibaults-will",
             "slot": "Calças",
@@ -20854,6 +21042,7 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/301491024.webp",
+            "sockets": [],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/battle-mad",
             "slot": "Botas",
@@ -21009,6 +21198,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2591328077.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp",
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/channeling",
             "slot": "Arma de duas mãos",
@@ -21215,6 +21408,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3125733805.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/crushing",
             "slot": "Amuleto",
@@ -21409,6 +21605,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/elemental-fate",
             "slot": "Anel 1",
@@ -21591,6 +21790,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/walloping",
             "slot": "Anel 2",
@@ -21773,6 +21975,10 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/2952066822.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp",
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Chefe de covil: Lord Zir. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/the-grandfather",
             "slot": "Arma de duas mãos II",
@@ -21979,6 +22185,9 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813492.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Chefe de covil: The Butcher. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/ramaladnis-magnum-opus",
             "slot": "Arma de uma mão",
@@ -22149,6 +22358,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813484.webp",
+            "sockets": [
+              "assets/maxroll/41568264.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/heavy-hitting",
             "slot": "Arma de uma mão II",
@@ -22331,6 +22543,7 @@ const catalog = [
             "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/2547402034.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Selo",
@@ -22445,6 +22658,7 @@ const catalog = [
             "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/3921422163.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 1",
@@ -22559,6 +22773,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737293.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 2",
@@ -22688,6 +22903,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501339.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 3",
@@ -22817,6 +23033,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501338.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 4",
@@ -22946,6 +23163,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737294.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 5",
@@ -23075,6 +23293,7 @@ const catalog = [
             "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/1332695357.webp",
+            "sockets": [],
             "origin": "Masmorras finais de Baal, Mefisto e Diablo · Rare itens (~5% drop rate).",
             "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
             "slot": "Berloque 6",
@@ -23170,7 +23389,7 @@ const catalog = [
             "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/3128664807.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Igni",
@@ -23230,7 +23449,7 @@ const catalog = [
             "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/2231096106.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Jah",
@@ -23290,7 +23509,7 @@ const catalog = [
             "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/3128664802.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Bac",
@@ -23350,7 +23569,7 @@ const catalog = [
             "rarity": "magic",
             "group": "Runas",
             "image": "assets/maxroll/2231096074.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Que",
@@ -25245,7 +25464,7 @@ const catalog = [
       "profile": "hr9ax07q",
       "updated": "2026-12-02 02:28:23",
       "season": "16",
-      "importedAt": "2026-12-02T17:41:57.028Z"
+      "importedAt": "2026-12-02T19:56:31.903Z"
     },
     "intro": [
       {
@@ -25309,6 +25528,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/552726845.webp",
+            "sockets": [
+              "assets/maxroll/938245433.webp",
+              "assets/maxroll/3494311289.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/deeper-shadows",
             "slot": "Elmo",
@@ -25509,6 +25732,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1818972181.webp",
+            "sockets": [
+              "assets/maxroll/2395044497.webp",
+              "assets/maxroll/4013241760.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/nefarious",
             "slot": "Peitoral",
@@ -25709,6 +25936,7 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3012687365.webp",
+            "sockets": [],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/crushing",
             "slot": "Luvas",
@@ -25837,6 +26065,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3876655668.webp",
+            "sockets": [
+              "assets/maxroll/4195971863.webp",
+              "assets/maxroll/4195971863.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/heavenly-strength",
             "slot": "Calças",
@@ -26016,6 +26248,7 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1935595973.webp",
+            "sockets": [],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/tidal",
             "slot": "Botas",
@@ -26144,6 +26377,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3125733805.webp",
+            "sockets": [
+              "assets/maxroll/2670646986.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/fathomless-dark",
             "slot": "Amuleto",
@@ -26299,6 +26535,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
+            "sockets": [
+              "assets/maxroll/2670646986.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/calamity",
             "slot": "Anel 1",
@@ -26454,6 +26693,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
+            "sockets": [
+              "assets/maxroll/2670646986.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/moonrise",
             "slot": "Anel 2",
@@ -26609,6 +26851,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1644840208.webp",
+            "sockets": [
+              "assets/maxroll/2670646986.webp",
+              "assets/maxroll/2670646986.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/overwhelming",
             "slot": "Arma de duas mãos",
@@ -26788,6 +27034,7 @@ const catalog = [
             "rarity": "magic",
             "group": "Talismãs",
             "image": "assets/maxroll/3708723295.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Selo",
@@ -26866,6 +27113,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/1569344702.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 1",
@@ -26953,6 +27201,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/1569344700.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 2",
@@ -27040,6 +27289,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/1569344701.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 3",
@@ -27127,6 +27377,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427714.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 4",
@@ -27226,6 +27477,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427711.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 5",
@@ -27325,7 +27577,7 @@ const catalog = [
             "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/3128664776.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Moni",
@@ -27385,7 +27637,7 @@ const catalog = [
             "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096072.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Gar",
@@ -27445,7 +27697,7 @@ const catalog = [
             "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/3128664768.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Cir",
@@ -27505,7 +27757,7 @@ const catalog = [
             "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096143.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Qua",
@@ -28445,6 +28697,10 @@ const catalog = [
             "rarity": "unique",
             "group": "Equipamentos",
             "image": "assets/maxroll/243620973.webp",
+            "sockets": [
+              "assets/maxroll/3040088120.webp",
+              "assets/maxroll/3742036252.webp"
+            ],
             "origin": "Chefe de covil: Urivar. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
             "slot": "Elmo",
@@ -28645,6 +28901,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1818972181.webp",
+            "sockets": [
+              "assets/maxroll/2395044497.webp",
+              "assets/maxroll/3494311289.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/nefarious",
             "slot": "Peitoral",
@@ -28845,6 +29105,7 @@ const catalog = [
             "rarity": "unique",
             "group": "Equipamentos",
             "image": "assets/maxroll/595318239.webp",
+            "sockets": [],
             "origin": "Chefe de covil: Grigoire, The Galvanic Saint. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/paingorgers-gauntlets",
             "slot": "Luvas",
@@ -28973,6 +29234,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3876655668.webp",
+            "sockets": [
+              "assets/maxroll/4195971864.webp",
+              "assets/maxroll/4195971864.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/heavenly-strength",
             "slot": "Calças",
@@ -29152,6 +29417,7 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1935595973.webp",
+            "sockets": [],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/tidal",
             "slot": "Botas",
@@ -29280,6 +29546,9 @@ const catalog = [
             "rarity": "unique",
             "group": "Equipamentos",
             "image": "assets/maxroll/1817871736.webp",
+            "sockets": [
+              "assets/maxroll/2670646987.webp"
+            ],
             "origin": "Chefe de covil: Bartuc. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
             "slot": "Amuleto",
@@ -29435,6 +29704,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
+            "sockets": [
+              "assets/maxroll/2670646987.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/calamity",
             "slot": "Anel 1",
@@ -29602,6 +29874,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
+            "sockets": [
+              "assets/maxroll/2670646987.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/moonrise",
             "slot": "Anel 2",
@@ -29769,6 +30044,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1644840208.webp",
+            "sockets": [
+              "assets/maxroll/2670646987.webp",
+              "assets/maxroll/2670646987.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/overwhelming",
             "slot": "Arma de duas mãos",
@@ -29948,6 +30227,7 @@ const catalog = [
             "rarity": "legendary",
             "group": "Talismãs",
             "image": "assets/maxroll/3708723295.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Selo",
@@ -30050,6 +30330,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427712.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 1",
@@ -30176,6 +30457,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427712.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 2",
@@ -30302,6 +30584,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/2496812522.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 3",
@@ -30428,6 +30711,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/2496812524.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 4",
@@ -30554,6 +30838,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427713.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 5",
@@ -30680,6 +30965,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/2496812525.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 6",
@@ -30806,7 +31092,7 @@ const catalog = [
             "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/3128664807.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Igni",
@@ -30866,7 +31152,7 @@ const catalog = [
             "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/2231096139.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Ohm",
@@ -30926,7 +31212,7 @@ const catalog = [
             "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/3128664768.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Cir",
@@ -30986,7 +31272,7 @@ const catalog = [
             "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096072.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Gar",
@@ -31934,6 +32220,10 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/243620973.webp",
+            "sockets": [
+              "assets/maxroll/3040088120.webp",
+              "assets/maxroll/3742036252.webp"
+            ],
             "origin": "Chefe de covil: Urivar. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
             "slot": "Elmo",
@@ -32137,6 +32427,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1818972181.webp",
+            "sockets": [
+              "assets/maxroll/2395044497.webp",
+              "assets/maxroll/3494311289.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/nefarious",
             "slot": "Peitoral",
@@ -32352,6 +32646,7 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/595318239.webp",
+            "sockets": [],
             "origin": "Chefe de covil: Grigoire, The Galvanic Saint. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://d4guides.gg/en/database/items/paingorgers-gauntlets",
             "slot": "Luvas",
@@ -32483,6 +32778,10 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/3876655668.webp",
+            "sockets": [
+              "assets/maxroll/4195971865.webp",
+              "assets/maxroll/4195971865.webp"
+            ],
             "origin": "Chefe de covil: Duriel, King of Maggots. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
             "slot": "Calças",
@@ -32665,6 +32964,7 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1935595973.webp",
+            "sockets": [],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/bane-link",
             "slot": "Botas",
@@ -32808,6 +33108,9 @@ const catalog = [
             "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/1817871736.webp",
+            "sockets": [
+              "assets/maxroll/2670646988.webp"
+            ],
             "origin": "Chefe de covil: Bartuc. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
             "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
             "slot": "Amuleto",
@@ -32978,6 +33281,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
+            "sockets": [
+              "assets/maxroll/2670646988.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/calamity",
             "slot": "Anel 1",
@@ -33148,6 +33454,9 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
+            "sockets": [
+              "assets/maxroll/2670646988.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/moonrise",
             "slot": "Anel 2",
@@ -33318,6 +33627,10 @@ const catalog = [
             "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1644840208.webp",
+            "sockets": [
+              "assets/maxroll/2670646988.webp",
+              "assets/maxroll/2670646988.webp"
+            ],
             "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
             "source": "https://d4guides.gg/en/database/aspects/overwhelming",
             "slot": "Arma de duas mãos",
@@ -33512,6 +33825,7 @@ const catalog = [
             "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/2547402034.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Selo",
@@ -33626,6 +33940,7 @@ const catalog = [
             "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/3921422163.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 1",
@@ -33740,6 +34055,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427712.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 2",
@@ -33866,6 +34182,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427711.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 3",
@@ -33992,6 +34309,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427714.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 4",
@@ -34118,6 +34436,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427713.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 5",
@@ -34244,6 +34563,7 @@ const catalog = [
             "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/2496812525.webp",
+            "sockets": [],
             "origin": "",
             "source": "",
             "slot": "Berloque 6",
@@ -34370,7 +34690,7 @@ const catalog = [
             "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/3128664807.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Igni",
@@ -34430,7 +34750,7 @@ const catalog = [
             "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/2231096139.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Ohm",
@@ -34490,7 +34810,7 @@ const catalog = [
             "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/3128664768.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Cir",
@@ -34550,7 +34870,7 @@ const catalog = [
             "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096072.webp",
-            "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+            "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
             "slot": "Runa",
             "base": "Runa",
             "name": "Gar",
