@@ -26,7 +26,11 @@
       "perMachine": false,
       "allowToChangeInstallationDirectory": true,
       "deleteAppDataOnUninstall": false,
-      "artifactName": "Sanctuary-Companion-Setup.${ext}"
+      "artifactName": "Sanctuary-Companion-Setup.${ext}",
+      "installerIcon": "assets/icon.ico",
+      "uninstallerIcon": "assets/icon.ico",
+      "installerHeaderIcon": "assets/icon.ico",
+      "shortcutName": "Sanctuary Companion"
     },
     "files": [
       "assets/**",
