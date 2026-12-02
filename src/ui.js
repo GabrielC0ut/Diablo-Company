@@ -127,7 +127,7 @@ function show(){
   html='<div class="layout'+(wide?' wide':'')+'">'+sidebar()+titlebar(build)+'<main class="middle page-'+esc(page.replace(/\W+/g,'-'))+'">'+body+'</main>'+(wide?'':details(ctx))+'</div>';
  }
  root.innerHTML=html;
- tipEl?.classList.remove('on');
+ document.querySelector('.tip.on')?.classList.remove('on');
  translateDom(root);
  if(el('results'))results();
 }
