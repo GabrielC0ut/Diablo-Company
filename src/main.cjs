@@ -1,4 +1,4 @@
-const { app, BrowserWindow, globalShortcut, ipcMain, screen, shell } = require('electron');
+const { app, BrowserWindow, globalShortcut, ipcMain, screen, shell, Tray, Menu, nativeImage } = require('electron');
 const fs = require('node:fs');
 const path = require('node:path');
 const { autoUpdater } = require('electron-updater');
@@ -26,13 +26,35 @@ function lock(value) {
 }
 // No modo overlay a janela principal é descarregada (libera memória); ela recarrega ao voltar.
 const INDEX = path.join(__dirname, '../index.html');
-let mainBounds = null, closingForOverlay = false;
+let mainBounds = null, closingForOverlay = false, quitting = false, tray = null, hinted = false;
+app.on('before-quit', () => { quitting = true; });
+function trayHint() {
+  if (hinted || !tray) return; hinted = true;
+  try { tray.displayBalloon?.({ title: 'Sanctuary Companion', content: 'Continua aberto na bandeja. Ctrl+D mostra o app por cima do jogo.', iconType: 'info' }); } catch {}
+}
+function createTray() {
+  const icon = nativeImage.createFromPath(path.join(__dirname, '../assets', process.platform === 'win32' ? 'tray-16.png' : 'tray-32.png'));
+  tray = new Tray(icon);
+  tray.setToolTip('Sanctuary Companion · Ctrl+D mostra/esconde');
+  const menu = () => Menu.buildFromTemplate([
+    { label: 'Abrir', click: () => { setOnTop(false); showOverview(); } },
+    { label: 'Mostrar por cima do jogo (Ctrl+D)', click: () => toggleOverlay() },
+    { type: 'separator' },
+    { label: 'Sair', click: () => { quitting = true; app.quit(); } }
+  ]);
+  tray.setContextMenu(menu());
+  tray.on('click', () => { setOnTop(false); showOverview(); });
+}
 function openMain() {
   main = create(false);
   if (mainBounds) main.setBounds(mainBounds);
   main.once('ready-to-show', () => { main.show(); main.focus(); });
-  main.on('close', () => { mainBounds = main.getBounds(); });
-  main.on('closed', () => { if (!closingForOverlay) app.quit(); closingForOverlay = false; main = null; });
+  // Fechar (X) não encerra: o app vai para a bandeja do sistema e o Ctrl+D continua funcionando.
+  main.on('close', e => {
+    mainBounds = main.getBounds();
+    if (!quitting && !closingForOverlay) { e.preventDefault(); setOnTop(false); main.hide(); trayHint(); }
+  });
+  main.on('closed', () => { if (!closingForOverlay && quitting) app.quit(); closingForOverlay = false; main = null; });
 }
 function showOverview() {
   overlay.hide();
@@ -97,8 +119,8 @@ else {
     let checkNow=()=>{message('Atualizações disponíveis na edição instalada.');};
     ipcMain.on('check-update',()=>checkNow());
     ipcMain.on('url',(_,url)=>{try { const u=new URL(url); if(u.protocol==='https:' && ['maxroll.gg','d4guides.gg'].includes(u.hostname)) shell.openExternal(u.href); }catch{} });
-    ipcMain.on('restart',()=>{if(readyUpdate) autoUpdater.quitAndInstall();});
-    overlay=create(true); openMain();
+    ipcMain.on('restart',()=>{if(readyUpdate){quitting=true;autoUpdater.quitAndInstall();}});
+    overlay=create(true); openMain(); createTray();
     overlay.setAlwaysOnTop(true,'screen-saver');
     let currentKeys=[], hasShortcuts=false;
     function register(keys) {

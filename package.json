@@ -34,7 +34,10 @@
       "index.html",
       "package.json",
       "overlay.html"
-    ]
+    ],
+    "win": {
+      "icon": "assets/icon.ico"
+    }
   },
   "dependencies": {
     "electron-updater": "6.8.11"
