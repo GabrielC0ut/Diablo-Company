@@ -189,7 +189,14 @@ const UI_EN = {
 "Glyph leveling priority": "Glyph leveling priority",
 "Prioridade de glifos": "Glyph priority",
 "Requisito (comprado no raio):": "Requirement (purchased in radius):",
-"mais": "more"
+"mais": "more",
+"Fixar": "Pin",
+"Fixado": "Pinned",
+"Objetivo fixado": "Pinned goal",
+"Próximo objetivo": "Next goal",
+"Nenhum objetivo fixado. Fixe uma peça para acompanhá-la no overlay.": "No goal pinned. Pin a piece to track it in the overlay.",
+"Todas as peças estão equipadas.": "Every piece is equipped.",
+"Grupo concluído.": "Group complete."
 };
 const UI_EN_RULES = [
   [/^Baixando atualização (.*)…$/, "Downloading update $1…"],
