@@ -27,6 +27,7 @@ const iconPaths={
  tree:'<path d="M12 21v-8M12 13c-4 0-7-2-7-5 2 0 4 1 5 3-1-3 0-6 2-8 2 2 3 5 2 8 1-2 3-3 5-3 0 3-3 5-7 5z"/>',
  link:'<path d="M14 4h6v6M20 4l-9 9M18 14v6H4V6h6"/>',
  overlay:'<rect x="3" y="4" width="18" height="14" rx="1"/><rect x="12" y="7" width="7" height="5"/>',
+ book:'<path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/>',
  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4.5 4-7 8-7s7 2.5 8 7"/>'
 };
 function ico(name,cls=''){return '<svg class="ico '+cls+'" viewBox="0 0 24 24" aria-hidden="true">'+(iconPaths[name]||'')+'</svg>';}

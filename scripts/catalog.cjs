@@ -13,7 +13,7 @@ for(const file of fs.readdirSync(dir).filter(f=>f.endsWith('.json')).sort()){
       const items=new Set();
       for(const i of v.items){
         assert(i.id && !items.has(i.id) && i.slot && i.name && fs.existsSync(i.image));items.add(i.id);
-        assert(['Equipamentos','Runas','Habilidades'].includes(i.group));
+        assert(['Equipamentos','Runas','Habilidades','Talismãs'].includes(i.group));
         if(i.group==='Equipamentos')assert(['left','right'].includes(i.side));
         if(i.origin)assert(i.source.startsWith('https://'));
       }

@@ -259,3 +259,24 @@ dialog input{display:block;margin:8px 0;width:260px}
 .sock p{margin:0}
 .sockhead{color:#d9d3c7}.sockhead b{color:#e9c06a;font-weight:400}
 .tone-legendary{color:#e8a22a}.tone-rare{color:#b46bf0}.tone-muted{color:#8f877b}
+
+/* ---------- Tooltip extras & guia ---------- */
+.tip li.greater>span{color:#f3c56a}
+.tip .mk.gr{color:#f3a73a;font-size:12px}
+.tip .mk.cube{color:#c58cf0;font-size:12px}
+.tip li.horadric span{color:#c9a6ef}
+.tip li.skill span{color:#d9d3c7}
+.tip .flavor{margin:10px 0 0;color:#a2865d;font-style:italic;font-size:14px}
+.goal{margin:2px 0 0;padding-left:16px;font-size:14px;line-height:1.45;color:#d0c8ba}
+.goal li.tempered{color:#cbd4e8}.goal li.greater{color:#f3c56a}
+.goal em{font-style:normal;color:#9fa8ff}
+.guidehead{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.small{font-size:12px}
+.guidetabs{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.guidetabs button{padding:7px 14px;border:1px solid #3b342a;border-radius:4px;background:#171512;color:#cfc6b5}
+.guidetabs button.on{border-color:#d29a39;color:#ffd08a;background:#2a1f12}
+.guidetext{max-width:980px;line-height:1.6;font-size:15px;color:#d7cfc1}
+.guidetext h4{font:400 21px var(--serif);color:var(--gold2);margin:18px 0 6px}
+.guidetext ul{margin:4px 0 10px;padding-left:20px}
+.guidetext details{border:1px solid #2c2924;border-radius:4px;padding:10px 14px;margin:8px 0;background:#161513}
+.guidetext summary{cursor:pointer;color:#efc480;font-weight:600}

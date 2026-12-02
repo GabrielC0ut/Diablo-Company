@@ -10,7 +10,8 @@
     "release": "node scripts/release.cjs",
     "test": "node scripts/check.cjs",
     "predist": "node scripts/catalog.cjs",
-    "prerelease": "node scripts/catalog.cjs"
+    "prerelease": "node scripts/catalog.cjs",
+    "import": "node scripts/import-maxroll.cjs"
   },
   "devDependencies": {
     "electron": "39.8.10",

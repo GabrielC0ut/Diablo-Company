@@ -13,7 +13,7 @@ function save(){
 function context(){
   data.profiles??=['Meu personagem'];data.profile??=data.profiles[0];data.progress??={};
   const build=catalog.find(b=>b.id===data.build)||catalog[0];
-  const variant=build.variants.find(v=>v.id===data.variant)||build.variants[0];
+  const variant=build.variants.find(v=>v.id===data.variant)||build.variants.find(v=>/endgame/i.test(v.name))||build.variants[0];
   const key=JSON.stringify([data.profile,build.id,variant.id]);
   const progress=data.progress[key]??={done:[],pin:''};
   progress.state??={};
@@ -42,9 +42,9 @@ function options(list,current){return list.map(([id,name])=>'<option value="'+es
 const NAV=[
  ['Visão geral','Minhas builds','builds'],['Planejador','Planejador','planner'],['Equipamentos','Itens','items'],
  ['Aspectos','Aspectos','aspects'],['Runas','Runas','runes'],['Árvore de habilidades','Habilidades','skills'],
- ['Paragon','Paragon','paragon'],['Mapa do mundo','Mapa do mundo','map']
+ ['Paragon','Paragon','paragon'],['Talismãs','Talismãs','star'],['Guia','Guia da build','book'],['Mapa do mundo','Mapa do mundo','map']
 ];
-const WIDE=['Paragon','Árvore de habilidades','Mapa do mundo','Catálogo','Configurações'];
+const WIDE=['Paragon','Árvore de habilidades','Mapa do mundo','Catálogo','Configurações','Guia'];
 function frame(i,cls=''){return '<span class="frame '+cls+'"><img src="'+esc(i.image)+'" alt=""></span>';}
 function sidebar(){
  const nav=NAV.map(([id,label,icon])=>button('page',ico(icon)+'<span>'+label+'</span>','nav'+(page===id?' active':''),id)).join('');
@@ -82,17 +82,19 @@ function details(ctx){
   return action?button(action,inner,'dcard',val):'<section class="dcard">'+inner+'</section>';
  };
  const seg='<div class="seg" role="group" aria-label="Estado da peça">'+Object.keys(STATES).map(k=>button('state',ico(STATES[k].icon)+stateLabel(item,k),'segbtn '+STATES[k].cls+(k===s?' on':''),item.id+'|'+k,' aria-pressed="'+(k===s)+'"')).join('')+'</div>';
- const goal=equip?esc(item.base)+' com o aspecto '+esc(item.name)+'. Afixos ideais a conferir no guia da build.'
-  :item.group==='Runas'?'Engastar a runa '+esc(item.name)+' conforme o guia da build.':'Colocar esta habilidade na barra conforme o guia da build.';
+ const stats=(item.tip?.affixes||[]).filter(a=>!a.kind||a.kind==='tempered');
+ const goal=stats.length?'<ul class="goal">'+stats.map(a=>'<li class="'+(a.kind||'')+(a.greater?' greater':'')+'">'+fmt(a.text)+'</li>').join('')+'</ul>'
+  :equip?esc(item.base)+'. Atributos a conferir no guia da build.':item.group==='Runas'?'Engastar a runa '+esc(item.name)+' conforme o guia da build.':'Colocar esta habilidade na barra conforme o guia da build.';
+ const aspectText=(item.tip?.affixes||[]).filter(a=>a.kind==='aspect').map(a=>fmt(a.text)).join('<br>');
  const aspectId='aspect/'+item.id, aspectDone=progress.guideChecks?.includes(aspectId);
- const aspect=equip?button('guidecheck',ico('flame','cardico fire')+'<div class="cardbody"><h3>'+(aspectDone?'Aspecto obtido':'Aspecto pendente')+'</h3><div class="aspect"><span class="frame small">'+ico('aspects')+'</span><div><b>'+esc(item.name)+'</b><p>'+(aspectDone?'Marcado como obtido. Clique para desmarcar.':'Clique quando tiver o aspecto no Códice ou numa peça.')+'</p></div></div></div>'+ico(aspectDone?'check':'chevron','chev'),'dcard',aspectId):'';
+ const aspect=equip?button('guidecheck',ico('flame','cardico fire')+'<div class="cardbody"><h3>'+(/Único|Mítico/.test(item.base)?(aspectDone?'Poder único obtido':'Poder único'):(aspectDone?'Aspecto obtido':'Aspecto pendente'))+'</h3><div class="aspect"><span class="frame small">'+ico('aspects')+'</span><div><b>'+esc(item.name)+'</b><p>'+(aspectText||(aspectDone?'Marcado como obtido. Clique para desmarcar.':'Clique quando tiver o aspecto no Códice ou numa peça.'))+'</p></div></div></div>'+ico(aspectDone?'check':'chevron','chev'),'dcard',aspectId):'';
  const chips=item.origin?'<p>'+esc(item.origin)+'</p>':'<div class="chips"><span class="chip">'+ico('dungeon')+'Origem ainda não cadastrada</span></div>';
  const where=card('pin','gold','Onde conseguir',chips,'','',false);
  const source=item.source?card('link','gold','Fonte confirmada','<p>Abrir a página de referência deste item.</p>','url',item.source):card('question','muted','Fonte a confirmar','<p>A fonte exata '+(equip?'deste aspecto':'deste item')+' ainda não foi confirmada.</p>','','',false);
  const pinned=progress.pin===item.id;
  return '<aside class="detail"><div class="dhead">'+frame(item,'big')+'<div class="dtitle"><h2>'+esc(item.group==='Runas'?item.name:item.slot)+'</h2><p>'+esc(equip?item.base:item.group==='Runas'?'Runa':item.name)+'</p></div>'+badge(item,s).replace('class="status','class="status pill')+'</div>'+
-  card('checkcircle','ok',equip?'Sua peça':'Seu progresso','<p>'+esc(item.base)+(equip?' · '+esc(/^aspecto/i.test(item.name)?item.name:'Aspecto '+item.name):'')+'</p>'+seg,'','',false)+
-  card('target','gold','Objetivo da build','<p>'+goal+'</p>','url',build.guide)+aspect+where+source+
+  card('checkcircle','ok',equip?'Sua peça':'Seu progresso','<p>'+esc(item.base)+(equip?' · '+esc(/Único|Mítico/.test(item.base)||/^aspecto/i.test(item.name)?item.name:'Aspecto '+item.name):'')+'</p>'+seg,'','',false)+
+  card('target','gold','Objetivo da build',(goal.startsWith('<ul')?goal:'<p>'+goal+'</p>'),'url',build.guide)+aspect+where+source+
   button('pin',ico('layers','cardico muted')+'<h3>Fixar no overlay</h3><span class="switch'+(pinned?' on':'')+'" role="switch" aria-checked="'+pinned+'"></span>','dcard toggle',item.id)+
   '<div class="dlinks">'+button('compact',ico('overlay')+'Abrir overlay compacto','dlink')+button('url',ico('link')+'Guia no Maxroll','dlink',build.guide)+'</div></aside>';
 }
@@ -112,6 +114,8 @@ function show(){
   else if(page==='Configurações')body=settings();
   else if(page==='Equipamentos')body=listPage('Itens',items.filter(i=>i.group==='Equipamentos'),ctx);
   else if(page==='Runas')body=listPage('Runas',items.filter(i=>i.group==='Runas'),ctx);
+  else if(page==='Talismãs')body=listPage('Talismãs',items.filter(i=>i.group==='Talismãs'),ctx);
+  else if(page==='Guia')body=buildGuide(ctx);
   else body='<div class="guide">'+guidePage(page,ctx)+'</div>';
   const wide=WIDE.includes(page);
   html='<div class="layout'+(wide?' wide':'')+'">'+sidebar()+titlebar(build)+'<main class="middle page-'+esc(page.replace(/\W+/g,'-'))+'">'+body+'</main>'+(wide?'':details(ctx))+'</div>';
@@ -133,6 +137,7 @@ root.onclick=e=>{
  const a=btn.dataset.action,v=btn.dataset.value,{progress,done}=context();
  if(a==='guidecheck'){progress.guideChecks??=[];progress.guideChecks=progress.guideChecks.includes(v)?progress.guideChecks.filter(k=>k!==v):[...progress.guideChecks,v];save();}
  if(a==='select')selected=v;
+ if(a==='guidetab')guideTab=v;
  if(a==='page'){page=v;if(v==='Mapa do mundo')openWorldMap();}
  if(a==='worldmap')openWorldMap();
  if(a==='branch')branchIndex=Number(v);
@@ -179,16 +184,17 @@ root.addEventListener('keydown',e=>{
 
 // ---------- Item tooltip (game-style, shown on hover) ----------
 const tipEl=document.createElement('div');tipEl.className='tip';tipEl.setAttribute('role','tooltip');document.body.append(tipEl);
-function fmt(text){return esc(text).replace(/\{([^}]+)\}/g,'<em>$1</em>').replace(/__([^_]+)__/g,'<u>$1</u>').replace(/(\[[^\]]+\])/g,'<span class="rng">$1</span>');}
+function fmt(text){return esc(text).replace(/\{([^}]+)\}/g,'<em>$1</em>').replace(/__([^_]+)__/g,'<u>$1</u>').replace(/(\[[^\]]+\])/g,'<span class="rng">$1</span>').replace(/\n/g,'<br>');}
+const runeSrc=r=>r.includes('/')?r:'assets/'+r+'.webp';
 function tipHtml(i){
  const t=i.tip;
  if(!t)return '<h4>'+esc(i.slot)+'</h4><p class="tip-type">'+esc(i.base)+'</p><hr><p class="tip-aspect">'+(i.group==='Equipamentos'?esc(/^aspecto/i.test(i.name)?i.name:'Aspecto: '+i.name):esc(i.name))+'</p><p class="tip-muted">Atributos ainda não cadastrados para esta peça.</p>';
- const mark={tempered:'<i class="mk anvil"><svg viewBox="0 0 24 14"><path d="M0 2h18l6-2v3l-5 3v3h-4l2 5H7l2-5H5C2 9 0 6 0 2z"/></svg></i>',aspect:'<i class="mk star">★</i>'};
+ const mark={horadric:'<i class="mk cube">◈</i>',skill:'<i class="mk dot">·</i>',tempered:'<i class="mk anvil"><svg viewBox="0 0 24 14"><path d="M0 2h18l6-2v3l-5 3v3h-4l2 5H7l2-5H5C2 9 0 6 0 2z"/></svg></i>',aspect:'<i class="mk star">★</i>'};
  return '<h4>'+esc(t.name)+'</h4><p class="tip-type">'+esc(t.type)+'</p>'+(t.power?'<p class="tip-power">'+esc(t.power)+'</p>':'')+'<hr>'+
   (t.base?'<p class="tip-base">'+esc(t.base)+'</p>':'')+
-  '<ul>'+(t.affixes||[]).map(a=>'<li class="'+(a.kind||'')+'">'+(mark[a.kind]||'<i class="mk dot">◆</i>')+'<span>'+fmt(a.text)+(a.range?' <span class="rng">'+esc(a.range)+'</span>':'')+'</span></li>').join('')+'</ul>'+
-  (t.sockets||[]).map(s=>'<div class="sock"><span class="runes">'+s.runes.map(r=>'<img src="assets/'+esc(r)+'.webp" alt="">').join('')+'</span><div><p class="sockhead"><b>'+esc(s.name)+'</b> <span class="rng">'+esc(s.cost||'')+'</span> - <b>'+esc(s.title)+'</b></p>'+
-   (s.lines||[]).map(l=>'<p class="tone-'+esc(l.tone||'')+'">'+fmt(l.text)+'</p>').join('')+'</div></div>').join('');
+  '<ul>'+(t.affixes||[]).map(a=>'<li class="'+(a.kind||'')+(a.greater?' greater':'')+'">'+(a.greater&&!a.kind?'<i class="mk gr">✦</i>':mark[a.kind]||'<i class="mk dot">◆</i>')+'<span>'+fmt(a.text)+(a.range?' <span class="rng">'+esc(a.range)+'</span>':'')+'</span></li>').join('')+'</ul>'+
+  (t.sockets||[]).map(s=>'<div class="sock"><span class="runes">'+s.runes.map(r=>'<img src="'+esc(runeSrc(r))+'" alt="">').join('')+'</span><div><p class="sockhead"><b>'+esc(s.name)+'</b> <span class="rng">'+esc(s.cost||'')+'</span>'+(s.title?' - <b>'+esc(s.title)+'</b>':'')+'</p>'+
+   (s.lines||[]).map(l=>'<p class="tone-'+esc(l.tone||'')+'">'+fmt(l.text)+'</p>').join('')+'</div></div>').join('')+(t.flavor?'<p class="flavor">'+esc(t.flavor)+'</p>':'');
 }
 function placeTip(target){
  const z=parseFloat(root.style.zoom)||1, r=target.getBoundingClientRect();
@@ -205,3 +211,29 @@ root.addEventListener('mouseover',e=>{
 });
 root.addEventListener('mouseout',e=>{const b=e.target.closest('.slot,.tile,.frame.big');if(b&&!b.contains(e.relatedTarget))tipEl.classList.remove('on');});
 root.addEventListener('click',()=>tipEl.classList.remove('on'),true);
+
+// ---------- Guia da build (notas importadas do Maxroll) ----------
+const NOTE_TITLES={equipment:'Equipamentos',skills:'Habilidades',paragon:'Paragon',mercenary:'Mercenário',warPlans:'Planos de guerra',lootFilter:'Filtro de itens',rotation:'Rotação'};
+let guideTab='';
+function noteBlocks(list){
+ let html='',open=false;
+ for(const b of list||[]){
+  if(b.t==='li'){if(!open){html+='<ul>';open=true;}html+='<li>'+esc(b.text)+'</li>';continue;}
+  if(open){html+='</ul>';open=false;}
+  html+=b.t==='h'?'<h4>'+esc(b.text)+'</h4>':'<p>'+esc(b.text)+'</p>';
+ }
+ return html+(open?'</ul>':'');
+}
+function buildGuide(ctx){
+ const {build,variant}=ctx, notes=variant.notes||{};
+ const tabs=[['intro','Introdução'],...Object.keys(notes).filter(k=>notes[k]?.length).map(k=>[k,NOTE_TITLES[k]||k]),...(variant.faqs?.length?[['faq','FAQ']]:[]),...(build.changelog?.length?[['changelog','Changelog']]:[])];
+ if(!tabs.some(([k])=>k===guideTab))guideTab='intro';
+ let body='';
+ if(guideTab==='intro')body=noteBlocks(build.intro)+(variant.mercenary?'<h4>Mercenários</h4><p>Contratado: <b>'+esc(variant.mercenary.hired)+'</b> · Reforço: <b>'+esc(variant.mercenary.reinforcement)+'</b></p>':'');
+ else if(guideTab==='faq')body=variant.faqs.map(f=>'<details><summary>'+esc(f.title)+'</summary>'+noteBlocks(f.body)+'</details>').join('');
+ else if(guideTab==='changelog')body=build.changelog.map(c=>'<h4>'+esc(c.date)+'</h4>'+noteBlocks(c.body)).join('');
+ else body=noteBlocks(notes[guideTab]);
+ const src=build.source?'<p class="muted small">Fonte: Maxroll · perfil '+esc(build.source.profile)+' · Temporada '+esc(build.source.season)+' · atualizado '+esc(build.source.updated)+'</p>':'';
+ return '<div class="guidehead"><h2 class="pagetitle">Guia da build · '+esc(variant.name)+'</h2>'+button('url',ico('link')+'Abrir no Maxroll','action',build.guide)+'</div>'+src+
+  '<div class="guidetabs">'+tabs.map(([k,l])=>button('guidetab',esc(l),k===guideTab?'on':'',k)).join('')+'</div><article class="guidetext">'+body+'</article>';
+}
