@@ -58,7 +58,18 @@ const SLOTS = {
   24: ['charm4', '', 'Berloque 4', 'Charm 4'], 25: ['charm5', '', 'Berloque 5', 'Charm 5'], 26: ['charm6', '', 'Berloque 6', 'Charm 6']
 };
 const ORDER = [4, 5, 13, 14, 15, 8, 6, 18, 16, 17, 9, 11, 12, 7, 10, 20, 21, 22, 23, 24, 25, 26];
-const RARITY = { en: ['Common', 'Legendary', 'Unique', 'Set', 'Mythic'], pt: ['Comum', 'Lendário', 'Único', 'de Conjunto', 'Mítico'] };
+const RARITY = { en: { common: 'Common', rare: 'Rare', legendary: 'Legendary', unique: 'Unique', set: 'Set', mythic: 'Mythic Unique' },
+  pt: { common: 'Comum', rare: 'Raro', legendary: 'Lendário', unique: 'Único', set: 'de Conjunto', mythic: 'Único Mítico' } };
+// Raridade do item no planner: o campo "mythic" marca únicos elevados a Mítico; magicType 4 já é Mítico (selo, tocha…).
+const rarityOf = (it, def) => it.mythic || def.magicType === 4 ? 'mythic' : ['common', 'legendary', 'unique', 'set'][def.magicType] || 'legendary';
+const TWO_HANDED = /2H|Polearm|Staff|Bow|Crossbow|Glaive|Quarterstaff/;
+// Nome do espaço da arma pelo tipo do item (o mesmo número de espaço muda de classe para classe).
+function weaponSlot(slotNo, type) {
+  if (![6, 7, 10].includes(+slotNo)) return null;
+  if (TWO_HANDED.test(type)) return ['Arma de duas mãos', 'Two-Handed Weapon'];
+  if (/Shield|Focus|Totem/.test(type)) return ['Mão secundária', 'Off-Hand'];
+  return +slotNo === 6 ? ['Arma principal', 'Main Hand'] : ['Arma de uma mão', 'One-Handed Weapon'];
+}
 const RESOURCE = { en: ['Mana', 'Fury', 'Energy', 'Essence', 'Spirit', 'Faith', 'Wrath'], pt: ['Mana', 'Fúria', 'Energia', 'Essência', 'Espírito', 'Fé', 'Ira'] };
 const DAMAGE = { en: ['Physical', 'Fire', 'Lightning', 'Cold', 'Poison', 'Shadow', 'Holy'], pt: ['Física', 'Fogo', 'Raio', 'Frio', 'Veneno', 'Sombra', 'Sagrado'] };
 const WORD = {
@@ -118,7 +129,8 @@ async function importBuild(entry, D, T) {
   async function item(slotNo, it) {
     const def = D.items[it.id] || {};
     const [id, side, slotPt, slotEn] = SLOTS[slotNo] || ['slot' + slotNo, '', 'Slot ' + slotNo, 'Slot ' + slotNo];
-    const unique = def.magicType >= 2 && !/Talisman_Charm_Set/.test(it.id);
+    const rarity = rarityOf(it, def), unique = ['unique', 'mythic'].includes(rarity) && !/Talisman_Charm_Set/.test(it.id);
+    const wslot = weaponSlot(slotNo, def.type);
     const aspectKey = it.aspects?.[0] && affixById[it.aspects[0].nid];
     const image = await icon(def.images?.[classIdx]?.male || def.image);
     const sock = {};
@@ -126,7 +138,7 @@ async function importBuild(entry, D, T) {
     const i18n = {};
     for (const L of ['en', 'pt']) {
       const X = T[L], txt = X.items[it.id] || {}, typeName = clean(X.itemTypes[def.type]?.name || def.type || '');
-      const rarity = RARITY[L][def.magicType] ?? RARITY[L][1];
+      const rlabel = RARITY[L][rarity];
       const suffix = clean(aspectKey ? X.affixes[aspectKey]?.suffix : '');
       const affixes = [];
       for (const a of it.explicits || []) { const l = affixLine(a, '', L); if (l) affixes.push(l); }
@@ -142,15 +154,15 @@ async function importBuild(entry, D, T) {
       for (const g of (it.sockets || []).filter(s => s && !/^Rune_/.test(s))) sockets.push({ runes: [sock[g]], name: clean(X.items[g]?.name || g), title: '', lines: [] });
       const base = clean(txt.name);
       i18n[L] = {
-        slot: L === 'pt' ? slotPt : slotEn,
-        base: L === 'pt' ? [typeName, rarity].join(' ') : [rarity, typeName].join(' '),
+        slot: wslot ? wslot[L === 'pt' ? 0 : 1] : (L === 'pt' ? slotPt : slotEn),
+        base: L === 'pt' ? [typeName, rlabel].join(' ') : [rlabel, typeName].join(' '),
         name: unique ? base : (suffix ? suffix.replace(/^(of (the )?|d[aeo]s? )/i, '') : (it.name || base)),
         tip: { name: unique ? base : (L === 'pt' ? [base, suffix] : [base, suffix]).filter(Boolean).join(' '),
-          type: L === 'pt' ? typeName + ' ' + rarity : rarity + ' ' + typeName, power: it.power ? WORD[L].power(it.power) : '',
+          type: L === 'pt' ? typeName + ' ' + rlabel : rlabel + ' ' + typeName, power: it.power ? WORD[L].power(it.power) : '',
           affixes, sockets, flavor: clean(txt.flavor) }
       };
     }
-    return { id, side, group: slotNo >= 20 ? 'Talismãs' : 'Equipamentos', image, origin: '', source: '', ...i18n.pt, i18n };
+    return { id, side, rarity, group: slotNo >= 20 ? 'Talismãs' : 'Equipamentos', image, origin: '', source: '', ...i18n.pt, i18n };
   }
   async function rune(s, slotNo) {
     const i18n = {};
@@ -159,7 +171,7 @@ async function importBuild(entry, D, T) {
       i18n[L] = { slot: WORD[L].rune, base: WORD[L].rune, name, origin: WORD[L].socketed(SLOTS[slotNo]?.[L === 'pt' ? 2 : 3] || slotNo),
         tip: { name, type: clean(X.itemTypes[D.items[s]?.type]?.name || WORD[L].rune), power: '', affixes: [{ text: gameText(X.items[s]?.rune?.desc || '', [], L), kind: 'aspect' }], sockets: [] } };
     }
-    return { id: 'rune-' + s, side: '', group: 'Runas', image: await icon(D.items[s]?.image), source: url, ...i18n.pt, i18n };
+    return { id: 'rune-' + s, side: '', rarity: ['common', 'magic', 'rare', 'legendary'][D.items[s]?.rune?.rarity] || 'rare', group: 'Runas', image: await icon(D.items[s]?.image), source: url, ...i18n.pt, i18n };
   }
   async function skill(id) {
     const i18n = {};
