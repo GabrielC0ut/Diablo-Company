@@ -35,7 +35,7 @@ O atalho padrão deve ser curto. Atualmente Ctrl+D alterna o overlay, e Ctrl+Shi
 - data/seasons/reference.json é a fonte do catálogo, compilada para src/catalog.js.
 - assets contém imagens locais, com origens registradas em docs/ASSETS.md.
 - scripts/catalog.cjs valida e gera o catálogo.
-- scripts/check.cjs verifica catálogo, sintaxe JavaScript e consistência de versão.
+- scripts/check.cjs verifica catálogo, sintaxe JavaScript e consistência de versão. Cada push na main publica o instalador na release "latest".
 - .github/workflows/check.yml valida pushes e pull requests.
 - .github/workflows/release.yml compila e publica o instalador ao receber uma tag vX.Y.Z.
 - scripts/release.cjs obtém o destino do updater de GITHUB_REPOSITORY.

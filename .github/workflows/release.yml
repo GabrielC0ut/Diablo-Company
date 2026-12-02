@@ -1,9 +1,16 @@
 name: Windows release
+# Cada push na main compila o instalador e atualiza a release fixa "latest"
+# (mesmo modelo do PoE2 Craft Advisor). Link estável:
+# https://github.com/<dono>/<repo>/releases/latest/download/Sanctuary-Companion-Setup.exe
 on:
   push:
-    tags: ['v*']
+    branches: [main]
+  workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: release-latest
+  cancel-in-progress: false
 jobs:
   release:
     runs-on: windows-latest
@@ -15,16 +22,19 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
+      - name: Versão a partir do número da execução (o atualizador compara)
+        shell: bash
+        run: npm pkg set version=0.4.${{ github.run_number }}
       - run: npm run release
-      - name: Publicar instalador e manifesto
-        shell: pwsh
+      - name: Publicar como release "latest"
+        shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          $version = (Get-Content package.json | ConvertFrom-Json).version
-          @{version=$version} | ConvertTo-Json | Set-Content dist/version.json
-          $files = @(Get-ChildItem dist/*.exe,dist/*.blockmap,dist/latest.yml,dist/version.json -ErrorAction Stop | ForEach-Object FullName)
-          # A release pode já existir (criada pelo site do GitHub): nesse caso só anexa os arquivos.
-          gh release view $env:GITHUB_REF_NAME *> $null
-          if ($LASTEXITCODE -eq 0) { gh release upload $env:GITHUB_REF_NAME @files --clobber }
-          else { gh release create $env:GITHUB_REF_NAME @files --verify-tag --generate-notes --latest }
+          v=$(node -p "require('./package.json').version")
+          node -e "require('fs').writeFileSync('dist/version.json', JSON.stringify({version: process.argv[1]}))" "$v"
+          gh release delete latest --yes --cleanup-tag || true
+          gh release create latest dist/Sanctuary-Companion-Setup.exe dist/Sanctuary-Companion-Setup.exe.blockmap dist/latest.yml dist/version.json \
+            --title "Sanctuary Companion $v" \
+            --notes "Gerado automaticamente do commit ${GITHUB_SHA::7}. Baixe Sanctuary-Companion-Setup.exe. O Windows pode avisar (app sem assinatura): Mais informações -> Executar assim mesmo." \
+            --target "$GITHUB_SHA" --latest
