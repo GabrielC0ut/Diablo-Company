@@ -129,7 +129,7 @@ async function importBuild(entry, D, T) {
   async function item(slotNo, it) {
     const def = D.items[it.id] || {};
     const [id, side, slotPt, slotEn] = SLOTS[slotNo] || ['slot' + slotNo, '', 'Slot ' + slotNo, 'Slot ' + slotNo];
-    const rarity = rarityOf(it, def), unique = ['unique', 'mythic'].includes(rarity) && !/Talisman_Charm_Set/.test(it.id);
+    const rarity = rarityOf(it, def), unique = ['unique', 'mythic', 'set'].includes(rarity);
     const wslot = weaponSlot(slotNo, def.type);
     const aspectKey = it.aspects?.[0] && affixById[it.aspects[0].nid];
     const image = await icon(def.images?.[classIdx]?.male || def.image);

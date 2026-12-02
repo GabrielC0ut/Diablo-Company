@@ -45,7 +45,7 @@ const NAV=[
  ['Paragon','Paragon','paragon'],['Talismãs','Talismãs','star'],['Guia','Guia da build','book'],['Mapa do mundo','Mapa do mundo','map']
 ];
 const WIDE=['Paragon','Árvore de habilidades','Mapa do mundo','Catálogo','Configurações','Guia'];
-function frame(i,cls=''){return '<span class="frame '+cls+'"><img src="'+esc(i.image)+'" alt=""></span>';}
+function frame(i,cls=''){return '<span class="frame '+cls+(i.rarity?' r-'+i.rarity:'')+'"><img src="'+esc(i.image)+'" alt=""></span>';}
 function sidebar(){
  const nav=NAV.map(([id,label,icon])=>button('page',ico(icon)+'<span>'+label+'</span>','nav'+(page===id?' active':''),id)).join('');
  return '<aside class="side"><div class="brand"><b>SANCTUARY</b><small>COMPANION</small></div><nav>'+nav+'</nav>'+
@@ -61,7 +61,7 @@ function titlebar(build){
 function overview(ctx){
  const {build,variant,progress,items,done,item}=ctx;
  const count=items.filter(i=>done(i.id)).length;
- const slot=i=>{const s=stateOf(progress,i);return button('select',frame(i)+'<span class="slottext"><b>'+esc(i.slot)+'</b><small>'+esc(i.base)+'</small>'+badge(i,s)+'</span>','slot'+(i.id===item.id?' selected':'')+(pendingOnly&&s==='equipado'?' dim':''),i.id);};
+ const slot=i=>{const s=stateOf(progress,i);return button('select',frame(i)+'<span class="slottext"><b>'+esc(i.slot)+'</b><small class="rt r-'+esc(i.rarity||'')+'">'+esc(i.base)+'</small>'+badge(i,s)+'</span>','slot'+(i.id===item.id?' selected':'')+(pendingOnly&&s==='equipado'?' dim':''),i.id);};
  const tile=i=>button('select',frame(i)+(i.group==='Runas'?'<b>'+esc(i.name)+'</b>':'')+(done(i.id)?'<i class="tick">'+ico('check')+'</i>':''),'tile'+(i.id===item.id?' selected':''),i.id,' title="'+esc(i.name)+'"');
  const group=g=>items.filter(i=>i.group===g);
  return '<div class="top">'+classEmblem+'<h1>'+esc(build.name)+'</h1><label class="variant">'+'<select aria-label="Variante" id="variant">'+options(build.variants.map(v=>[v.id,v.name]),variant.id)+'</select>'+ico('down')+'</label>'+
@@ -73,7 +73,7 @@ function overview(ctx){
 function listPage(title,list,ctx){
  const {progress,item}=ctx;
  return '<h2 class="pagetitle">'+title+'</h2><label class="filter"><input id="pending" type="checkbox" '+(pendingOnly?'checked':'')+'> Só pendentes</label><div class="list">'+
-  list.filter(i=>!pendingOnly||stateOf(progress,i)!=='equipado').map(i=>button('select',frame(i)+'<span class="slottext"><b>'+esc(i.slot)+'</b><small>'+esc(i.base)+' · '+esc(i.name)+'</small>'+badge(i,stateOf(progress,i))+'</span>','slot row'+(i.id===item.id?' selected':''),i.id)).join('')+'</div>';
+  list.filter(i=>!pendingOnly||stateOf(progress,i)!=='equipado').map(i=>button('select',frame(i)+'<span class="slottext"><b>'+esc(i.slot)+'</b><small><span class="rt r-'+esc(i.rarity||'')+'">'+esc(i.base)+'</span> · '+esc(i.name)+'</small>'+badge(i,stateOf(progress,i))+'</span>','slot row'+(i.id===item.id?' selected':''),i.id)).join('')+'</div>';
 }
 function details(ctx){
  const {build,progress,item}=ctx, s=stateOf(progress,item), equip=item.group==='Equipamentos';
@@ -92,7 +92,7 @@ function details(ctx){
  const where=card('pin','gold','Onde conseguir',chips,'','',false);
  const source=item.source?card('link','gold','Fonte confirmada','<p>Abrir a página de referência deste item.</p>','url',item.source):card('question','muted','Fonte a confirmar','<p>A fonte exata '+(equip?'deste aspecto':'deste item')+' ainda não foi confirmada.</p>','','',false);
  const pinned=progress.pin===item.id;
- return '<aside class="detail"><div class="dhead">'+frame(item,'big')+'<div class="dtitle"><h2>'+esc(item.group==='Runas'?item.name:item.slot)+'</h2><p>'+esc(equip?item.base:item.group==='Runas'?'Runa':item.name)+'</p></div>'+badge(item,s).replace('class="status','class="status pill')+'</div>'+
+ return '<aside class="detail"><div class="dhead">'+frame(item,'big')+'<div class="dtitle r-'+esc(item.rarity||'')+'"><h2>'+esc(item.group==='Runas'?item.name:item.slot)+'</h2><p>'+esc(equip?item.base:item.group==='Runas'?'Runa':item.name)+'</p></div>'+badge(item,s).replace('class="status','class="status pill')+'</div>'+
   card('checkcircle','ok',equip?'Sua peça':'Seu progresso','<p>'+esc(item.base)+(equip?' · '+esc(/Único|Mítico|Unique|Mythic/.test(item.base)||/^aspec/i.test(item.name)?item.name:'Aspecto '+item.name):'')+'</p>'+seg,'','',false)+
   card('target','gold','Objetivo da build',(goal.startsWith('<ul')?goal:'<p>'+goal+'</p>'),'url',build.guide)+aspect+where+source+
   button('pin',ico('layers','cardico muted')+'<h3>Fixar no overlay</h3><span class="switch'+(pinned?' on':'')+'" role="switch" aria-checked="'+pinned+'"></span>','dcard toggle',item.id)+
@@ -209,7 +209,7 @@ function placeTip(target){
 root.addEventListener('mouseover',e=>{
  const b=e.target.closest('.slot,.tile,.frame.big');if(!b||compact)return;
  const id=b.dataset.value||context().item.id, i=context().items.find(x=>x.id===id);if(!i)return;
- tipEl.innerHTML=tipHtml(i);placeTip(b);
+ tipEl.innerHTML=tipHtml(i);tipEl.className='tip r-'+(i.rarity||'');placeTip(b);
 });
 root.addEventListener('mouseout',e=>{const b=e.target.closest('.slot,.tile,.frame.big');if(b&&!b.contains(e.relatedTarget))tipEl.classList.remove('on');});
 root.addEventListener('click',()=>tipEl.classList.remove('on'),true);

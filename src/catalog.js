@@ -10,7 +10,7 @@ const catalog = [
       "profile": "n42m2s0u",
       "updated": "2026-12-02 02:51:29",
       "season": "16",
-      "importedAt": "2026-12-02T16:35:38.315Z"
+      "importedAt": "2026-12-02T17:15:02.212Z"
     },
     "intro": [
       {
@@ -79,6 +79,7 @@ const catalog = [
           {
             "id": "helm",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3213589192.webp",
             "origin": "",
@@ -270,6 +271,7 @@ const catalog = [
           {
             "id": "chest",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/184867232.webp",
             "origin": "",
@@ -461,6 +463,7 @@ const catalog = [
           {
             "id": "gloves",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1378582416.webp",
             "origin": "",
@@ -631,6 +634,7 @@ const catalog = [
           {
             "id": "pants",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2242550719.webp",
             "origin": "",
@@ -816,6 +820,7 @@ const catalog = [
           {
             "id": "boots",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/301491024.webp",
             "origin": "",
@@ -938,6 +943,7 @@ const catalog = [
           {
             "id": "weapon-2h-a",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2591328077.webp",
             "origin": "",
@@ -1135,6 +1141,7 @@ const catalog = [
           {
             "id": "amulet",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3125733805.webp",
             "origin": "",
@@ -1320,6 +1327,7 @@ const catalog = [
           {
             "id": "ring1",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
             "origin": "",
@@ -1505,6 +1513,7 @@ const catalog = [
           {
             "id": "ring2",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
             "origin": "",
@@ -1690,6 +1699,7 @@ const catalog = [
           {
             "id": "weapon-2h-b",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3423790466.webp",
             "origin": "",
@@ -1887,6 +1897,7 @@ const catalog = [
           {
             "id": "weapon-1h-a",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813484.webp",
             "origin": "",
@@ -2048,6 +2059,7 @@ const catalog = [
           {
             "id": "weapon-1h-b",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813484.webp",
             "origin": "",
@@ -2209,6 +2221,7 @@ const catalog = [
           {
             "id": "seal",
             "side": "",
+            "rarity": "legendary",
             "group": "Talismãs",
             "image": "assets/maxroll/3708723295.webp",
             "origin": "",
@@ -2283,13 +2296,14 @@ const catalog = [
           {
             "id": "charm1",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/2921518258.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 1",
             "base": "Amuleto de Conjunto",
-            "name": "Bramble Armament",
+            "name": "Fer da Técnica Experiente",
             "tip": {
               "name": "Fer da Técnica Experiente",
               "type": "Amuleto de Conjunto",
@@ -2302,7 +2316,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 1",
                 "base": "Set Charm",
-                "name": "Bramble Armament",
+                "name": "Fer of Practiced Technique",
                 "tip": {
                   "name": "Fer of Practiced Technique",
                   "type": "Set Charm",
@@ -2315,7 +2329,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 1",
                 "base": "Amuleto de Conjunto",
-                "name": "Bramble Armament",
+                "name": "Fer da Técnica Experiente",
                 "tip": {
                   "name": "Fer da Técnica Experiente",
                   "type": "Amuleto de Conjunto",
@@ -2330,13 +2344,14 @@ const catalog = [
           {
             "id": "charm2",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/2921518257.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 2",
             "base": "Amuleto de Conjunto",
-            "name": "Bramble Armament",
+            "name": "Phoba da Técnica Experiente",
             "tip": {
               "name": "Phoba da Técnica Experiente",
               "type": "Amuleto de Conjunto",
@@ -2349,7 +2364,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 2",
                 "base": "Set Charm",
-                "name": "Bramble Armament",
+                "name": "Phoba of Practiced Technique",
                 "tip": {
                   "name": "Phoba of Practiced Technique",
                   "type": "Set Charm",
@@ -2362,7 +2377,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 2",
                 "base": "Amuleto de Conjunto",
-                "name": "Bramble Armament",
+                "name": "Phoba da Técnica Experiente",
                 "tip": {
                   "name": "Phoba da Técnica Experiente",
                   "type": "Amuleto de Conjunto",
@@ -2377,13 +2392,14 @@ const catalog = [
           {
             "id": "charm3",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737296.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 3",
             "base": "Amuleto de Conjunto",
-            "name": "Odd Reaper",
+            "name": "Linta do Crisol",
             "tip": {
               "name": "Linta do Crisol",
               "type": "Amuleto de Conjunto",
@@ -2396,7 +2412,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 3",
                 "base": "Set Charm",
-                "name": "Odd Reaper",
+                "name": "Linta of the Crucible",
                 "tip": {
                   "name": "Linta of the Crucible",
                   "type": "Set Charm",
@@ -2409,7 +2425,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 3",
                 "base": "Amuleto de Conjunto",
-                "name": "Odd Reaper",
+                "name": "Linta do Crisol",
                 "tip": {
                   "name": "Linta do Crisol",
                   "type": "Amuleto de Conjunto",
@@ -2424,13 +2440,14 @@ const catalog = [
           {
             "id": "charm4",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737297.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 4",
             "base": "Amuleto de Conjunto",
-            "name": "Master's Hate",
+            "name": "Berá do Crisol",
             "tip": {
               "name": "Berá do Crisol",
               "type": "Amuleto de Conjunto",
@@ -2443,7 +2460,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 4",
                 "base": "Set Charm",
-                "name": "Master's Hate",
+                "name": "Berú of the Crucible",
                 "tip": {
                   "name": "Berú of the Crucible",
                   "type": "Set Charm",
@@ -2456,7 +2473,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 4",
                 "base": "Amuleto de Conjunto",
-                "name": "Master's Hate",
+                "name": "Berá do Crisol",
                 "tip": {
                   "name": "Berá do Crisol",
                   "type": "Amuleto de Conjunto",
@@ -2471,13 +2488,14 @@ const catalog = [
           {
             "id": "charm5",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/2921518259.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 5",
             "base": "Amuleto de Conjunto",
-            "name": "Silent Attrition",
+            "name": "Mlor da Técnica Experiente",
             "tip": {
               "name": "Mlor da Técnica Experiente",
               "type": "Amuleto de Conjunto",
@@ -2490,7 +2508,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 5",
                 "base": "Set Charm",
-                "name": "Silent Attrition",
+                "name": "Mlor of Practiced Technique",
                 "tip": {
                   "name": "Mlor of Practiced Technique",
                   "type": "Set Charm",
@@ -2503,7 +2521,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 5",
                 "base": "Amuleto de Conjunto",
-                "name": "Silent Attrition",
+                "name": "Mlor da Técnica Experiente",
                 "tip": {
                   "name": "Mlor da Técnica Experiente",
                   "type": "Amuleto de Conjunto",
@@ -2518,13 +2536,14 @@ const catalog = [
           {
             "id": "charm6",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737295.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 6",
             "base": "Amuleto de Conjunto",
-            "name": "Teeming Nexus",
+            "name": "Mlor do Crisol",
             "tip": {
               "name": "Mlor do Crisol",
               "type": "Amuleto de Conjunto",
@@ -2537,7 +2556,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 6",
                 "base": "Set Charm",
-                "name": "Teeming Nexus",
+                "name": "Mlor of the Crucible",
                 "tip": {
                   "name": "Mlor of the Crucible",
                   "type": "Set Charm",
@@ -2550,7 +2569,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 6",
                 "base": "Amuleto de Conjunto",
-                "name": "Teeming Nexus",
+                "name": "Mlor do Crisol",
                 "tip": {
                   "name": "Mlor do Crisol",
                   "type": "Amuleto de Conjunto",
@@ -2565,6 +2584,7 @@ const catalog = [
           {
             "id": "rune-Rune_Condition_CastRepeatSkill",
             "side": "",
+            "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/3128664768.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -2626,6 +2646,7 @@ const catalog = [
           {
             "id": "rune-Rune_Effect_MobilityBuff",
             "side": "",
+            "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096143.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -2687,6 +2708,7 @@ const catalog = [
           {
             "id": "rune-Rune_Condition_OnStutterStep",
             "side": "",
+            "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/3128664776.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -2748,6 +2770,7 @@ const catalog = [
           {
             "id": "rune-Rune_Effect_CritBuff",
             "side": "",
+            "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096072.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -4656,6 +4679,7 @@ const catalog = [
           {
             "id": "helm",
             "side": "left",
+            "rarity": "unique",
             "group": "Equipamentos",
             "image": "assets/maxroll/3033665540.webp",
             "origin": "",
@@ -4829,6 +4853,7 @@ const catalog = [
           {
             "id": "chest",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/184867232.webp",
             "origin": "",
@@ -5020,16 +5045,17 @@ const catalog = [
           {
             "id": "gloves",
             "side": "left",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/3436104238.webp",
             "origin": "",
             "source": "",
             "slot": "Luvas",
-            "base": "Luvas Único",
+            "base": "Luvas Único Mítico",
             "name": "Punhos Devastadores de Gohr",
             "tip": {
               "name": "Punhos Devastadores de Gohr",
-              "type": "Luvas Único",
+              "type": "Luvas Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -5063,11 +5089,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Gloves",
-                "base": "Unique Gloves",
+                "base": "Mythic Unique Gloves",
                 "name": "Gohr's Devastating Grips",
                 "tip": {
                   "name": "Gohr's Devastating Grips",
-                  "type": "Unique Gloves",
+                  "type": "Mythic Unique Gloves",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -5101,11 +5127,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Luvas",
-                "base": "Luvas Único",
+                "base": "Luvas Único Mítico",
                 "name": "Punhos Devastadores de Gohr",
                 "tip": {
                   "name": "Punhos Devastadores de Gohr",
-                  "type": "Luvas Único",
+                  "type": "Luvas Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -5142,6 +5168,7 @@ const catalog = [
           {
             "id": "pants",
             "side": "left",
+            "rarity": "unique",
             "group": "Equipamentos",
             "image": "assets/maxroll/4120148889.webp",
             "origin": "",
@@ -5324,6 +5351,7 @@ const catalog = [
           {
             "id": "boots",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/301491024.webp",
             "origin": "",
@@ -5446,6 +5474,7 @@ const catalog = [
           {
             "id": "weapon-2h-a",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2591328077.webp",
             "origin": "",
@@ -5619,6 +5648,7 @@ const catalog = [
           {
             "id": "amulet",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3125733805.webp",
             "origin": "",
@@ -5792,6 +5822,7 @@ const catalog = [
           {
             "id": "ring1",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
             "origin": "",
@@ -5953,6 +5984,7 @@ const catalog = [
           {
             "id": "ring2",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
             "origin": "",
@@ -6114,6 +6146,7 @@ const catalog = [
           {
             "id": "weapon-2h-b",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3423790466.webp",
             "origin": "",
@@ -6290,6 +6323,7 @@ const catalog = [
           {
             "id": "weapon-1h-a",
             "side": "right",
+            "rarity": "unique",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813492.webp",
             "origin": "",
@@ -6451,6 +6485,7 @@ const catalog = [
           {
             "id": "weapon-1h-b",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813484.webp",
             "origin": "",
@@ -6600,6 +6635,7 @@ const catalog = [
           {
             "id": "seal",
             "side": "",
+            "rarity": "legendary",
             "group": "Talismãs",
             "image": "assets/maxroll/3708723295.webp",
             "origin": "",
@@ -6686,13 +6722,14 @@ const catalog = [
           {
             "id": "charm1",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501337.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 1",
             "base": "Amuleto de Conjunto",
-            "name": "Wraith Onus",
+            "name": "Mlor da Fúria de Sescheron",
             "tip": {
               "name": "Mlor da Fúria de Sescheron",
               "type": "Amuleto de Conjunto",
@@ -6714,7 +6751,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 1",
                 "base": "Set Charm",
-                "name": "Wraith Onus",
+                "name": "Mlor of Sescheron's Fury",
                 "tip": {
                   "name": "Mlor of Sescheron's Fury",
                   "type": "Set Charm",
@@ -6736,7 +6773,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 1",
                 "base": "Amuleto de Conjunto",
-                "name": "Wraith Onus",
+                "name": "Mlor da Fúria de Sescheron",
                 "tip": {
                   "name": "Mlor da Fúria de Sescheron",
                   "type": "Amuleto de Conjunto",
@@ -6760,13 +6797,14 @@ const catalog = [
           {
             "id": "charm2",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737293.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 2",
             "base": "Amuleto de Conjunto",
-            "name": "Proven Ruin",
+            "name": "Phoba do Crisol",
             "tip": {
               "name": "Phoba do Crisol",
               "type": "Amuleto de Conjunto",
@@ -6788,7 +6826,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 2",
                 "base": "Set Charm",
-                "name": "Proven Ruin",
+                "name": "Phoba of the Crucible",
                 "tip": {
                   "name": "Phoba of the Crucible",
                   "type": "Set Charm",
@@ -6810,7 +6848,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 2",
                 "base": "Amuleto de Conjunto",
-                "name": "Proven Ruin",
+                "name": "Phoba do Crisol",
                 "tip": {
                   "name": "Phoba do Crisol",
                   "type": "Amuleto de Conjunto",
@@ -6834,13 +6872,14 @@ const catalog = [
           {
             "id": "charm3",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501339.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 3",
             "base": "Amuleto de Conjunto",
-            "name": "Bone Reaper",
+            "name": "Berá da Fúria de Sescheron",
             "tip": {
               "name": "Berá da Fúria de Sescheron",
               "type": "Amuleto de Conjunto",
@@ -6862,7 +6901,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 3",
                 "base": "Set Charm",
-                "name": "Bone Reaper",
+                "name": "Berú of Sescheron's Fury",
                 "tip": {
                   "name": "Berú of Sescheron's Fury",
                   "type": "Set Charm",
@@ -6884,7 +6923,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 3",
                 "base": "Amuleto de Conjunto",
-                "name": "Bone Reaper",
+                "name": "Berá da Fúria de Sescheron",
                 "tip": {
                   "name": "Berá da Fúria de Sescheron",
                   "type": "Amuleto de Conjunto",
@@ -6908,13 +6947,14 @@ const catalog = [
           {
             "id": "charm4",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501338.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 4",
             "base": "Amuleto de Conjunto",
-            "name": "Armageddon Armament",
+            "name": "Linta da Fúria de Sescheron",
             "tip": {
               "name": "Linta da Fúria de Sescheron",
               "type": "Amuleto de Conjunto",
@@ -6936,7 +6976,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 4",
                 "base": "Set Charm",
-                "name": "Armageddon Armament",
+                "name": "Linta of Sescheron's Fury",
                 "tip": {
                   "name": "Linta of Sescheron's Fury",
                   "type": "Set Charm",
@@ -6958,7 +6998,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 4",
                 "base": "Amuleto de Conjunto",
-                "name": "Armageddon Armament",
+                "name": "Linta da Fúria de Sescheron",
                 "tip": {
                   "name": "Linta da Fúria de Sescheron",
                   "type": "Amuleto de Conjunto",
@@ -6982,13 +7022,14 @@ const catalog = [
           {
             "id": "charm5",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737294.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 5",
             "base": "Amuleto de Conjunto",
-            "name": "Prism Slayer",
+            "name": "Fer do Crisol",
             "tip": {
               "name": "Fer do Crisol",
               "type": "Amuleto de Conjunto",
@@ -7010,7 +7051,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 5",
                 "base": "Set Charm",
-                "name": "Prism Slayer",
+                "name": "Fer of the Crucible",
                 "tip": {
                   "name": "Fer of the Crucible",
                   "type": "Set Charm",
@@ -7032,7 +7073,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 5",
                 "base": "Amuleto de Conjunto",
-                "name": "Prism Slayer",
+                "name": "Fer do Crisol",
                 "tip": {
                   "name": "Fer do Crisol",
                   "type": "Amuleto de Conjunto",
@@ -7056,6 +7097,7 @@ const catalog = [
           {
             "id": "charm6",
             "side": "",
+            "rarity": "unique",
             "group": "Talismãs",
             "image": "assets/maxroll/1332695357.webp",
             "origin": "",
@@ -7142,6 +7184,7 @@ const catalog = [
           {
             "id": "rune-Rune_Condition_OnSpendResource",
             "side": "",
+            "rarity": "magic",
             "group": "Runas",
             "image": "assets/maxroll/3128664805.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -7203,6 +7246,7 @@ const catalog = [
           {
             "id": "rune-Rune_Effect_CritBuff",
             "side": "",
+            "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096072.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -7264,6 +7308,7 @@ const catalog = [
           {
             "id": "rune-Rune_Condition_CastRepeatSkill",
             "side": "",
+            "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/3128664768.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -7325,6 +7370,7 @@ const catalog = [
           {
             "id": "rune-Rune_Effect_MobilityBuff",
             "side": "",
+            "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096143.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -9321,16 +9367,17 @@ const catalog = [
           {
             "id": "helm",
             "side": "left",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/3033665540.webp",
             "origin": "",
             "source": "",
             "slot": "Elmo",
-            "base": "Elmo Único",
+            "base": "Elmo Único Mítico",
             "name": "Elmo de Presas de Joritz, o Poderoso",
             "tip": {
               "name": "Elmo de Presas de Joritz, o Poderoso",
-              "type": "Elmo Único",
+              "type": "Elmo Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -9383,11 +9430,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Helm",
-                "base": "Unique Helm",
+                "base": "Mythic Unique Helm",
                 "name": "Tuskhelm of Joritz the Mighty",
                 "tip": {
                   "name": "Tuskhelm of Joritz the Mighty",
-                  "type": "Unique Helm",
+                  "type": "Mythic Unique Helm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -9440,11 +9487,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Elmo",
-                "base": "Elmo Único",
+                "base": "Elmo Único Mítico",
                 "name": "Elmo de Presas de Joritz, o Poderoso",
                 "tip": {
                   "name": "Elmo de Presas de Joritz, o Poderoso",
-                  "type": "Elmo Único",
+                  "type": "Elmo Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -9500,6 +9547,7 @@ const catalog = [
           {
             "id": "chest",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/184867232.webp",
             "origin": "",
@@ -9697,16 +9745,17 @@ const catalog = [
           {
             "id": "gloves",
             "side": "left",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/3436104238.webp",
             "origin": "",
             "source": "",
             "slot": "Luvas",
-            "base": "Luvas Único",
+            "base": "Luvas Único Mítico",
             "name": "Punhos Devastadores de Gohr",
             "tip": {
               "name": "Punhos Devastadores de Gohr",
-              "type": "Luvas Único",
+              "type": "Luvas Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -9742,11 +9791,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Gloves",
-                "base": "Unique Gloves",
+                "base": "Mythic Unique Gloves",
                 "name": "Gohr's Devastating Grips",
                 "tip": {
                   "name": "Gohr's Devastating Grips",
-                  "type": "Unique Gloves",
+                  "type": "Mythic Unique Gloves",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -9782,11 +9831,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Luvas",
-                "base": "Luvas Único",
+                "base": "Luvas Único Mítico",
                 "name": "Punhos Devastadores de Gohr",
                 "tip": {
                   "name": "Punhos Devastadores de Gohr",
-                  "type": "Luvas Único",
+                  "type": "Luvas Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -9825,16 +9874,17 @@ const catalog = [
           {
             "id": "pants",
             "side": "left",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/4120148889.webp",
             "origin": "",
             "source": "",
             "slot": "Calças",
-            "base": "Calças Único",
+            "base": "Calças Único Mítico",
             "name": "Vontade de Tibault",
             "tip": {
               "name": "Vontade de Tibault",
-              "type": "Calças Único",
+              "type": "Calças Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -9893,11 +9943,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Pants",
-                "base": "Unique Pants",
+                "base": "Mythic Unique Pants",
                 "name": "Tibault's Will",
                 "tip": {
                   "name": "Tibault's Will",
-                  "type": "Unique Pants",
+                  "type": "Mythic Unique Pants",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -9956,11 +10006,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Calças",
-                "base": "Calças Único",
+                "base": "Calças Único Mítico",
                 "name": "Vontade de Tibault",
                 "tip": {
                   "name": "Vontade de Tibault",
-                  "type": "Calças Único",
+                  "type": "Calças Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -10022,6 +10072,7 @@ const catalog = [
           {
             "id": "boots",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/301491024.webp",
             "origin": "",
@@ -10162,6 +10213,7 @@ const catalog = [
           {
             "id": "weapon-2h-a",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2591328077.webp",
             "origin": "",
@@ -10353,6 +10405,7 @@ const catalog = [
           {
             "id": "amulet",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3125733805.webp",
             "origin": "",
@@ -10556,6 +10609,7 @@ const catalog = [
           {
             "id": "ring1",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
             "origin": "",
@@ -10735,6 +10789,7 @@ const catalog = [
           {
             "id": "ring2",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
             "origin": "",
@@ -10902,6 +10957,7 @@ const catalog = [
           {
             "id": "weapon-2h-b",
             "side": "right",
+            "rarity": "unique",
             "group": "Equipamentos",
             "image": "assets/maxroll/2952066822.webp",
             "origin": "",
@@ -11081,16 +11137,17 @@ const catalog = [
           {
             "id": "weapon-1h-a",
             "side": "right",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813492.webp",
             "origin": "",
             "source": "",
             "slot": "Arma de uma mão",
-            "base": "Espada Único",
+            "base": "Espada Único Mítico",
             "name": "Obra-prima de Ramaladni",
             "tip": {
               "name": "Obra-prima de Ramaladni",
-              "type": "Espada Único",
+              "type": "Espada Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -11143,11 +11200,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "One-Handed Weapon",
-                "base": "Unique Sword",
+                "base": "Mythic Unique Sword",
                 "name": "Ramaladni's Magnum Opus",
                 "tip": {
                   "name": "Ramaladni's Magnum Opus",
-                  "type": "Unique Sword",
+                  "type": "Mythic Unique Sword",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -11200,11 +11257,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Arma de uma mão",
-                "base": "Espada Único",
+                "base": "Espada Único Mítico",
                 "name": "Obra-prima de Ramaladni",
                 "tip": {
                   "name": "Obra-prima de Ramaladni",
-                  "type": "Espada Único",
+                  "type": "Espada Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -11260,6 +11317,7 @@ const catalog = [
           {
             "id": "weapon-1h-b",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813484.webp",
             "origin": "",
@@ -11427,16 +11485,17 @@ const catalog = [
           {
             "id": "seal",
             "side": "",
+            "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/2547402034.webp",
             "origin": "",
             "source": "",
             "slot": "Selo",
-            "base": "Selo Horádrico Mítico",
+            "base": "Selo Horádrico Único Mítico",
             "name": "Selo da Mente de Diamante",
             "tip": {
               "name": "Selo da Mente de Diamante",
-              "type": "Selo Horádrico Mítico",
+              "type": "Selo Horádrico Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -11462,11 +11521,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Seal",
-                "base": "Mythic Horadric Seal",
+                "base": "Mythic Unique Horadric Seal",
                 "name": "Seal of the Diamond Mind",
                 "tip": {
                   "name": "Seal of the Diamond Mind",
-                  "type": "Mythic Horadric Seal",
+                  "type": "Mythic Unique Horadric Seal",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -11492,11 +11551,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Selo",
-                "base": "Selo Horádrico Mítico",
+                "base": "Selo Horádrico Único Mítico",
                 "name": "Selo da Mente de Diamante",
                 "tip": {
                   "name": "Selo da Mente de Diamante",
-                  "type": "Selo Horádrico Mítico",
+                  "type": "Selo Horádrico Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -11525,16 +11584,17 @@ const catalog = [
           {
             "id": "charm1",
             "side": "",
+            "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/3921422163.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 1",
-            "base": "Amuleto Mítico",
+            "base": "Amuleto Único Mítico",
             "name": "Tocha Infernígnea",
             "tip": {
               "name": "Tocha Infernígnea",
-              "type": "Amuleto Mítico",
+              "type": "Amuleto Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -11573,11 +11633,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Charm 1",
-                "base": "Mythic Charm",
+                "base": "Mythic Unique Charm",
                 "name": "Hellfire Torch",
                 "tip": {
                   "name": "Hellfire Torch",
-                  "type": "Mythic Charm",
+                  "type": "Mythic Unique Charm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -11616,11 +11676,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Berloque 1",
-                "base": "Amuleto Mítico",
+                "base": "Amuleto Único Mítico",
                 "name": "Tocha Infernígnea",
                 "tip": {
                   "name": "Tocha Infernígnea",
-                  "type": "Amuleto Mítico",
+                  "type": "Amuleto Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -11662,13 +11722,14 @@ const catalog = [
           {
             "id": "charm2",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737293.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 2",
             "base": "Amuleto de Conjunto",
-            "name": "Proven Ruin",
+            "name": "Phoba do Crisol",
             "tip": {
               "name": "Phoba do Crisol",
               "type": "Amuleto de Conjunto",
@@ -11691,7 +11752,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 2",
                 "base": "Set Charm",
-                "name": "Proven Ruin",
+                "name": "Phoba of the Crucible",
                 "tip": {
                   "name": "Phoba of the Crucible",
                   "type": "Set Charm",
@@ -11714,7 +11775,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 2",
                 "base": "Amuleto de Conjunto",
-                "name": "Proven Ruin",
+                "name": "Phoba do Crisol",
                 "tip": {
                   "name": "Phoba do Crisol",
                   "type": "Amuleto de Conjunto",
@@ -11739,13 +11800,14 @@ const catalog = [
           {
             "id": "charm3",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501339.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 3",
             "base": "Amuleto de Conjunto",
-            "name": "Bone Reaper",
+            "name": "Berá da Fúria de Sescheron",
             "tip": {
               "name": "Berá da Fúria de Sescheron",
               "type": "Amuleto de Conjunto",
@@ -11768,7 +11830,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 3",
                 "base": "Set Charm",
-                "name": "Bone Reaper",
+                "name": "Berú of Sescheron's Fury",
                 "tip": {
                   "name": "Berú of Sescheron's Fury",
                   "type": "Set Charm",
@@ -11791,7 +11853,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 3",
                 "base": "Amuleto de Conjunto",
-                "name": "Bone Reaper",
+                "name": "Berá da Fúria de Sescheron",
                 "tip": {
                   "name": "Berá da Fúria de Sescheron",
                   "type": "Amuleto de Conjunto",
@@ -11816,13 +11878,14 @@ const catalog = [
           {
             "id": "charm4",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501338.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 4",
             "base": "Amuleto de Conjunto",
-            "name": "Armageddon Armament",
+            "name": "Linta da Fúria de Sescheron",
             "tip": {
               "name": "Linta da Fúria de Sescheron",
               "type": "Amuleto de Conjunto",
@@ -11845,7 +11908,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 4",
                 "base": "Set Charm",
-                "name": "Armageddon Armament",
+                "name": "Linta of Sescheron's Fury",
                 "tip": {
                   "name": "Linta of Sescheron's Fury",
                   "type": "Set Charm",
@@ -11868,7 +11931,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 4",
                 "base": "Amuleto de Conjunto",
-                "name": "Armageddon Armament",
+                "name": "Linta da Fúria de Sescheron",
                 "tip": {
                   "name": "Linta da Fúria de Sescheron",
                   "type": "Amuleto de Conjunto",
@@ -11893,13 +11956,14 @@ const catalog = [
           {
             "id": "charm5",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737294.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 5",
             "base": "Amuleto de Conjunto",
-            "name": "Prism Slayer",
+            "name": "Fer do Crisol",
             "tip": {
               "name": "Fer do Crisol",
               "type": "Amuleto de Conjunto",
@@ -11922,7 +11986,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 5",
                 "base": "Set Charm",
-                "name": "Prism Slayer",
+                "name": "Fer of the Crucible",
                 "tip": {
                   "name": "Fer of the Crucible",
                   "type": "Set Charm",
@@ -11945,7 +12009,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 5",
                 "base": "Amuleto de Conjunto",
-                "name": "Prism Slayer",
+                "name": "Fer do Crisol",
                 "tip": {
                   "name": "Fer do Crisol",
                   "type": "Amuleto de Conjunto",
@@ -11970,16 +12034,17 @@ const catalog = [
           {
             "id": "charm6",
             "side": "",
+            "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/1332695357.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 6",
-            "base": "Amuleto Único",
+            "base": "Amuleto Único Mítico",
             "name": "Pedra de Jordan",
             "tip": {
               "name": "Pedra de Jordan",
-              "type": "Amuleto Único",
+              "type": "Amuleto Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -12002,11 +12067,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Charm 6",
-                "base": "Unique Charm",
+                "base": "Mythic Unique Charm",
                 "name": "Stone of Jordan",
                 "tip": {
                   "name": "Stone of Jordan",
-                  "type": "Unique Charm",
+                  "type": "Mythic Unique Charm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -12029,11 +12094,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Berloque 6",
-                "base": "Amuleto Único",
+                "base": "Amuleto Único Mítico",
                 "name": "Pedra de Jordan",
                 "tip": {
                   "name": "Pedra de Jordan",
-                  "type": "Amuleto Único",
+                  "type": "Amuleto Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -12059,6 +12124,7 @@ const catalog = [
           {
             "id": "rune-Rune_Condition_Bomb",
             "side": "",
+            "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/3128664807.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -12120,6 +12186,7 @@ const catalog = [
           {
             "id": "rune-Rune_Effect_Sorcerer_Teleport",
             "side": "",
+            "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/2231096106.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -12181,6 +12248,7 @@ const catalog = [
           {
             "id": "rune-Rune_Condition_OnMove",
             "side": "",
+            "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/3128664802.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -12242,6 +12310,7 @@ const catalog = [
           {
             "id": "rune-Rune_Effect_CritBuff",
             "side": "",
+            "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096072.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -14374,16 +14443,17 @@ const catalog = [
           {
             "id": "helm",
             "side": "left",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/3033665540.webp",
             "origin": "",
             "source": "",
             "slot": "Elmo",
-            "base": "Elmo Único",
+            "base": "Elmo Único Mítico",
             "name": "Elmo de Presas de Joritz, o Poderoso",
             "tip": {
               "name": "Elmo de Presas de Joritz, o Poderoso",
-              "type": "Elmo Único",
+              "type": "Elmo Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -14440,11 +14510,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Helm",
-                "base": "Unique Helm",
+                "base": "Mythic Unique Helm",
                 "name": "Tuskhelm of Joritz the Mighty",
                 "tip": {
                   "name": "Tuskhelm of Joritz the Mighty",
-                  "type": "Unique Helm",
+                  "type": "Mythic Unique Helm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -14501,11 +14571,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Elmo",
-                "base": "Elmo Único",
+                "base": "Elmo Único Mítico",
                 "name": "Elmo de Presas de Joritz, o Poderoso",
                 "tip": {
                   "name": "Elmo de Presas de Joritz, o Poderoso",
-                  "type": "Elmo Único",
+                  "type": "Elmo Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -14565,6 +14635,7 @@ const catalog = [
           {
             "id": "chest",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/184867232.webp",
             "origin": "",
@@ -14774,16 +14845,17 @@ const catalog = [
           {
             "id": "gloves",
             "side": "left",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/3436104238.webp",
             "origin": "",
             "source": "",
             "slot": "Luvas",
-            "base": "Luvas Único",
+            "base": "Luvas Único Mítico",
             "name": "Punhos Devastadores de Gohr",
             "tip": {
               "name": "Punhos Devastadores de Gohr",
-              "type": "Luvas Único",
+              "type": "Luvas Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -14823,11 +14895,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Gloves",
-                "base": "Unique Gloves",
+                "base": "Mythic Unique Gloves",
                 "name": "Gohr's Devastating Grips",
                 "tip": {
                   "name": "Gohr's Devastating Grips",
-                  "type": "Unique Gloves",
+                  "type": "Mythic Unique Gloves",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -14867,11 +14939,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Luvas",
-                "base": "Luvas Único",
+                "base": "Luvas Único Mítico",
                 "name": "Punhos Devastadores de Gohr",
                 "tip": {
                   "name": "Punhos Devastadores de Gohr",
-                  "type": "Luvas Único",
+                  "type": "Luvas Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -14914,16 +14986,17 @@ const catalog = [
           {
             "id": "pants",
             "side": "left",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/4120148889.webp",
             "origin": "",
             "source": "",
             "slot": "Calças",
-            "base": "Calças Único",
+            "base": "Calças Único Mítico",
             "name": "Vontade de Tibault",
             "tip": {
               "name": "Vontade de Tibault",
-              "type": "Calças Único",
+              "type": "Calças Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -14986,11 +15059,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Pants",
-                "base": "Unique Pants",
+                "base": "Mythic Unique Pants",
                 "name": "Tibault's Will",
                 "tip": {
                   "name": "Tibault's Will",
-                  "type": "Unique Pants",
+                  "type": "Mythic Unique Pants",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -15053,11 +15126,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Calças",
-                "base": "Calças Único",
+                "base": "Calças Único Mítico",
                 "name": "Vontade de Tibault",
                 "tip": {
                   "name": "Vontade de Tibault",
-                  "type": "Calças Único",
+                  "type": "Calças Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -15123,6 +15196,7 @@ const catalog = [
           {
             "id": "boots",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/301491024.webp",
             "origin": "",
@@ -15275,6 +15349,7 @@ const catalog = [
           {
             "id": "weapon-2h-a",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2591328077.webp",
             "origin": "",
@@ -15478,6 +15553,7 @@ const catalog = [
           {
             "id": "amulet",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3125733805.webp",
             "origin": "",
@@ -15693,6 +15769,7 @@ const catalog = [
           {
             "id": "ring1",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
             "origin": "",
@@ -15884,6 +15961,7 @@ const catalog = [
           {
             "id": "ring2",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
             "origin": "",
@@ -16063,6 +16141,7 @@ const catalog = [
           {
             "id": "weapon-2h-b",
             "side": "right",
+            "rarity": "unique",
             "group": "Equipamentos",
             "image": "assets/maxroll/2952066822.webp",
             "origin": "",
@@ -16254,16 +16333,17 @@ const catalog = [
           {
             "id": "weapon-1h-a",
             "side": "right",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813492.webp",
             "origin": "",
             "source": "",
             "slot": "Arma de uma mão",
-            "base": "Espada Único",
+            "base": "Espada Único Mítico",
             "name": "Obra-prima de Ramaladni",
             "tip": {
               "name": "Obra-prima de Ramaladni",
-              "type": "Espada Único",
+              "type": "Espada Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -16320,11 +16400,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "One-Handed Weapon",
-                "base": "Unique Sword",
+                "base": "Mythic Unique Sword",
                 "name": "Ramaladni's Magnum Opus",
                 "tip": {
                   "name": "Ramaladni's Magnum Opus",
-                  "type": "Unique Sword",
+                  "type": "Mythic Unique Sword",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -16381,11 +16461,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Arma de uma mão",
-                "base": "Espada Único",
+                "base": "Espada Único Mítico",
                 "name": "Obra-prima de Ramaladni",
                 "tip": {
                   "name": "Obra-prima de Ramaladni",
-                  "type": "Espada Único",
+                  "type": "Espada Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -16445,6 +16525,7 @@ const catalog = [
           {
             "id": "weapon-1h-b",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813484.webp",
             "origin": "",
@@ -16624,16 +16705,17 @@ const catalog = [
           {
             "id": "seal",
             "side": "",
+            "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/2547402034.webp",
             "origin": "",
             "source": "",
             "slot": "Selo",
-            "base": "Selo Horádrico Mítico",
+            "base": "Selo Horádrico Único Mítico",
             "name": "Selo da Mente de Diamante",
             "tip": {
               "name": "Selo da Mente de Diamante",
-              "type": "Selo Horádrico Mítico",
+              "type": "Selo Horádrico Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -16659,11 +16741,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Seal",
-                "base": "Mythic Horadric Seal",
+                "base": "Mythic Unique Horadric Seal",
                 "name": "Seal of the Diamond Mind",
                 "tip": {
                   "name": "Seal of the Diamond Mind",
-                  "type": "Mythic Horadric Seal",
+                  "type": "Mythic Unique Horadric Seal",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -16689,11 +16771,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Selo",
-                "base": "Selo Horádrico Mítico",
+                "base": "Selo Horádrico Único Mítico",
                 "name": "Selo da Mente de Diamante",
                 "tip": {
                   "name": "Selo da Mente de Diamante",
-                  "type": "Selo Horádrico Mítico",
+                  "type": "Selo Horádrico Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -16722,16 +16804,17 @@ const catalog = [
           {
             "id": "charm1",
             "side": "",
+            "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/3921422163.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 1",
-            "base": "Amuleto Mítico",
+            "base": "Amuleto Único Mítico",
             "name": "Tocha Infernígnea",
             "tip": {
               "name": "Tocha Infernígnea",
-              "type": "Amuleto Mítico",
+              "type": "Amuleto Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -16770,11 +16853,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Charm 1",
-                "base": "Mythic Charm",
+                "base": "Mythic Unique Charm",
                 "name": "Hellfire Torch",
                 "tip": {
                   "name": "Hellfire Torch",
-                  "type": "Mythic Charm",
+                  "type": "Mythic Unique Charm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -16813,11 +16896,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Berloque 1",
-                "base": "Amuleto Mítico",
+                "base": "Amuleto Único Mítico",
                 "name": "Tocha Infernígnea",
                 "tip": {
                   "name": "Tocha Infernígnea",
-                  "type": "Amuleto Mítico",
+                  "type": "Amuleto Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -16859,13 +16942,14 @@ const catalog = [
           {
             "id": "charm2",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737293.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 2",
             "base": "Amuleto de Conjunto",
-            "name": "Proven Ruin",
+            "name": "Phoba do Crisol",
             "tip": {
               "name": "Phoba do Crisol",
               "type": "Amuleto de Conjunto",
@@ -16888,7 +16972,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 2",
                 "base": "Set Charm",
-                "name": "Proven Ruin",
+                "name": "Phoba of the Crucible",
                 "tip": {
                   "name": "Phoba of the Crucible",
                   "type": "Set Charm",
@@ -16911,7 +16995,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 2",
                 "base": "Amuleto de Conjunto",
-                "name": "Proven Ruin",
+                "name": "Phoba do Crisol",
                 "tip": {
                   "name": "Phoba do Crisol",
                   "type": "Amuleto de Conjunto",
@@ -16936,13 +17020,14 @@ const catalog = [
           {
             "id": "charm3",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501339.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 3",
             "base": "Amuleto de Conjunto",
-            "name": "Bone Reaper",
+            "name": "Berá da Fúria de Sescheron",
             "tip": {
               "name": "Berá da Fúria de Sescheron",
               "type": "Amuleto de Conjunto",
@@ -16965,7 +17050,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 3",
                 "base": "Set Charm",
-                "name": "Bone Reaper",
+                "name": "Berú of Sescheron's Fury",
                 "tip": {
                   "name": "Berú of Sescheron's Fury",
                   "type": "Set Charm",
@@ -16988,7 +17073,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 3",
                 "base": "Amuleto de Conjunto",
-                "name": "Bone Reaper",
+                "name": "Berá da Fúria de Sescheron",
                 "tip": {
                   "name": "Berá da Fúria de Sescheron",
                   "type": "Amuleto de Conjunto",
@@ -17013,13 +17098,14 @@ const catalog = [
           {
             "id": "charm4",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501338.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 4",
             "base": "Amuleto de Conjunto",
-            "name": "Armageddon Armament",
+            "name": "Linta da Fúria de Sescheron",
             "tip": {
               "name": "Linta da Fúria de Sescheron",
               "type": "Amuleto de Conjunto",
@@ -17042,7 +17128,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 4",
                 "base": "Set Charm",
-                "name": "Armageddon Armament",
+                "name": "Linta of Sescheron's Fury",
                 "tip": {
                   "name": "Linta of Sescheron's Fury",
                   "type": "Set Charm",
@@ -17065,7 +17151,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 4",
                 "base": "Amuleto de Conjunto",
-                "name": "Armageddon Armament",
+                "name": "Linta da Fúria de Sescheron",
                 "tip": {
                   "name": "Linta da Fúria de Sescheron",
                   "type": "Amuleto de Conjunto",
@@ -17090,13 +17176,14 @@ const catalog = [
           {
             "id": "charm5",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737294.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 5",
             "base": "Amuleto de Conjunto",
-            "name": "Prism Slayer",
+            "name": "Fer do Crisol",
             "tip": {
               "name": "Fer do Crisol",
               "type": "Amuleto de Conjunto",
@@ -17119,7 +17206,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 5",
                 "base": "Set Charm",
-                "name": "Prism Slayer",
+                "name": "Fer of the Crucible",
                 "tip": {
                   "name": "Fer of the Crucible",
                   "type": "Set Charm",
@@ -17142,7 +17229,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 5",
                 "base": "Amuleto de Conjunto",
-                "name": "Prism Slayer",
+                "name": "Fer do Crisol",
                 "tip": {
                   "name": "Fer do Crisol",
                   "type": "Amuleto de Conjunto",
@@ -17167,16 +17254,17 @@ const catalog = [
           {
             "id": "charm6",
             "side": "",
+            "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/1332695357.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 6",
-            "base": "Amuleto Único",
+            "base": "Amuleto Único Mítico",
             "name": "Pedra de Jordan",
             "tip": {
               "name": "Pedra de Jordan",
-              "type": "Amuleto Único",
+              "type": "Amuleto Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -17199,11 +17287,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Charm 6",
-                "base": "Unique Charm",
+                "base": "Mythic Unique Charm",
                 "name": "Stone of Jordan",
                 "tip": {
                   "name": "Stone of Jordan",
-                  "type": "Unique Charm",
+                  "type": "Mythic Unique Charm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -17226,11 +17314,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Berloque 6",
-                "base": "Amuleto Único",
+                "base": "Amuleto Único Mítico",
                 "name": "Pedra de Jordan",
                 "tip": {
                   "name": "Pedra de Jordan",
-                  "type": "Amuleto Único",
+                  "type": "Amuleto Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -17256,6 +17344,7 @@ const catalog = [
           {
             "id": "rune-Rune_Condition_Bomb",
             "side": "",
+            "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/3128664807.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -17317,6 +17406,7 @@ const catalog = [
           {
             "id": "rune-Rune_Effect_Barbarian_WarCry",
             "side": "",
+            "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/2231096139.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -17378,6 +17468,7 @@ const catalog = [
           {
             "id": "rune-Rune_Condition_OnMove",
             "side": "",
+            "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/3128664802.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -17439,6 +17530,7 @@ const catalog = [
           {
             "id": "rune-Rune_Effect_Druid_EarthenBulwark",
             "side": "",
+            "rarity": "magic",
             "group": "Runas",
             "image": "assets/maxroll/2231096074.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -19283,16 +19375,17 @@ const catalog = [
           {
             "id": "helm",
             "side": "left",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/3033665540.webp",
             "origin": "",
             "source": "",
             "slot": "Elmo",
-            "base": "Elmo Único",
+            "base": "Elmo Único Mítico",
             "name": "Elmo de Presas de Joritz, o Poderoso",
             "tip": {
               "name": "Elmo de Presas de Joritz, o Poderoso",
-              "type": "Elmo Único",
+              "type": "Elmo Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -19349,11 +19442,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Helm",
-                "base": "Unique Helm",
+                "base": "Mythic Unique Helm",
                 "name": "Tuskhelm of Joritz the Mighty",
                 "tip": {
                   "name": "Tuskhelm of Joritz the Mighty",
-                  "type": "Unique Helm",
+                  "type": "Mythic Unique Helm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -19410,11 +19503,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Elmo",
-                "base": "Elmo Único",
+                "base": "Elmo Único Mítico",
                 "name": "Elmo de Presas de Joritz, o Poderoso",
                 "tip": {
                   "name": "Elmo de Presas de Joritz, o Poderoso",
-                  "type": "Elmo Único",
+                  "type": "Elmo Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -19474,6 +19567,7 @@ const catalog = [
           {
             "id": "chest",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/184867232.webp",
             "origin": "",
@@ -19683,16 +19777,17 @@ const catalog = [
           {
             "id": "gloves",
             "side": "left",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/3436104238.webp",
             "origin": "",
             "source": "",
             "slot": "Luvas",
-            "base": "Luvas Único",
+            "base": "Luvas Único Mítico",
             "name": "Punhos Devastadores de Gohr",
             "tip": {
               "name": "Punhos Devastadores de Gohr",
-              "type": "Luvas Único",
+              "type": "Luvas Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -19732,11 +19827,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Gloves",
-                "base": "Unique Gloves",
+                "base": "Mythic Unique Gloves",
                 "name": "Gohr's Devastating Grips",
                 "tip": {
                   "name": "Gohr's Devastating Grips",
-                  "type": "Unique Gloves",
+                  "type": "Mythic Unique Gloves",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -19776,11 +19871,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Luvas",
-                "base": "Luvas Único",
+                "base": "Luvas Único Mítico",
                 "name": "Punhos Devastadores de Gohr",
                 "tip": {
                   "name": "Punhos Devastadores de Gohr",
-                  "type": "Luvas Único",
+                  "type": "Luvas Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -19823,16 +19918,17 @@ const catalog = [
           {
             "id": "pants",
             "side": "left",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/4120148889.webp",
             "origin": "",
             "source": "",
             "slot": "Calças",
-            "base": "Calças Único",
+            "base": "Calças Único Mítico",
             "name": "Vontade de Tibault",
             "tip": {
               "name": "Vontade de Tibault",
-              "type": "Calças Único",
+              "type": "Calças Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -19895,11 +19991,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Pants",
-                "base": "Unique Pants",
+                "base": "Mythic Unique Pants",
                 "name": "Tibault's Will",
                 "tip": {
                   "name": "Tibault's Will",
-                  "type": "Unique Pants",
+                  "type": "Mythic Unique Pants",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -19962,11 +20058,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Calças",
-                "base": "Calças Único",
+                "base": "Calças Único Mítico",
                 "name": "Vontade de Tibault",
                 "tip": {
                   "name": "Vontade de Tibault",
-                  "type": "Calças Único",
+                  "type": "Calças Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -20032,6 +20128,7 @@ const catalog = [
           {
             "id": "boots",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/301491024.webp",
             "origin": "",
@@ -20184,6 +20281,7 @@ const catalog = [
           {
             "id": "weapon-2h-a",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2591328077.webp",
             "origin": "",
@@ -20387,6 +20485,7 @@ const catalog = [
           {
             "id": "amulet",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3125733805.webp",
             "origin": "",
@@ -20602,6 +20701,7 @@ const catalog = [
           {
             "id": "ring1",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
             "origin": "",
@@ -20793,6 +20893,7 @@ const catalog = [
           {
             "id": "ring2",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
             "origin": "",
@@ -20972,6 +21073,7 @@ const catalog = [
           {
             "id": "weapon-2h-b",
             "side": "right",
+            "rarity": "unique",
             "group": "Equipamentos",
             "image": "assets/maxroll/2952066822.webp",
             "origin": "",
@@ -21163,16 +21265,17 @@ const catalog = [
           {
             "id": "weapon-1h-a",
             "side": "right",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813492.webp",
             "origin": "",
             "source": "",
             "slot": "Arma de uma mão",
-            "base": "Espada Único",
+            "base": "Espada Único Mítico",
             "name": "Obra-prima de Ramaladni",
             "tip": {
               "name": "Obra-prima de Ramaladni",
-              "type": "Espada Único",
+              "type": "Espada Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -21229,11 +21332,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "One-Handed Weapon",
-                "base": "Unique Sword",
+                "base": "Mythic Unique Sword",
                 "name": "Ramaladni's Magnum Opus",
                 "tip": {
                   "name": "Ramaladni's Magnum Opus",
-                  "type": "Unique Sword",
+                  "type": "Mythic Unique Sword",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -21290,11 +21393,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Arma de uma mão",
-                "base": "Espada Único",
+                "base": "Espada Único Mítico",
                 "name": "Obra-prima de Ramaladni",
                 "tip": {
                   "name": "Obra-prima de Ramaladni",
-                  "type": "Espada Único",
+                  "type": "Espada Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -21354,6 +21457,7 @@ const catalog = [
           {
             "id": "weapon-1h-b",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/2397813484.webp",
             "origin": "",
@@ -21533,16 +21637,17 @@ const catalog = [
           {
             "id": "seal",
             "side": "",
+            "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/2547402034.webp",
             "origin": "",
             "source": "",
             "slot": "Selo",
-            "base": "Selo Horádrico Mítico",
+            "base": "Selo Horádrico Único Mítico",
             "name": "Selo da Mente de Diamante",
             "tip": {
               "name": "Selo da Mente de Diamante",
-              "type": "Selo Horádrico Mítico",
+              "type": "Selo Horádrico Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -21568,11 +21673,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Seal",
-                "base": "Mythic Horadric Seal",
+                "base": "Mythic Unique Horadric Seal",
                 "name": "Seal of the Diamond Mind",
                 "tip": {
                   "name": "Seal of the Diamond Mind",
-                  "type": "Mythic Horadric Seal",
+                  "type": "Mythic Unique Horadric Seal",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -21598,11 +21703,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Selo",
-                "base": "Selo Horádrico Mítico",
+                "base": "Selo Horádrico Único Mítico",
                 "name": "Selo da Mente de Diamante",
                 "tip": {
                   "name": "Selo da Mente de Diamante",
-                  "type": "Selo Horádrico Mítico",
+                  "type": "Selo Horádrico Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -21631,16 +21736,17 @@ const catalog = [
           {
             "id": "charm1",
             "side": "",
+            "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/3921422163.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 1",
-            "base": "Amuleto Mítico",
+            "base": "Amuleto Único Mítico",
             "name": "Tocha Infernígnea",
             "tip": {
               "name": "Tocha Infernígnea",
-              "type": "Amuleto Mítico",
+              "type": "Amuleto Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -21679,11 +21785,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Charm 1",
-                "base": "Mythic Charm",
+                "base": "Mythic Unique Charm",
                 "name": "Hellfire Torch",
                 "tip": {
                   "name": "Hellfire Torch",
-                  "type": "Mythic Charm",
+                  "type": "Mythic Unique Charm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -21722,11 +21828,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Berloque 1",
-                "base": "Amuleto Mítico",
+                "base": "Amuleto Único Mítico",
                 "name": "Tocha Infernígnea",
                 "tip": {
                   "name": "Tocha Infernígnea",
-                  "type": "Amuleto Mítico",
+                  "type": "Amuleto Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -21768,13 +21874,14 @@ const catalog = [
           {
             "id": "charm2",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737293.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 2",
             "base": "Amuleto de Conjunto",
-            "name": "Proven Ruin",
+            "name": "Phoba do Crisol",
             "tip": {
               "name": "Phoba do Crisol",
               "type": "Amuleto de Conjunto",
@@ -21797,7 +21904,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 2",
                 "base": "Set Charm",
-                "name": "Proven Ruin",
+                "name": "Phoba of the Crucible",
                 "tip": {
                   "name": "Phoba of the Crucible",
                   "type": "Set Charm",
@@ -21820,7 +21927,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 2",
                 "base": "Amuleto de Conjunto",
-                "name": "Proven Ruin",
+                "name": "Phoba do Crisol",
                 "tip": {
                   "name": "Phoba do Crisol",
                   "type": "Amuleto de Conjunto",
@@ -21845,13 +21952,14 @@ const catalog = [
           {
             "id": "charm3",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501339.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 3",
             "base": "Amuleto de Conjunto",
-            "name": "Bone Reaper",
+            "name": "Berá da Fúria de Sescheron",
             "tip": {
               "name": "Berá da Fúria de Sescheron",
               "type": "Amuleto de Conjunto",
@@ -21874,7 +21982,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 3",
                 "base": "Set Charm",
-                "name": "Bone Reaper",
+                "name": "Berú of Sescheron's Fury",
                 "tip": {
                   "name": "Berú of Sescheron's Fury",
                   "type": "Set Charm",
@@ -21897,7 +22005,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 3",
                 "base": "Amuleto de Conjunto",
-                "name": "Bone Reaper",
+                "name": "Berá da Fúria de Sescheron",
                 "tip": {
                   "name": "Berá da Fúria de Sescheron",
                   "type": "Amuleto de Conjunto",
@@ -21922,13 +22030,14 @@ const catalog = [
           {
             "id": "charm4",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/786501338.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 4",
             "base": "Amuleto de Conjunto",
-            "name": "Armageddon Armament",
+            "name": "Linta da Fúria de Sescheron",
             "tip": {
               "name": "Linta da Fúria de Sescheron",
               "type": "Amuleto de Conjunto",
@@ -21951,7 +22060,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 4",
                 "base": "Set Charm",
-                "name": "Armageddon Armament",
+                "name": "Linta of Sescheron's Fury",
                 "tip": {
                   "name": "Linta of Sescheron's Fury",
                   "type": "Set Charm",
@@ -21974,7 +22083,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 4",
                 "base": "Amuleto de Conjunto",
-                "name": "Armageddon Armament",
+                "name": "Linta da Fúria de Sescheron",
                 "tip": {
                   "name": "Linta da Fúria de Sescheron",
                   "type": "Amuleto de Conjunto",
@@ -21999,13 +22108,14 @@ const catalog = [
           {
             "id": "charm5",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3390737294.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 5",
             "base": "Amuleto de Conjunto",
-            "name": "Prism Slayer",
+            "name": "Fer do Crisol",
             "tip": {
               "name": "Fer do Crisol",
               "type": "Amuleto de Conjunto",
@@ -22028,7 +22138,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 5",
                 "base": "Set Charm",
-                "name": "Prism Slayer",
+                "name": "Fer of the Crucible",
                 "tip": {
                   "name": "Fer of the Crucible",
                   "type": "Set Charm",
@@ -22051,7 +22161,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 5",
                 "base": "Amuleto de Conjunto",
-                "name": "Prism Slayer",
+                "name": "Fer do Crisol",
                 "tip": {
                   "name": "Fer do Crisol",
                   "type": "Amuleto de Conjunto",
@@ -22076,16 +22186,17 @@ const catalog = [
           {
             "id": "charm6",
             "side": "",
+            "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/1332695357.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 6",
-            "base": "Amuleto Único",
+            "base": "Amuleto Único Mítico",
             "name": "Pedra de Jordan",
             "tip": {
               "name": "Pedra de Jordan",
-              "type": "Amuleto Único",
+              "type": "Amuleto Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -22108,11 +22219,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Charm 6",
-                "base": "Unique Charm",
+                "base": "Mythic Unique Charm",
                 "name": "Stone of Jordan",
                 "tip": {
                   "name": "Stone of Jordan",
-                  "type": "Unique Charm",
+                  "type": "Mythic Unique Charm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -22135,11 +22246,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Berloque 6",
-                "base": "Amuleto Único",
+                "base": "Amuleto Único Mítico",
                 "name": "Pedra de Jordan",
                 "tip": {
                   "name": "Pedra de Jordan",
-                  "type": "Amuleto Único",
+                  "type": "Amuleto Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -22165,6 +22276,7 @@ const catalog = [
           {
             "id": "rune-Rune_Condition_Bomb",
             "side": "",
+            "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/3128664807.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -22226,6 +22338,7 @@ const catalog = [
           {
             "id": "rune-Rune_Effect_Sorcerer_Teleport",
             "side": "",
+            "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/2231096106.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -22287,6 +22400,7 @@ const catalog = [
           {
             "id": "rune-Rune_Condition_OnMove",
             "side": "",
+            "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/3128664802.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -22348,6 +22462,7 @@ const catalog = [
           {
             "id": "rune-Rune_Effect_Druid_EarthenBulwark",
             "side": "",
+            "rarity": "magic",
             "group": "Runas",
             "image": "assets/maxroll/2231096074.webp",
             "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
@@ -24247,7 +24362,7 @@ const catalog = [
       "profile": "hr9ax07q",
       "updated": "2026-12-02 02:28:23",
       "season": "16",
-      "importedAt": "2026-12-02T16:35:39.652Z"
+      "importedAt": "2026-12-02T17:15:03.595Z"
     },
     "intro": [
       {
@@ -24308,6 +24423,7 @@ const catalog = [
           {
             "id": "helm",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/552726845.webp",
             "origin": "",
@@ -24511,6 +24627,7 @@ const catalog = [
           {
             "id": "chest",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1818972181.webp",
             "origin": "",
@@ -24726,6 +24843,7 @@ const catalog = [
           {
             "id": "gloves",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3012687365.webp",
             "origin": "",
@@ -24896,6 +25014,7 @@ const catalog = [
           {
             "id": "pants",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3876655668.webp",
             "origin": "",
@@ -25105,6 +25224,7 @@ const catalog = [
           {
             "id": "boots",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1935595973.webp",
             "origin": "",
@@ -25263,6 +25383,7 @@ const catalog = [
           {
             "id": "amulet",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3125733805.webp",
             "origin": "",
@@ -25472,6 +25593,7 @@ const catalog = [
           {
             "id": "ring1",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
             "origin": "",
@@ -25657,6 +25779,7 @@ const catalog = [
           {
             "id": "ring2",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
             "origin": "",
@@ -25842,11 +25965,12 @@ const catalog = [
           {
             "id": "offhand",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1644840208.webp",
             "origin": "",
             "source": "",
-            "slot": "Mão secundária",
+            "slot": "Arma de duas mãos",
             "base": "Machado de Duas Mãos Lendário",
             "name": "Dread Blame",
             "tip": {
@@ -25909,7 +26033,7 @@ const catalog = [
             },
             "i18n": {
               "en": {
-                "slot": "Off-Hand",
+                "slot": "Two-Handed Weapon",
                 "base": "Legendary Two-Handed Axe",
                 "name": "Dread Blame",
                 "tip": {
@@ -25972,7 +26096,7 @@ const catalog = [
                 }
               },
               "pt": {
-                "slot": "Mão secundária",
+                "slot": "Arma de duas mãos",
                 "base": "Machado de Duas Mãos Lendário",
                 "name": "Dread Blame",
                 "tip": {
@@ -26039,6 +26163,7 @@ const catalog = [
           {
             "id": "seal",
             "side": "",
+            "rarity": "legendary",
             "group": "Talismãs",
             "image": "assets/maxroll/3708723295.webp",
             "origin": "",
@@ -26101,13 +26226,14 @@ const catalog = [
           {
             "id": "charm1",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/1569344702.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 1",
             "base": "Amuleto de Conjunto",
-            "name": "Shadow Attrition",
+            "name": "Mlor do Massacre",
             "tip": {
               "name": "Mlor do Massacre",
               "type": "Amuleto de Conjunto",
@@ -26120,7 +26246,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 1",
                 "base": "Set Charm",
-                "name": "Shadow Attrition",
+                "name": "Mlor of Slaughter",
                 "tip": {
                   "name": "Mlor of Slaughter",
                   "type": "Set Charm",
@@ -26133,7 +26259,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 1",
                 "base": "Amuleto de Conjunto",
-                "name": "Shadow Attrition",
+                "name": "Mlor do Massacre",
                 "tip": {
                   "name": "Mlor do Massacre",
                   "type": "Amuleto de Conjunto",
@@ -26148,13 +26274,14 @@ const catalog = [
           {
             "id": "charm2",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/1569344700.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 2",
             "base": "Amuleto de Conjunto",
-            "name": "Raven Work",
+            "name": "Phoba do Massacre",
             "tip": {
               "name": "Phoba do Massacre",
               "type": "Amuleto de Conjunto",
@@ -26167,7 +26294,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 2",
                 "base": "Set Charm",
-                "name": "Raven Work",
+                "name": "Phoba of Slaughter",
                 "tip": {
                   "name": "Phoba of Slaughter",
                   "type": "Set Charm",
@@ -26180,7 +26307,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 2",
                 "base": "Amuleto de Conjunto",
-                "name": "Raven Work",
+                "name": "Phoba do Massacre",
                 "tip": {
                   "name": "Phoba do Massacre",
                   "type": "Amuleto de Conjunto",
@@ -26195,13 +26322,14 @@ const catalog = [
           {
             "id": "charm3",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/1569344701.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 3",
             "base": "Amuleto de Conjunto",
-            "name": "Demon Blame",
+            "name": "Fer do Massacre",
             "tip": {
               "name": "Fer do Massacre",
               "type": "Amuleto de Conjunto",
@@ -26214,7 +26342,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 3",
                 "base": "Set Charm",
-                "name": "Demon Blame",
+                "name": "Fer of Slaughter",
                 "tip": {
                   "name": "Fer of Slaughter",
                   "type": "Set Charm",
@@ -26227,7 +26355,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 3",
                 "base": "Amuleto de Conjunto",
-                "name": "Demon Blame",
+                "name": "Fer do Massacre",
                 "tip": {
                   "name": "Fer do Massacre",
                   "type": "Amuleto de Conjunto",
@@ -26242,13 +26370,14 @@ const catalog = [
           {
             "id": "charm4",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427714.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 4",
             "base": "Amuleto de Conjunto",
-            "name": "Awful Charge",
+            "name": "Berá do Incógnito",
             "tip": {
               "name": "Berá do Incógnito",
               "type": "Amuleto de Conjunto",
@@ -26261,7 +26390,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 4",
                 "base": "Set Charm",
-                "name": "Awful Charge",
+                "name": "Berú of the Nameless",
                 "tip": {
                   "name": "Berú of the Nameless",
                   "type": "Set Charm",
@@ -26274,7 +26403,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 4",
                 "base": "Amuleto de Conjunto",
-                "name": "Awful Charge",
+                "name": "Berá do Incógnito",
                 "tip": {
                   "name": "Berá do Incógnito",
                   "type": "Amuleto de Conjunto",
@@ -26289,13 +26418,14 @@ const catalog = [
           {
             "id": "charm5",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427711.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 5",
             "base": "Amuleto de Conjunto",
-            "name": "Hailstone Agent",
+            "name": "Fer do Incógnito",
             "tip": {
               "name": "Fer do Incógnito",
               "type": "Amuleto de Conjunto",
@@ -26308,7 +26438,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 5",
                 "base": "Set Charm",
-                "name": "Hailstone Agent",
+                "name": "Fer of the Nameless",
                 "tip": {
                   "name": "Fer of the Nameless",
                   "type": "Set Charm",
@@ -26321,7 +26451,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 5",
                 "base": "Amuleto de Conjunto",
-                "name": "Hailstone Agent",
+                "name": "Fer do Incógnito",
                 "tip": {
                   "name": "Fer do Incógnito",
                   "type": "Amuleto de Conjunto",
@@ -26336,13 +26466,14 @@ const catalog = [
           {
             "id": "charm6",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/2496812525.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 6",
             "base": "Amuleto de Conjunto",
-            "name": "Sinister Destroyer",
+            "name": "Berá da Sombra de Harash",
             "tip": {
               "name": "Berá da Sombra de Harash",
               "type": "Amuleto de Conjunto",
@@ -26364,7 +26495,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 6",
                 "base": "Set Charm",
-                "name": "Sinister Destroyer",
+                "name": "Berú of Harash's Shadow",
                 "tip": {
                   "name": "Berú of Harash's Shadow",
                   "type": "Set Charm",
@@ -26386,7 +26517,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 6",
                 "base": "Amuleto de Conjunto",
-                "name": "Sinister Destroyer",
+                "name": "Berá da Sombra de Harash",
                 "tip": {
                   "name": "Berá da Sombra de Harash",
                   "type": "Amuleto de Conjunto",
@@ -26410,6 +26541,7 @@ const catalog = [
           {
             "id": "rune-Rune_Condition_OnStutterStep",
             "side": "",
+            "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/3128664776.webp",
             "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
@@ -26471,6 +26603,7 @@ const catalog = [
           {
             "id": "rune-Rune_Effect_CritBuff",
             "side": "",
+            "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096072.webp",
             "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
@@ -26532,6 +26665,7 @@ const catalog = [
           {
             "id": "rune-Rune_Condition_CastRepeatSkill",
             "side": "",
+            "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/3128664768.webp",
             "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
@@ -26593,6 +26727,7 @@ const catalog = [
           {
             "id": "rune-Rune_Effect_MobilityBuff",
             "side": "",
+            "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096143.webp",
             "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
@@ -27534,6 +27669,7 @@ const catalog = [
           {
             "id": "helm",
             "side": "left",
+            "rarity": "unique",
             "group": "Equipamentos",
             "image": "assets/maxroll/243620973.webp",
             "origin": "",
@@ -27752,6 +27888,7 @@ const catalog = [
           {
             "id": "chest",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1818972181.webp",
             "origin": "",
@@ -27970,6 +28107,7 @@ const catalog = [
           {
             "id": "gloves",
             "side": "left",
+            "rarity": "unique",
             "group": "Equipamentos",
             "image": "assets/maxroll/595318239.webp",
             "origin": "",
@@ -28143,6 +28281,7 @@ const catalog = [
           {
             "id": "pants",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/3876655668.webp",
             "origin": "",
@@ -28355,6 +28494,7 @@ const catalog = [
           {
             "id": "boots",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1935595973.webp",
             "origin": "",
@@ -28516,6 +28656,7 @@ const catalog = [
           {
             "id": "amulet",
             "side": "right",
+            "rarity": "unique",
             "group": "Equipamentos",
             "image": "assets/maxroll/1817871736.webp",
             "origin": "",
@@ -28728,6 +28869,7 @@ const catalog = [
           {
             "id": "ring1",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
             "origin": "",
@@ -28928,6 +29070,7 @@ const catalog = [
           {
             "id": "ring2",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
             "origin": "",
@@ -29128,11 +29271,12 @@ const catalog = [
           {
             "id": "offhand",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1644840208.webp",
             "origin": "",
             "source": "",
-            "slot": "Mão secundária",
+            "slot": "Arma de duas mãos",
             "base": "Machado de Duas Mãos Lendário",
             "name": "Dread Blame",
             "tip": {
@@ -29196,7 +29340,7 @@ const catalog = [
             },
             "i18n": {
               "en": {
-                "slot": "Off-Hand",
+                "slot": "Two-Handed Weapon",
                 "base": "Legendary Two-Handed Axe",
                 "name": "Dread Blame",
                 "tip": {
@@ -29260,7 +29404,7 @@ const catalog = [
                 }
               },
               "pt": {
-                "slot": "Mão secundária",
+                "slot": "Arma de duas mãos",
                 "base": "Machado de Duas Mãos Lendário",
                 "name": "Dread Blame",
                 "tip": {
@@ -29328,6 +29472,7 @@ const catalog = [
           {
             "id": "seal",
             "side": "",
+            "rarity": "legendary",
             "group": "Talismãs",
             "image": "assets/maxroll/3708723295.webp",
             "origin": "",
@@ -29414,13 +29559,14 @@ const catalog = [
           {
             "id": "charm1",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427712.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 1",
             "base": "Amuleto de Conjunto",
-            "name": "Entropy Mayhem",
+            "name": "Mlor do Incógnito",
             "tip": {
               "name": "Mlor do Incógnito",
               "type": "Amuleto de Conjunto",
@@ -29442,7 +29588,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 1",
                 "base": "Set Charm",
-                "name": "Entropy Mayhem",
+                "name": "Mlor of the Nameless",
                 "tip": {
                   "name": "Mlor of the Nameless",
                   "type": "Set Charm",
@@ -29464,7 +29610,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 1",
                 "base": "Amuleto de Conjunto",
-                "name": "Entropy Mayhem",
+                "name": "Mlor do Incógnito",
                 "tip": {
                   "name": "Mlor do Incógnito",
                   "type": "Amuleto de Conjunto",
@@ -29488,13 +29634,14 @@ const catalog = [
           {
             "id": "charm2",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427712.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 2",
             "base": "Amuleto de Conjunto",
-            "name": "Entropy Mayhem",
+            "name": "Mlor do Incógnito",
             "tip": {
               "name": "Mlor do Incógnito",
               "type": "Amuleto de Conjunto",
@@ -29516,7 +29663,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 2",
                 "base": "Set Charm",
-                "name": "Entropy Mayhem",
+                "name": "Mlor of the Nameless",
                 "tip": {
                   "name": "Mlor of the Nameless",
                   "type": "Set Charm",
@@ -29538,7 +29685,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 2",
                 "base": "Amuleto de Conjunto",
-                "name": "Entropy Mayhem",
+                "name": "Mlor do Incógnito",
                 "tip": {
                   "name": "Mlor do Incógnito",
                   "type": "Amuleto de Conjunto",
@@ -29562,13 +29709,14 @@ const catalog = [
           {
             "id": "charm3",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/2496812522.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 3",
             "base": "Amuleto de Conjunto",
-            "name": "Lord's End",
+            "name": "Fer da Sombra de Harash",
             "tip": {
               "name": "Fer da Sombra de Harash",
               "type": "Amuleto de Conjunto",
@@ -29590,7 +29738,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 3",
                 "base": "Set Charm",
-                "name": "Lord's End",
+                "name": "Fer of Harash's Shadow",
                 "tip": {
                   "name": "Fer of Harash's Shadow",
                   "type": "Set Charm",
@@ -29612,7 +29760,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 3",
                 "base": "Amuleto de Conjunto",
-                "name": "Lord's End",
+                "name": "Fer da Sombra de Harash",
                 "tip": {
                   "name": "Fer da Sombra de Harash",
                   "type": "Amuleto de Conjunto",
@@ -29636,13 +29784,14 @@ const catalog = [
           {
             "id": "charm4",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/2496812524.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 4",
             "base": "Amuleto de Conjunto",
-            "name": "Soul Inception",
+            "name": "Linta da Sombra de Harash",
             "tip": {
               "name": "Linta da Sombra de Harash",
               "type": "Amuleto de Conjunto",
@@ -29664,7 +29813,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 4",
                 "base": "Set Charm",
-                "name": "Soul Inception",
+                "name": "Linta of Harash's Shadow",
                 "tip": {
                   "name": "Linta of Harash's Shadow",
                   "type": "Set Charm",
@@ -29686,7 +29835,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 4",
                 "base": "Amuleto de Conjunto",
-                "name": "Soul Inception",
+                "name": "Linta da Sombra de Harash",
                 "tip": {
                   "name": "Linta da Sombra de Harash",
                   "type": "Amuleto de Conjunto",
@@ -29710,13 +29859,14 @@ const catalog = [
           {
             "id": "charm5",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427713.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 5",
             "base": "Amuleto de Conjunto",
-            "name": "Stone Guide",
+            "name": "Linta do Incógnito",
             "tip": {
               "name": "Linta do Incógnito",
               "type": "Amuleto de Conjunto",
@@ -29738,7 +29888,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 5",
                 "base": "Set Charm",
-                "name": "Stone Guide",
+                "name": "Linta of the Nameless",
                 "tip": {
                   "name": "Linta of the Nameless",
                   "type": "Set Charm",
@@ -29760,7 +29910,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 5",
                 "base": "Amuleto de Conjunto",
-                "name": "Stone Guide",
+                "name": "Linta do Incógnito",
                 "tip": {
                   "name": "Linta do Incógnito",
                   "type": "Amuleto de Conjunto",
@@ -29784,13 +29934,14 @@ const catalog = [
           {
             "id": "charm6",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/2496812525.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 6",
             "base": "Amuleto de Conjunto",
-            "name": "Sinister Destroyer",
+            "name": "Berá da Sombra de Harash",
             "tip": {
               "name": "Berá da Sombra de Harash",
               "type": "Amuleto de Conjunto",
@@ -29812,7 +29963,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 6",
                 "base": "Set Charm",
-                "name": "Sinister Destroyer",
+                "name": "Berú of Harash's Shadow",
                 "tip": {
                   "name": "Berú of Harash's Shadow",
                   "type": "Set Charm",
@@ -29834,7 +29985,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 6",
                 "base": "Amuleto de Conjunto",
-                "name": "Sinister Destroyer",
+                "name": "Berá da Sombra de Harash",
                 "tip": {
                   "name": "Berá da Sombra de Harash",
                   "type": "Amuleto de Conjunto",
@@ -29858,6 +30009,7 @@ const catalog = [
           {
             "id": "rune-Rune_Condition_Bomb",
             "side": "",
+            "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/3128664807.webp",
             "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
@@ -29919,6 +30071,7 @@ const catalog = [
           {
             "id": "rune-Rune_Effect_Barbarian_WarCry",
             "side": "",
+            "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/2231096139.webp",
             "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
@@ -29980,6 +30133,7 @@ const catalog = [
           {
             "id": "rune-Rune_Condition_CastRepeatSkill",
             "side": "",
+            "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/3128664768.webp",
             "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
@@ -30041,6 +30195,7 @@ const catalog = [
           {
             "id": "rune-Rune_Effect_CritBuff",
             "side": "",
+            "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096072.webp",
             "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
@@ -30990,16 +31145,17 @@ const catalog = [
           {
             "id": "helm",
             "side": "left",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/243620973.webp",
             "origin": "",
             "source": "",
             "slot": "Elmo",
-            "base": "Elmo Único",
+            "base": "Elmo Único Mítico",
             "name": "Capota de Suplício Maléfico",
             "tip": {
               "name": "Capota de Suplício Maléfico",
-              "type": "Elmo Único",
+              "type": "Elmo Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -31066,11 +31222,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Helm",
-                "base": "Unique Helm",
+                "base": "Mythic Unique Helm",
                 "name": "Cowl of Malefic Torment",
                 "tip": {
                   "name": "Cowl of Malefic Torment",
-                  "type": "Unique Helm",
+                  "type": "Mythic Unique Helm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -31137,11 +31293,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Elmo",
-                "base": "Elmo Único",
+                "base": "Elmo Único Mítico",
                 "name": "Capota de Suplício Maléfico",
                 "tip": {
                   "name": "Capota de Suplício Maléfico",
-                  "type": "Elmo Único",
+                  "type": "Elmo Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -31211,6 +31367,7 @@ const catalog = [
           {
             "id": "chest",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1818972181.webp",
             "origin": "",
@@ -31444,16 +31601,17 @@ const catalog = [
           {
             "id": "gloves",
             "side": "left",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/595318239.webp",
             "origin": "",
             "source": "",
             "slot": "Luvas",
-            "base": "Luvas Único",
+            "base": "Luvas Único Mítico",
             "name": "Manoplas do Devorador de Medo",
             "tip": {
               "name": "Manoplas do Devorador de Medo",
-              "type": "Luvas Único",
+              "type": "Luvas Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -31505,11 +31663,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Gloves",
-                "base": "Unique Gloves",
+                "base": "Mythic Unique Gloves",
                 "name": "Paingorger's Gauntlets",
                 "tip": {
                   "name": "Paingorger's Gauntlets",
-                  "type": "Unique Gloves",
+                  "type": "Mythic Unique Gloves",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -31561,11 +31719,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Luvas",
-                "base": "Luvas Único",
+                "base": "Luvas Único Mítico",
                 "name": "Manoplas do Devorador de Medo",
                 "tip": {
                   "name": "Manoplas do Devorador de Medo",
-                  "type": "Luvas Único",
+                  "type": "Luvas Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -31620,16 +31778,17 @@ const catalog = [
           {
             "id": "pants",
             "side": "left",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/3876655668.webp",
             "origin": "",
             "source": "",
             "slot": "Calças",
-            "base": "Calças Único",
+            "base": "Calças Único Mítico",
             "name": "Protetor de Carne Morlu",
             "tip": {
               "name": "Protetor de Carne Morlu",
-              "type": "Calças Único",
+              "type": "Calças Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -31698,11 +31857,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Pants",
-                "base": "Unique Pants",
+                "base": "Mythic Unique Pants",
                 "name": "Morlu Fleshward",
                 "tip": {
                   "name": "Morlu Fleshward",
-                  "type": "Unique Pants",
+                  "type": "Mythic Unique Pants",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -31771,11 +31930,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Calças",
-                "base": "Calças Único",
+                "base": "Calças Único Mítico",
                 "name": "Protetor de Carne Morlu",
                 "tip": {
                   "name": "Protetor de Carne Morlu",
-                  "type": "Calças Único",
+                  "type": "Calças Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -31847,6 +32006,7 @@ const catalog = [
           {
             "id": "boots",
             "side": "left",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1935595973.webp",
             "origin": "",
@@ -32023,16 +32183,17 @@ const catalog = [
           {
             "id": "amulet",
             "side": "right",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/1817871736.webp",
             "origin": "",
             "source": "",
             "slot": "Amuleto",
-            "base": "Amuleto Único",
+            "base": "Amuleto Único Mítico",
             "name": "Pedra Hemática",
             "tip": {
               "name": "Pedra Hemática",
-              "type": "Amuleto Único",
+              "type": "Amuleto Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -32101,11 +32262,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Amulet",
-                "base": "Unique Amulet",
+                "base": "Mythic Unique Amulet",
                 "name": "The Hemat Stone",
                 "tip": {
                   "name": "The Hemat Stone",
-                  "type": "Unique Amulet",
+                  "type": "Mythic Unique Amulet",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -32174,11 +32335,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Amuleto",
-                "base": "Amuleto Único",
+                "base": "Amuleto Único Mítico",
                 "name": "Pedra Hemática",
                 "tip": {
                   "name": "Pedra Hemática",
-                  "type": "Amuleto Único",
+                  "type": "Amuleto Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -32250,6 +32411,7 @@ const catalog = [
           {
             "id": "ring1",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
             "origin": "",
@@ -32453,6 +32615,7 @@ const catalog = [
           {
             "id": "ring2",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1903997053.webp",
             "origin": "",
@@ -32656,11 +32819,12 @@ const catalog = [
           {
             "id": "offhand",
             "side": "right",
+            "rarity": "legendary",
             "group": "Equipamentos",
             "image": "assets/maxroll/1644840208.webp",
             "origin": "",
             "source": "",
-            "slot": "Mão secundária",
+            "slot": "Arma de duas mãos",
             "base": "Machado de Duas Mãos Lendário",
             "name": "Dread Blame",
             "tip": {
@@ -32729,7 +32893,7 @@ const catalog = [
             },
             "i18n": {
               "en": {
-                "slot": "Off-Hand",
+                "slot": "Two-Handed Weapon",
                 "base": "Legendary Two-Handed Axe",
                 "name": "Dread Blame",
                 "tip": {
@@ -32798,7 +32962,7 @@ const catalog = [
                 }
               },
               "pt": {
-                "slot": "Mão secundária",
+                "slot": "Arma de duas mãos",
                 "base": "Machado de Duas Mãos Lendário",
                 "name": "Dread Blame",
                 "tip": {
@@ -32871,16 +33035,17 @@ const catalog = [
           {
             "id": "seal",
             "side": "",
+            "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/2547402034.webp",
             "origin": "",
             "source": "",
             "slot": "Selo",
-            "base": "Selo Horádrico Mítico",
+            "base": "Selo Horádrico Único Mítico",
             "name": "Selo da Mente de Diamante",
             "tip": {
               "name": "Selo da Mente de Diamante",
-              "type": "Selo Horádrico Mítico",
+              "type": "Selo Horádrico Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -32906,11 +33071,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Seal",
-                "base": "Mythic Horadric Seal",
+                "base": "Mythic Unique Horadric Seal",
                 "name": "Seal of the Diamond Mind",
                 "tip": {
                   "name": "Seal of the Diamond Mind",
-                  "type": "Mythic Horadric Seal",
+                  "type": "Mythic Unique Horadric Seal",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -32936,11 +33101,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Selo",
-                "base": "Selo Horádrico Mítico",
+                "base": "Selo Horádrico Único Mítico",
                 "name": "Selo da Mente de Diamante",
                 "tip": {
                   "name": "Selo da Mente de Diamante",
-                  "type": "Selo Horádrico Mítico",
+                  "type": "Selo Horádrico Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -32969,16 +33134,17 @@ const catalog = [
           {
             "id": "charm1",
             "side": "",
+            "rarity": "mythic",
             "group": "Talismãs",
             "image": "assets/maxroll/3921422163.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 1",
-            "base": "Amuleto Mítico",
+            "base": "Amuleto Único Mítico",
             "name": "Tocha Infernígnea",
             "tip": {
               "name": "Tocha Infernígnea",
-              "type": "Amuleto Mítico",
+              "type": "Amuleto Único Mítico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -33008,11 +33174,11 @@ const catalog = [
             "i18n": {
               "en": {
                 "slot": "Charm 1",
-                "base": "Mythic Charm",
+                "base": "Mythic Unique Charm",
                 "name": "Hellfire Torch",
                 "tip": {
                   "name": "Hellfire Torch",
-                  "type": "Mythic Charm",
+                  "type": "Mythic Unique Charm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -33042,11 +33208,11 @@ const catalog = [
               },
               "pt": {
                 "slot": "Berloque 1",
-                "base": "Amuleto Mítico",
+                "base": "Amuleto Único Mítico",
                 "name": "Tocha Infernígnea",
                 "tip": {
                   "name": "Tocha Infernígnea",
-                  "type": "Amuleto Mítico",
+                  "type": "Amuleto Único Mítico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -33079,13 +33245,14 @@ const catalog = [
           {
             "id": "charm2",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427712.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 2",
             "base": "Amuleto de Conjunto",
-            "name": "Entropy Mayhem",
+            "name": "Mlor do Incógnito",
             "tip": {
               "name": "Mlor do Incógnito",
               "type": "Amuleto de Conjunto",
@@ -33107,7 +33274,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 2",
                 "base": "Set Charm",
-                "name": "Entropy Mayhem",
+                "name": "Mlor of the Nameless",
                 "tip": {
                   "name": "Mlor of the Nameless",
                   "type": "Set Charm",
@@ -33129,7 +33296,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 2",
                 "base": "Amuleto de Conjunto",
-                "name": "Entropy Mayhem",
+                "name": "Mlor do Incógnito",
                 "tip": {
                   "name": "Mlor do Incógnito",
                   "type": "Amuleto de Conjunto",
@@ -33153,13 +33320,14 @@ const catalog = [
           {
             "id": "charm3",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427711.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 3",
             "base": "Amuleto de Conjunto",
-            "name": "Bloody Ward",
+            "name": "Fer do Incógnito",
             "tip": {
               "name": "Fer do Incógnito",
               "type": "Amuleto de Conjunto",
@@ -33181,7 +33349,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 3",
                 "base": "Set Charm",
-                "name": "Bloody Ward",
+                "name": "Fer of the Nameless",
                 "tip": {
                   "name": "Fer of the Nameless",
                   "type": "Set Charm",
@@ -33203,7 +33371,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 3",
                 "base": "Amuleto de Conjunto",
-                "name": "Bloody Ward",
+                "name": "Fer do Incógnito",
                 "tip": {
                   "name": "Fer do Incógnito",
                   "type": "Amuleto de Conjunto",
@@ -33227,13 +33395,14 @@ const catalog = [
           {
             "id": "charm4",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427714.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 4",
             "base": "Amuleto de Conjunto",
-            "name": "Spirit Impact",
+            "name": "Berá do Incógnito",
             "tip": {
               "name": "Berá do Incógnito",
               "type": "Amuleto de Conjunto",
@@ -33255,7 +33424,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 4",
                 "base": "Set Charm",
-                "name": "Spirit Impact",
+                "name": "Berú of the Nameless",
                 "tip": {
                   "name": "Berú of the Nameless",
                   "type": "Set Charm",
@@ -33277,7 +33446,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 4",
                 "base": "Amuleto de Conjunto",
-                "name": "Spirit Impact",
+                "name": "Berá do Incógnito",
                 "tip": {
                   "name": "Berá do Incógnito",
                   "type": "Amuleto de Conjunto",
@@ -33301,13 +33470,14 @@ const catalog = [
           {
             "id": "charm5",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/3626427713.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 5",
             "base": "Amuleto de Conjunto",
-            "name": "Stone Guide",
+            "name": "Linta do Incógnito",
             "tip": {
               "name": "Linta do Incógnito",
               "type": "Amuleto de Conjunto",
@@ -33329,7 +33499,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 5",
                 "base": "Set Charm",
-                "name": "Stone Guide",
+                "name": "Linta of the Nameless",
                 "tip": {
                   "name": "Linta of the Nameless",
                   "type": "Set Charm",
@@ -33351,7 +33521,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 5",
                 "base": "Amuleto de Conjunto",
-                "name": "Stone Guide",
+                "name": "Linta do Incógnito",
                 "tip": {
                   "name": "Linta do Incógnito",
                   "type": "Amuleto de Conjunto",
@@ -33375,13 +33545,14 @@ const catalog = [
           {
             "id": "charm6",
             "side": "",
+            "rarity": "set",
             "group": "Talismãs",
             "image": "assets/maxroll/2496812525.webp",
             "origin": "",
             "source": "",
             "slot": "Berloque 6",
             "base": "Amuleto de Conjunto",
-            "name": "Sinister Destroyer",
+            "name": "Berá da Sombra de Harash",
             "tip": {
               "name": "Berá da Sombra de Harash",
               "type": "Amuleto de Conjunto",
@@ -33403,7 +33574,7 @@ const catalog = [
               "en": {
                 "slot": "Charm 6",
                 "base": "Set Charm",
-                "name": "Sinister Destroyer",
+                "name": "Berú of Harash's Shadow",
                 "tip": {
                   "name": "Berú of Harash's Shadow",
                   "type": "Set Charm",
@@ -33425,7 +33596,7 @@ const catalog = [
               "pt": {
                 "slot": "Berloque 6",
                 "base": "Amuleto de Conjunto",
-                "name": "Sinister Destroyer",
+                "name": "Berá da Sombra de Harash",
                 "tip": {
                   "name": "Berá da Sombra de Harash",
                   "type": "Amuleto de Conjunto",
@@ -33449,6 +33620,7 @@ const catalog = [
           {
             "id": "rune-Rune_Condition_Bomb",
             "side": "",
+            "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/3128664807.webp",
             "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
@@ -33510,6 +33682,7 @@ const catalog = [
           {
             "id": "rune-Rune_Effect_Barbarian_WarCry",
             "side": "",
+            "rarity": "rare",
             "group": "Runas",
             "image": "assets/maxroll/2231096139.webp",
             "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
@@ -33571,6 +33744,7 @@ const catalog = [
           {
             "id": "rune-Rune_Condition_CastRepeatSkill",
             "side": "",
+            "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/3128664768.webp",
             "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
@@ -33632,6 +33806,7 @@ const catalog = [
           {
             "id": "rune-Rune_Effect_CritBuff",
             "side": "",
+            "rarity": "common",
             "group": "Runas",
             "image": "assets/maxroll/2231096072.webp",
             "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",

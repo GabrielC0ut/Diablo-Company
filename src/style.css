@@ -272,3 +272,23 @@ dialog input{display:block;margin:8px 0;width:260px}
 .guidetext ul{margin:4px 0 10px;padding-left:20px}
 .guidetext details{border:1px solid #2c2924;border-radius:4px;padding:10px 14px;margin:8px 0;background:#161513}
 .guidetext summary{cursor:pointer;color:#efc480;font-weight:600}
+
+/* ---------- Raridade (cores do jogo) ---------- */
+:root{--r-common:#d8d2c7;--r-magic:#6c8cff;--r-rare:#f2e05a;--r-legendary:#f08a1c;--r-unique:#c7a873;--r-mythic:#b88bff;--r-set:#4fd34a}
+.rt.r-legendary,.dtitle.r-legendary p{color:var(--r-legendary)}
+.rt.r-unique,.dtitle.r-unique p{color:var(--r-unique)}
+.rt.r-mythic,.dtitle.r-mythic p{color:var(--r-mythic)}
+.rt.r-set,.dtitle.r-set p{color:var(--r-set)}
+.rt.r-rare{color:var(--r-rare)}.rt.r-magic{color:var(--r-magic)}
+.dtitle.r-unique h2{color:var(--r-unique)}.dtitle.r-mythic h2{color:var(--r-mythic)}.dtitle.r-set h2{color:var(--r-set)}
+.frame.r-legendary{border-color:#9a6326}
+.frame.r-unique{border-color:#a8895a;background:radial-gradient(circle at 50% 42%,#4b3f2b 0%,#2a2218 55%,#15110b 100%)}
+.frame.r-mythic{border-color:#8a63d6;background:radial-gradient(circle at 50% 42%,#3d2d5c 0%,#211936 55%,#110c1c 100%);box-shadow:inset 0 0 0 1px #1c140c,inset 0 0 12px #000c,0 0 8px #9b6cff66,0 2px 6px #000a}
+.frame.r-set{border-color:#3f8f3a;background:radial-gradient(circle at 50% 42%,#26402a 0%,#172619 55%,#0c130d 100%)}
+.frame.r-rare{border-color:#9b9036}.frame.r-magic{border-color:#4a5fb0}
+.selected>.frame.r-mythic{border-color:#c9a6ff}
+.tip.r-unique{border-color:#a8895a}.tip.r-unique h4,.tip.r-unique .tip-type{color:var(--r-unique)}
+.tip.r-mythic{border-color:#8a63d6;box-shadow:0 0 0 1px #000,inset 0 0 0 1px #3b2a5a,0 0 18px #9b6cff44,0 10px 30px #000d;background:linear-gradient(180deg,#241a33 0%,#16111f 40%,#110d16 100%)}
+.tip.r-mythic h4,.tip.r-mythic .tip-type{color:var(--r-mythic)}
+.tip.r-set{border-color:#3f8f3a}.tip.r-set h4,.tip.r-set .tip-type{color:var(--r-set)}
+.tip.r-rare h4,.tip.r-rare .tip-type{color:var(--r-rare)}.tip.r-magic h4,.tip.r-magic .tip-type{color:var(--r-magic)}
