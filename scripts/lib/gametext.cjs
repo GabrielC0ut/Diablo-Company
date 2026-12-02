@@ -3,7 +3,8 @@
 //   {valor} = número em destaque, __palavra__ = termo do jogo sublinhado.
 function num(v, flags = '', lang = 'en') {
   const dec = /(\d)/.exec(flags)?.[1];
-  const n = dec !== undefined ? +Number(v).toFixed(+dec) : (Math.abs(v) >= 100 || Number.isInteger(+v) ? Math.round(v) : +Number(v).toFixed(1));
+  // Sem casas decimais no modelo, o jogo arredonda (x62,5% → x63%).
+  const n = dec !== undefined ? +Number(v).toFixed(+dec) : Math.round(v);
   const s = n.toLocaleString(lang === 'pt' ? 'pt-BR' : 'en-US', { maximumFractionDigits: dec !== undefined ? +dec : 1, minimumFractionDigits: dec !== undefined ? +dec : 0 });
   return s + (flags.includes('%') ? '%' : '');
 }
@@ -11,9 +12,10 @@ function evalExpr(expr, vals) {
   let e = expr.replace(/\{value(\d?)\}/g, (_, n) => 'v[' + (n ? +n - 1 : 0) + ']')
     .replace(/Affix_(?:Flat_)?Value_(\d)/g, (_, n) => 'v[' + (+n - 1) + ']');
   const names = [];  // outros atributos: usa os valores na ordem em que aparecem
-  e = e.replace(/\b(?!v\b)[A-Za-z_][A-Za-z_0-9]*\b(?!\s*\()/g, m => { let k = names.indexOf(m); if (k < 0) { names.push(m); k = names.length - 1; } return 'v[' + k + ']'; });
-  if (!/^[\sv\[\]\d.+\-*/()]+$/.test(e)) return null;
-  try { const r = Function('v', 'return ' + e)(vals); return Number.isFinite(r) ? r : null; } catch { return null; }
+  e = e.replace(/\b(?!v\b|Floor\b|Ceil\b|Round\b|Min\b|Max\b|Abs\b)[A-Za-z_][A-Za-z_0-9]*\b(?!\s*\()/g, m => { let k = names.indexOf(m); if (k < 0) { names.push(m); k = names.length - 1; } return 'v[' + k + ']'; });
+  e = e.replace(/\b(Floor|Ceil|Round|Min|Max|Abs)\(/g, (_, f) => 'M.' + f.toLowerCase() + '(');
+  if (!/^[\sv\[\]\d.+\-*/(),M.flooceiruandmxbs]+$/.test(e)) return null;
+  try { const r = Function('v', 'M', 'return ' + e)(vals, Math); return Number.isFinite(r) ? r : null; } catch { return null; }
 }
 function gameText(tpl, vals = [], lang = 'en') {
   if (!tpl) return '';
@@ -29,7 +31,7 @@ function gameText(tpl, vals = [], lang = 'en') {
   s = s.replace(/\{c_number\}([^{]*)\{\/c\}/g, '{$1}')                    // valores em destaque
     .replace(/\{c_important\}([^{]*)\{\/c\}/g, '__$1__')
     .replace(/\{\/?c[^}]*\}/g, '').replace(/\{[a-z_]+:[^}]*\}/gi, '').replace(/\{\/?[ub]\}/g, '');
-  return clean(s.replace(/\\([\[\]])/g, '$1').replace(/\n{2,}/g, '\n').trim());
+  return clean(s.replace(/\\([\[\]])/g, '$1').replace(/\[(x|\+)\]/g, '').replace(/\n{2,}/g, '\n').trim());
 }
 // Remove marcas de gênero/número das traduções ([ms], [fp]…).
 const clean = s => String(s || '').replace(/\[[mfn][sp]\]/g, '').replace(/[ \t]{2,}/g, ' ');

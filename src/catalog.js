@@ -10,7 +10,7 @@ const catalog = [
       "profile": "n42m2s0u",
       "updated": "2026-12-02 02:51:29",
       "season": "16",
-      "importedAt": "2026-12-02T17:18:02.900Z"
+      "importedAt": "2026-12-02T17:41:54.532Z"
     },
     "intro": [
       {
@@ -109,10 +109,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+980 de armadura",
-                  "kind": ""
-                },
-                {
                   "text": "+1.500 da vida máxima",
                   "kind": "tempered"
                 },
@@ -128,19 +124,25 @@ const catalog = [
                     "assets/maxroll/2231096143.webp"
                   ],
                   "name": "CirQua",
-                  "title": "",
+                  "cost": "(300/50)",
+                  "title": "Letárgica Passo Eólico",
                   "lines": [
                     {
-                      "text": "Cir: Lance {5} habilidades, depois fique exausto por {3} s.",
+                      "text": "Lance {5} habilidades, depois fique exausto por {3} s.",
                       "tone": "legendary"
                     },
                     {
-                      "text": "Qua: Receba {10%} de velocidade de movimento por {s1} s, até um máximo de {50%}.",
+                      "text": "Receba {10%} de velocidade de movimento por {30} s, até um máximo de {50%}.",
                       "tone": "rare"
+                    },
+                    {
+                      "text": "(Excedente: Duração aumentada)",
+                      "tone": "muted"
                     }
                   ]
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -170,10 +172,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+980 Armor",
-                      "kind": ""
-                    },
-                    {
                       "text": "+1,500 Maximum Life",
                       "kind": "tempered"
                     },
@@ -189,19 +187,25 @@ const catalog = [
                         "assets/maxroll/2231096143.webp"
                       ],
                       "name": "CirQua",
-                      "title": "",
+                      "cost": "(300/50)",
+                      "title": "Lethargic Wind Walk",
                       "lines": [
                         {
-                          "text": "Cir: Cast {5} Skills then become exhausted for {3} seconds.",
+                          "text": "Cast {5} Skills then become exhausted for {3} seconds.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Qua: Gain {10%} Movement Speed for {s1} seconds, up to {50%}.",
+                          "text": "Gain {10%} Movement Speed for {30} seconds, up to {50%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Overflow: Increased Duration)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -231,10 +235,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+980 de armadura",
-                      "kind": ""
-                    },
-                    {
                       "text": "+1.500 da vida máxima",
                       "kind": "tempered"
                     },
@@ -250,19 +250,25 @@ const catalog = [
                         "assets/maxroll/2231096143.webp"
                       ],
                       "name": "CirQua",
-                      "title": "",
+                      "cost": "(300/50)",
+                      "title": "Letárgica Passo Eólico",
                       "lines": [
                         {
-                          "text": "Cir: Lance {5} habilidades, depois fique exausto por {3} s.",
+                          "text": "Lance {5} habilidades, depois fique exausto por {3} s.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Qua: Receba {10%} de velocidade de movimento por {s1} s, até um máximo de {50%}.",
+                          "text": "Receba {10%} de velocidade de movimento por {30} s, até um máximo de {50%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Excedente: Duração aumentada)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -301,10 +307,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+326 de resistência a todos os elementos",
-                  "kind": ""
-                },
-                {
                   "text": "+1.500 da vida máxima",
                   "kind": "tempered"
                 },
@@ -320,19 +322,25 @@ const catalog = [
                     "assets/maxroll/2231096072.webp"
                   ],
                   "name": "MoniGar",
-                  "title": "",
+                  "cost": "(100/25)",
+                  "title": "da Vivacidade Precisão",
                   "lines": [
                     {
-                      "text": "Moni: Lance {2} habilidades de __Mobilidade__ ou __Macabras__.",
+                      "text": "Lance {2} habilidades de __Mobilidade__ ou __Macabras__.",
                       "tone": "legendary"
                     },
                     {
-                      "text": "Gar: Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                      "text": "Ganha {8%} de chance de acerto crítico por {5} s, até {10%}.",
                       "tone": "rare"
+                    },
+                    {
+                      "text": "(Excedente: Receba vários acúmulos)",
+                      "tone": "muted"
                     }
                   ]
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -362,10 +370,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+326 Resistance to All Elements",
-                      "kind": ""
-                    },
-                    {
                       "text": "+1,500 Maximum Life",
                       "kind": "tempered"
                     },
@@ -381,19 +385,25 @@ const catalog = [
                         "assets/maxroll/2231096072.webp"
                       ],
                       "name": "MoniGar",
-                      "title": "",
+                      "cost": "(100/25)",
+                      "title": "Alacrity Precision",
                       "lines": [
                         {
-                          "text": "Moni: Cast {2} __Mobility__ or __Macabre__ Skills.",
+                          "text": "Cast {2} __Mobility__ or __Macabre__ Skills.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Gar: Gain {s1}% Critical Strike Chance for {5} seconds, up to {10%}.",
+                          "text": "Gain {8%} Critical Strike Chance for {5} seconds, up to {10%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Overflow: Gain Multiple Stacks)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -423,10 +433,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+326 de resistência a todos os elementos",
-                      "kind": ""
-                    },
-                    {
                       "text": "+1.500 da vida máxima",
                       "kind": "tempered"
                     },
@@ -442,19 +448,25 @@ const catalog = [
                         "assets/maxroll/2231096072.webp"
                       ],
                       "name": "MoniGar",
-                      "title": "",
+                      "cost": "(100/25)",
+                      "title": "da Vivacidade Precisão",
                       "lines": [
                         {
-                          "text": "Moni: Lance {2} habilidades de __Mobilidade__ ou __Macabras__.",
+                          "text": "Lance {2} habilidades de __Mobilidade__ ou __Macabras__.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Gar: Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                          "text": "Ganha {8%} de chance de acerto crítico por {5} s, até {10%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Excedente: Receba vários acúmulos)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -493,22 +505,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+3 para __Redemoinho__",
-                  "kind": ""
-                },
-                {
-                  "text": "x24% de multiplicador de dano do tipo Física",
-                  "kind": ""
-                },
-                {
-                  "text": "x20% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
-                  "text": "+149 de Força",
-                  "kind": ""
-                },
-                {
                   "text": "+40,0% de dano contra inimigos próximos",
                   "kind": "tempered"
                 },
@@ -518,6 +514,7 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -547,22 +544,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3 to __Whirlwind__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x24% Physical Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x20% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+149 Strength",
-                      "kind": ""
-                    },
-                    {
                       "text": "+40.0% Damage to Close Enemies",
                       "kind": "tempered"
                     },
@@ -572,6 +553,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -601,22 +583,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3 para __Redemoinho__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x24% de multiplicador de dano do tipo Física",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x20% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+149 de Força",
-                      "kind": ""
-                    },
-                    {
                       "text": "+40,0% de dano contra inimigos próximos",
                       "kind": "tempered"
                     },
@@ -626,6 +592,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -664,10 +631,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+326 de resistência a todos os elementos",
-                  "kind": ""
-                },
-                {
                   "text": "+1.500 da vida máxima",
                   "kind": "tempered"
                 },
@@ -694,6 +657,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -723,10 +687,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+326 Resistance to All Elements",
-                      "kind": ""
-                    },
-                    {
                       "text": "+1,500 Maximum Life",
                       "kind": "tempered"
                     },
@@ -753,6 +713,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -782,10 +743,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+326 de resistência a todos os elementos",
-                      "kind": ""
-                    },
-                    {
                       "text": "+1.500 da vida máxima",
                       "kind": "tempered"
                     },
@@ -812,6 +769,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -859,6 +817,7 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -897,6 +856,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -935,6 +895,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -973,14 +934,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x20% de multiplicador de dano do tipo Física",
-                  "kind": ""
-                },
-                {
-                  "text": "x20% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
                   "text": "+5,0% de chance de acerto crítico",
                   "kind": "tempered"
                 },
@@ -1007,6 +960,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -1036,14 +990,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x20% Physical Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x20% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
                       "text": "+5.0% Critical Strike Chance",
                       "kind": "tempered"
                     },
@@ -1070,6 +1016,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -1099,14 +1046,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x20% de multiplicador de dano do tipo Física",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x20% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
                       "text": "+5,0% de chance de acerto crítico",
                       "kind": "tempered"
                     },
@@ -1133,6 +1072,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -1171,18 +1111,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x24% de multiplicador de dano do tipo Física",
-                  "kind": ""
-                },
-                {
-                  "text": "x20% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
-                  "text": "+149 de Força",
-                  "kind": ""
-                },
-                {
                   "text": "6,0% de redução de recarga",
                   "kind": "tempered"
                 },
@@ -1201,6 +1129,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -1230,18 +1159,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x24% Physical Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x20% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+149 Strength",
-                      "kind": ""
-                    },
-                    {
                       "text": "6.0% Cooldown Reduction",
                       "kind": "tempered"
                     },
@@ -1260,6 +1177,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -1289,18 +1207,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x24% de multiplicador de dano do tipo Física",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x20% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+149 de Força",
-                      "kind": ""
-                    },
-                    {
                       "text": "6,0% de redução de recarga",
                       "kind": "tempered"
                     },
@@ -1319,6 +1225,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -1357,18 +1264,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x10% de multiplicador de dano do tipo Física",
-                  "kind": ""
-                },
-                {
-                  "text": "x10% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
-                  "text": "+99 de Força",
-                  "kind": ""
-                },
-                {
                   "text": "6,0% de redução de recarga",
                   "kind": "tempered"
                 },
@@ -1387,6 +1282,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -1416,18 +1312,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x10% Physical Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x10% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+99 Strength",
-                      "kind": ""
-                    },
-                    {
                       "text": "6.0% Cooldown Reduction",
                       "kind": "tempered"
                     },
@@ -1446,6 +1330,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -1475,18 +1360,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x10% de multiplicador de dano do tipo Física",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x10% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+99 de Força",
-                      "kind": ""
-                    },
-                    {
                       "text": "6,0% de redução de recarga",
                       "kind": "tempered"
                     },
@@ -1505,6 +1378,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -1543,18 +1417,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x10% de multiplicador de dano do tipo Física",
-                  "kind": ""
-                },
-                {
-                  "text": "x10% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
-                  "text": "+99 de Força",
-                  "kind": ""
-                },
-                {
                   "text": "6,0% de redução de recarga",
                   "kind": "tempered"
                 },
@@ -1573,6 +1435,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -1602,18 +1465,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x10% Physical Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x10% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+99 Strength",
-                      "kind": ""
-                    },
-                    {
                       "text": "6.0% Cooldown Reduction",
                       "kind": "tempered"
                     },
@@ -1632,6 +1483,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -1661,18 +1513,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x10% de multiplicador de dano do tipo Física",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x10% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+99 de Força",
-                      "kind": ""
-                    },
-                    {
                       "text": "6,0% de redução de recarga",
                       "kind": "tempered"
                     },
@@ -1691,6 +1531,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -1729,14 +1570,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x20% de multiplicador de dano do tipo Física",
-                  "kind": ""
-                },
-                {
-                  "text": "x20% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
                   "text": "+5,0% de chance de acerto crítico",
                   "kind": "tempered"
                 },
@@ -1763,6 +1596,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -1792,14 +1626,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x20% Physical Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x20% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
                       "text": "+5.0% Critical Strike Chance",
                       "kind": "tempered"
                     },
@@ -1826,6 +1652,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -1855,14 +1682,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x20% de multiplicador de dano do tipo Física",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x20% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
                       "text": "+5,0% de chance de acerto crítico",
                       "kind": "tempered"
                     },
@@ -1889,6 +1708,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -1927,10 +1747,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x10% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
                   "text": "+2,5% de chance de acerto crítico",
                   "kind": "tempered"
                 },
@@ -1949,6 +1765,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -1978,10 +1795,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x10% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
                       "text": "+2.5% Critical Strike Chance",
                       "kind": "tempered"
                     },
@@ -2000,6 +1813,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -2029,10 +1843,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x10% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
                       "text": "+2,5% de chance de acerto crítico",
                       "kind": "tempered"
                     },
@@ -2051,6 +1861,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -2089,10 +1900,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x10% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
                   "text": "+2,5% de chance de acerto crítico",
                   "kind": "tempered"
                 },
@@ -2111,6 +1918,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -2140,10 +1948,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x10% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
                       "text": "+2.5% Critical Strike Chance",
                       "kind": "tempered"
                     },
@@ -2162,6 +1966,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -2191,10 +1996,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x10% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
                       "text": "+2,5% de chance de acerto crítico",
                       "kind": "tempered"
                     },
@@ -2213,6 +2014,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -2221,73 +2023,88 @@ const catalog = [
           {
             "id": "seal",
             "side": "",
-            "rarity": "legendary",
+            "rarity": "rare",
             "group": "Talismãs",
             "image": "assets/maxroll/3708723295.webp",
             "origin": "",
             "source": "",
             "slot": "Selo",
-            "base": "Selo Horádrico Lendário",
-            "name": "Selo Horádrico Lendário",
+            "base": "Selo Horádrico Raro",
+            "name": "Selo Horádrico Lendário Perito da Velocidade Insana",
             "tip": {
-              "name": "Selo Horádrico Lendário",
-              "type": "Selo Horádrico Lendário",
+              "name": "Selo Horádrico Lendário Perito da Velocidade Insana",
+              "type": "Selo Horádrico Raro",
               "power": "900 de Poder do Item",
               "affixes": [
+                {
+                  "text": "Libera {5} espaços de amuleto",
+                  "kind": "implicit"
+                },
                 {
                   "text": "+10,0% de chance de acerto crítico",
                   "kind": ""
                 },
                 {
                   "text": "Crisol do Berserker:\n+{24%} de velocidade de movimento durante __Berserk__",
-                  "kind": "aspect"
+                  "kind": "horadric"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
               "en": {
                 "slot": "Seal",
-                "base": "Legendary Horadric Seal",
-                "name": "Legendary Horadric Seal",
+                "base": "Rare Horadric Seal",
+                "name": "Adept Legendary Horadric Seal of Crazed Speed",
                 "tip": {
-                  "name": "Legendary Horadric Seal",
-                  "type": "Legendary Horadric Seal",
+                  "name": "Adept Legendary Horadric Seal of Crazed Speed",
+                  "type": "Rare Horadric Seal",
                   "power": "900 Item Power",
                   "affixes": [
+                    {
+                      "text": "Unlocks {5} Charm Slots",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "+10.0% Critical Strike Chance",
                       "kind": ""
                     },
                     {
                       "text": "Berserker's Crucible:\n+{24%} Movement Speed while __Berserking__",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
               "pt": {
                 "slot": "Selo",
-                "base": "Selo Horádrico Lendário",
-                "name": "Selo Horádrico Lendário",
+                "base": "Selo Horádrico Raro",
+                "name": "Selo Horádrico Lendário Perito da Velocidade Insana",
                 "tip": {
-                  "name": "Selo Horádrico Lendário",
-                  "type": "Selo Horádrico Lendário",
+                  "name": "Selo Horádrico Lendário Perito da Velocidade Insana",
+                  "type": "Selo Horádrico Raro",
                   "power": "900 de Poder do Item",
                   "affixes": [
+                    {
+                      "text": "Libera {5} espaços de amuleto",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "+10,0% de chance de acerto crítico",
                       "kind": ""
                     },
                     {
                       "text": "Crisol do Berserker:\n+{24%} de velocidade de movimento durante __Berserk__",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -2310,6 +2127,19 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [],
               "sockets": [],
+              "set": {
+                "name": "Técnica Experiente",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "+{#} de velocidade de ataque\n +{#} de velocidade de movimento."
+                  },
+                  {
+                    "req": 3,
+                    "text": "+{#} de chance de ouro\n +{#} de bônus de experiência de abate ({#} no nível 70)"
+                  }
+                ]
+              },
               "flavor": "\"Phoba e Fer. Emoção e Mente. Elas formam as raízes da intenção de um mago, não importa o meio. Primeiro, foque nelas e deixe toda a sua ambição de lado.\" – Tal Rasha"
             },
             "i18n": {
@@ -2323,6 +2153,19 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Practiced Technique",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "+{#} Attack Speed\n +{#} Movement Speed"
+                      },
+                      {
+                        "req": 3,
+                        "text": "+{#} Gold Find\n +{#} Bonus Kill Experience ({#} at level 70)"
+                      }
+                    ]
+                  },
                   "flavor": "\"Phoba, Fer. Emotion and Mind. These form the root of a mage's intention, no matter the medium. Focus first upon these, and put all ambition aside.\" -Tal Rasha"
                 }
               },
@@ -2336,6 +2179,19 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Técnica Experiente",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "+{#} de velocidade de ataque\n +{#} de velocidade de movimento."
+                      },
+                      {
+                        "req": 3,
+                        "text": "+{#} de chance de ouro\n +{#} de bônus de experiência de abate ({#} no nível 70)"
+                      }
+                    ]
+                  },
                   "flavor": "\"Phoba e Fer. Emoção e Mente. Elas formam as raízes da intenção de um mago, não importa o meio. Primeiro, foque nelas e deixe toda a sua ambição de lado.\" – Tal Rasha"
                 }
               }
@@ -2358,6 +2214,19 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [],
               "sockets": [],
+              "set": {
+                "name": "Técnica Experiente",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "+{#} de velocidade de ataque\n +{#} de velocidade de movimento."
+                  },
+                  {
+                    "req": 3,
+                    "text": "+{#} de chance de ouro\n +{#} de bônus de experiência de abate ({#} no nível 70)"
+                  }
+                ]
+              },
               "flavor": "\"Phoba e Fer. Emoção e Mente. Elas formam as raízes da intenção de um mago, não importa o meio. Primeiro, foque nelas e deixe toda a sua ambição de lado.\" – Tal Rasha"
             },
             "i18n": {
@@ -2371,6 +2240,19 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Practiced Technique",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "+{#} Attack Speed\n +{#} Movement Speed"
+                      },
+                      {
+                        "req": 3,
+                        "text": "+{#} Gold Find\n +{#} Bonus Kill Experience ({#} at level 70)"
+                      }
+                    ]
+                  },
                   "flavor": "\"Phoba, Fer. Emotion and Mind. These form the root of a mage's intention, no matter the medium. Focus first upon these, and put all ambition aside.\" -Tal Rasha"
                 }
               },
@@ -2384,6 +2266,19 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Técnica Experiente",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "+{#} de velocidade de ataque\n +{#} de velocidade de movimento."
+                      },
+                      {
+                        "req": 3,
+                        "text": "+{#} de chance de ouro\n +{#} de bônus de experiência de abate ({#} no nível 70)"
+                      }
+                    ]
+                  },
                   "flavor": "\"Phoba e Fer. Emoção e Mente. Elas formam as raízes da intenção de um mago, não importa o meio. Primeiro, foque nelas e deixe toda a sua ambição de lado.\" – Tal Rasha"
                 }
               }
@@ -2406,6 +2301,23 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [],
               "sockets": [],
+              "set": {
+                "name": "Crisol do Berserker",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Recebe {30%} de redução de dano durante Berserk."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                  }
+                ]
+              },
               "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
             },
             "i18n": {
@@ -2419,6 +2331,23 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Berserker's Crucible",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Berserking's damage bonus is increased by 50% and it also grants 20% Cast Speed."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Gain {30%} Damage Reduction while Berserking."
+                      },
+                      {
+                        "req": 5,
+                        "text": "You gain stacking bonuses the longer you stay Berserking:\n {5} seconds - 200% Damage and {30%} Fury Cost Reduction.\n {10} seconds - {10} Fury Per Second and {10%} Cooldown Reduction.\n {20} seconds - Every {5} seconds, trigger a random __Shout__ Skill.\n {60} seconds - 10% increased damage against Elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Each child of Arreat carries in them a fire. It loves to eat and kill, never to be sated. Each of us must tend this fire and take great care in stoking it.\" -Worusk, from the scrolls of Jered Cain"
                 }
               },
@@ -2432,6 +2361,23 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Crisol do Berserker",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Recebe {30%} de redução de dano durante Berserk."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
                 }
               }
@@ -2454,6 +2400,23 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [],
               "sockets": [],
+              "set": {
+                "name": "Crisol do Berserker",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Recebe {30%} de redução de dano durante Berserk."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                  }
+                ]
+              },
               "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
             },
             "i18n": {
@@ -2467,6 +2430,23 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Berserker's Crucible",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Berserking's damage bonus is increased by 50% and it also grants 20% Cast Speed."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Gain {30%} Damage Reduction while Berserking."
+                      },
+                      {
+                        "req": 5,
+                        "text": "You gain stacking bonuses the longer you stay Berserking:\n {5} seconds - 200% Damage and {30%} Fury Cost Reduction.\n {10} seconds - {10} Fury Per Second and {10%} Cooldown Reduction.\n {20} seconds - Every {5} seconds, trigger a random __Shout__ Skill.\n {60} seconds - 10% increased damage against Elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Each child of Arreat carries in them a fire. It loves to eat and kill, never to be sated. Each of us must tend this fire and take great care in stoking it.\" -Worusk, from the scrolls of Jered Cain"
                 }
               },
@@ -2480,6 +2460,23 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Crisol do Berserker",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Recebe {30%} de redução de dano durante Berserk."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
                 }
               }
@@ -2502,6 +2499,19 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [],
               "sockets": [],
+              "set": {
+                "name": "Técnica Experiente",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "+{#} de velocidade de ataque\n +{#} de velocidade de movimento."
+                  },
+                  {
+                    "req": 3,
+                    "text": "+{#} de chance de ouro\n +{#} de bônus de experiência de abate ({#} no nível 70)"
+                  }
+                ]
+              },
               "flavor": "\"Phoba e Fer. Emoção e Mente. Elas formam as raízes da intenção de um mago, não importa o meio. Primeiro, foque nelas e deixe toda a sua ambição de lado.\" – Tal Rasha"
             },
             "i18n": {
@@ -2515,6 +2525,19 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Practiced Technique",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "+{#} Attack Speed\n +{#} Movement Speed"
+                      },
+                      {
+                        "req": 3,
+                        "text": "+{#} Gold Find\n +{#} Bonus Kill Experience ({#} at level 70)"
+                      }
+                    ]
+                  },
                   "flavor": "\"Phoba, Fer. Emotion and Mind. These form the root of a mage's intention, no matter the medium. Focus first upon these, and put all ambition aside.\" -Tal Rasha"
                 }
               },
@@ -2528,55 +2551,20 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Técnica Experiente",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "+{#} de velocidade de ataque\n +{#} de velocidade de movimento."
+                      },
+                      {
+                        "req": 3,
+                        "text": "+{#} de chance de ouro\n +{#} de bônus de experiência de abate ({#} no nível 70)"
+                      }
+                    ]
+                  },
                   "flavor": "\"Phoba e Fer. Emoção e Mente. Elas formam as raízes da intenção de um mago, não importa o meio. Primeiro, foque nelas e deixe toda a sua ambição de lado.\" – Tal Rasha"
-                }
-              }
-            }
-          },
-          {
-            "id": "charm6",
-            "side": "",
-            "rarity": "set",
-            "group": "Talismãs",
-            "image": "assets/maxroll/3390737295.webp",
-            "origin": "",
-            "source": "",
-            "slot": "Berloque 6",
-            "base": "Amuleto de Conjunto",
-            "name": "Mlor do Crisol",
-            "tip": {
-              "name": "Mlor do Crisol",
-              "type": "Amuleto de Conjunto",
-              "power": "900 de Poder do Item",
-              "affixes": [],
-              "sockets": [],
-              "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
-            },
-            "i18n": {
-              "en": {
-                "slot": "Charm 6",
-                "base": "Set Charm",
-                "name": "Mlor of the Crucible",
-                "tip": {
-                  "name": "Mlor of the Crucible",
-                  "type": "Set Charm",
-                  "power": "900 Item Power",
-                  "affixes": [],
-                  "sockets": [],
-                  "flavor": "\"Each child of Arreat carries in them a fire. It loves to eat and kill, never to be sated. Each of us must tend this fire and take great care in stoking it.\" -Worusk, from the scrolls of Jered Cain"
-                }
-              },
-              "pt": {
-                "slot": "Berloque 6",
-                "base": "Amuleto de Conjunto",
-                "name": "Mlor do Crisol",
-                "tip": {
-                  "name": "Mlor do Crisol",
-                  "type": "Amuleto de Conjunto",
-                  "power": "900 de Poder do Item",
-                  "affixes": [],
-                  "sockets": [],
-                  "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
                 }
               }
             }
@@ -2660,7 +2648,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Receba {10%} de velocidade de movimento por {s1} s, até um máximo de {50%}.",
+                  "text": "Receba {10%} de velocidade de movimento por {5} s, até um máximo de {50%}.",
                   "kind": "aspect"
                 }
               ],
@@ -2678,7 +2666,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Gain {10%} Movement Speed for {s1} seconds, up to {50%}.",
+                      "text": "Gain {10%} Movement Speed for {5} seconds, up to {50%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -2696,7 +2684,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Receba {10%} de velocidade de movimento por {s1} s, até um máximo de {50%}.",
+                      "text": "Receba {10%} de velocidade de movimento por {5} s, até um máximo de {50%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -2784,7 +2772,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                  "text": "Ganha {2%} de chance de acerto crítico por {5} s, até {10%}.",
                   "kind": "aspect"
                 }
               ],
@@ -2802,7 +2790,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Gain {s1}% Critical Strike Chance for {5} seconds, up to {10%}.",
+                      "text": "Gain {2%} Critical Strike Chance for {5} seconds, up to {10%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -2820,7 +2808,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                      "text": "Ganha {2%} de chance de acerto crítico por {5} s, até {10%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -4689,7 +4677,7 @@ const catalog = [
             "name": "Elmo de Presas de Joritz, o Poderoso",
             "tip": {
               "name": "Elmo de Presas de Joritz, o Poderoso",
-              "type": "Elmo Único",
+              "type": "Elmo Único Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -4735,6 +4723,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": "Enquanto lutava lado a lado com Raekor para libertar o campo de trabalho, Joritz recuperou este elmo dentado de um inimigo morto. À medida que sua fama lendária aumentava, o formato peculiar do elmo tornou-se sinônimo de grandes feitos."
             },
             "i18n": {
@@ -4744,7 +4733,7 @@ const catalog = [
                 "name": "Tuskhelm of Joritz the Mighty",
                 "tip": {
                   "name": "Tuskhelm of Joritz the Mighty",
-                  "type": "Unique Helm",
+                  "type": "Ancestral Unique Helm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -4790,6 +4779,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "As he fought with side by side with Raekor to liberate the labor camp, Joritz claimed this dented helm from a fallen foe. As his legend grew, its unique shape became synonymous with his great deeds."
                 }
               },
@@ -4799,7 +4789,7 @@ const catalog = [
                 "name": "Elmo de Presas de Joritz, o Poderoso",
                 "tip": {
                   "name": "Elmo de Presas de Joritz, o Poderoso",
-                  "type": "Elmo Único",
+                  "type": "Elmo Único Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -4845,6 +4835,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "Enquanto lutava lado a lado com Raekor para libertar o campo de trabalho, Joritz recuperou este elmo dentado de um inimigo morto. À medida que sua fama lendária aumentava, o formato peculiar do elmo tornou-se sinônimo de grandes feitos."
                 }
               }
@@ -4863,7 +4854,7 @@ const catalog = [
             "name": "Força do Paraíso",
             "tip": {
               "name": "Malha Rúnica da Força do Paraíso",
-              "type": "Peitoral Lendário",
+              "type": "Peitoral Lendário Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -4883,10 +4874,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+2.453 de armadura",
-                  "kind": ""
-                },
-                {
                   "text": "+1.875 da vida máxima",
                   "kind": "tempered"
                 },
@@ -4902,19 +4889,25 @@ const catalog = [
                     "assets/maxroll/2231096072.webp"
                   ],
                   "name": "PocGar",
-                  "title": "",
+                  "cost": "(5/25)",
+                  "title": "Voraz Precisão",
                   "lines": [
                     {
-                      "text": "Poc: Gaste {s1}% do seu recurso máximo.",
+                      "text": "Gaste 25% do seu recurso máximo.",
                       "tone": "legendary"
                     },
                     {
-                      "text": "Gar: Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                      "text": "Ganha {2%} de chance de acerto crítico por {5} s, até {10%}.",
                       "tone": "rare"
+                    },
+                    {
+                      "text": "(Excedente: Receba vários acúmulos)",
+                      "tone": "muted"
                     }
                   ]
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -4924,7 +4917,7 @@ const catalog = [
                 "name": "Heavenly Strength",
                 "tip": {
                   "name": "Runic Mail of Heavenly Strength",
-                  "type": "Legendary Chest Armor",
+                  "type": "Ancestral Legendary Chest Armor",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -4944,10 +4937,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+2,453 Armor",
-                      "kind": ""
-                    },
-                    {
                       "text": "+1,875 Maximum Life",
                       "kind": "tempered"
                     },
@@ -4963,19 +4952,25 @@ const catalog = [
                         "assets/maxroll/2231096072.webp"
                       ],
                       "name": "PocGar",
-                      "title": "",
+                      "cost": "(5/25)",
+                      "title": "Voracious Precision",
                       "lines": [
                         {
-                          "text": "Poc: Spend {s1}% of your Maximum Resource.{/c]",
+                          "text": "Spend 25% of your Maximum Resource.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Gar: Gain {s1}% Critical Strike Chance for {5} seconds, up to {10%}.",
+                          "text": "Gain {2%} Critical Strike Chance for {5} seconds, up to {10%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Overflow: Gain Multiple Stacks)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -4985,7 +4980,7 @@ const catalog = [
                 "name": "Força do Paraíso",
                 "tip": {
                   "name": "Malha Rúnica da Força do Paraíso",
-                  "type": "Peitoral Lendário",
+                  "type": "Peitoral Lendário Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -5005,10 +5000,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+2.453 de armadura",
-                      "kind": ""
-                    },
-                    {
                       "text": "+1.875 da vida máxima",
                       "kind": "tempered"
                     },
@@ -5024,19 +5015,25 @@ const catalog = [
                         "assets/maxroll/2231096072.webp"
                       ],
                       "name": "PocGar",
-                      "title": "",
+                      "cost": "(5/25)",
+                      "title": "Voraz Precisão",
                       "lines": [
                         {
-                          "text": "Poc: Gaste {s1}% do seu recurso máximo.",
+                          "text": "Gaste 25% do seu recurso máximo.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Gar: Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                          "text": "Ganha {2%} de chance de acerto crítico por {5} s, até {10%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Excedente: Receba vários acúmulos)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -5055,7 +5052,7 @@ const catalog = [
             "name": "Punhos Devastadores de Gohr",
             "tip": {
               "name": "Punhos Devastadores de Gohr",
-              "type": "Luvas Único Mítico",
+              "type": "Luvas Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -5067,7 +5064,7 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x62,5% de multiplicador de dano de acerto crítico",
+                  "text": "x63% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -5079,11 +5076,12 @@ const catalog = [
                   "kind": "aspect"
                 },
                 {
-                  "text": "+62,5% de dano de acerto crítico",
+                  "text": "+63% de dano de acerto crítico",
                   "kind": "tempered"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": "\"A construção grosseira destas luvas esconde a força que elas conferem. Gohr claramente não era um artesão, mas seria tolice ignorar o sucesso de seu trabalho.\" – Livro de Acessórios de Berrett"
             },
             "i18n": {
@@ -5093,7 +5091,7 @@ const catalog = [
                 "name": "Gohr's Devastating Grips",
                 "tip": {
                   "name": "Gohr's Devastating Grips",
-                  "type": "Mythic Unique Gloves",
+                  "type": "Ancestral Mythic Unique Gloves",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -5105,7 +5103,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62.5% Critical Strike Damage Multiplier",
+                      "text": "x63% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -5117,11 +5115,12 @@ const catalog = [
                       "kind": "aspect"
                     },
                     {
-                      "text": "+62.5% Critical Strike Damage",
+                      "text": "+63% Critical Strike Damage",
                       "kind": "tempered"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"The brutish construction of these gloves belies the strength they bestow. Gohr was clearly no craftsman, but it would be foolish to ignore the triumph of his work.\" -Barrett's Book of Implements"
                 }
               },
@@ -5131,7 +5130,7 @@ const catalog = [
                 "name": "Punhos Devastadores de Gohr",
                 "tip": {
                   "name": "Punhos Devastadores de Gohr",
-                  "type": "Luvas Único Mítico",
+                  "type": "Luvas Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -5143,7 +5142,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62,5% de multiplicador de dano de acerto crítico",
+                      "text": "x63% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -5155,11 +5154,12 @@ const catalog = [
                       "kind": "aspect"
                     },
                     {
-                      "text": "+62,5% de dano de acerto crítico",
+                      "text": "+63% de dano de acerto crítico",
                       "kind": "tempered"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"A construção grosseira destas luvas esconde a força que elas conferem. Gohr claramente não era um artesão, mas seria tolice ignorar o sucesso de seu trabalho.\" – Livro de Acessórios de Berrett"
                 }
               }
@@ -5178,7 +5178,7 @@ const catalog = [
             "name": "Vontade de Tibault",
             "tip": {
               "name": "Vontade de Tibault",
-              "type": "Calças Único",
+              "type": "Calças Único Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -5214,19 +5214,25 @@ const catalog = [
                     "assets/maxroll/2231096143.webp"
                   ],
                   "name": "CirQua",
-                  "title": "",
+                  "cost": "(300/50)",
+                  "title": "Letárgica Passo Eólico",
                   "lines": [
                     {
-                      "text": "Cir: Lance {5} habilidades, depois fique exausto por {3} s.",
+                      "text": "Lance {5} habilidades, depois fique exausto por {3} s.",
                       "tone": "legendary"
                     },
                     {
-                      "text": "Qua: Receba {10%} de velocidade de movimento por {s1} s, até um máximo de {50%}.",
+                      "text": "Receba {10%} de velocidade de movimento por {30} s, até um máximo de {50%}.",
                       "tone": "rare"
+                    },
+                    {
+                      "text": "(Excedente: Duração aumentada)",
+                      "tone": "muted"
                     }
                   ]
                 }
               ],
+              "set": null,
               "flavor": "\"Os aprendizes mais jovens pensam que usar armadura pesada no pântano é tolice. Não entendem que nossa armadura é nosso legado. E, sem ele, não somos nada.\"\r\n- Cruzado Pembroke"
             },
             "i18n": {
@@ -5236,7 +5242,7 @@ const catalog = [
                 "name": "Tibault's Will",
                 "tip": {
                   "name": "Tibault's Will",
-                  "type": "Unique Pants",
+                  "type": "Ancestral Unique Pants",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -5272,19 +5278,25 @@ const catalog = [
                         "assets/maxroll/2231096143.webp"
                       ],
                       "name": "CirQua",
-                      "title": "",
+                      "cost": "(300/50)",
+                      "title": "Lethargic Wind Walk",
                       "lines": [
                         {
-                          "text": "Cir: Cast {5} Skills then become exhausted for {3} seconds.",
+                          "text": "Cast {5} Skills then become exhausted for {3} seconds.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Qua: Gain {10%} Movement Speed for {s1} seconds, up to {50%}.",
+                          "text": "Gain {10%} Movement Speed for {30} seconds, up to {50%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Overflow: Increased Duration)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": "\"The younger apprentices think wearing heavy plate in the swamps is foolish. They fail to understand that our armor is our legacy, and without it we are nothing.\"\r\n- Crusader Pembroke"
                 }
               },
@@ -5294,7 +5306,7 @@ const catalog = [
                 "name": "Vontade de Tibault",
                 "tip": {
                   "name": "Vontade de Tibault",
-                  "type": "Calças Único",
+                  "type": "Calças Único Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -5330,19 +5342,25 @@ const catalog = [
                         "assets/maxroll/2231096143.webp"
                       ],
                       "name": "CirQua",
-                      "title": "",
+                      "cost": "(300/50)",
+                      "title": "Letárgica Passo Eólico",
                       "lines": [
                         {
-                          "text": "Cir: Lance {5} habilidades, depois fique exausto por {3} s.",
+                          "text": "Lance {5} habilidades, depois fique exausto por {3} s.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Qua: Receba {10%} de velocidade de movimento por {s1} s, até um máximo de {50%}.",
+                          "text": "Receba {10%} de velocidade de movimento por {30} s, até um máximo de {50%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Excedente: Duração aumentada)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": "\"Os aprendizes mais jovens pensam que usar armadura pesada no pântano é tolice. Não entendem que nossa armadura é nosso legado. E, sem ele, não somos nada.\"\r\n- Cruzado Pembroke"
                 }
               }
@@ -5361,7 +5379,7 @@ const catalog = [
             "name": "Controle da Raiva",
             "tip": {
               "name": "Sapatos Rúnicos do Controle da Raiva",
-              "type": "Botas Lendário",
+              "type": "Botas Lendário Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -5381,7 +5399,7 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+31,3% de velocidade de movimento",
+                  "text": "+31% de velocidade de movimento",
                   "kind": "tempered"
                 },
                 {
@@ -5390,6 +5408,7 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -5399,7 +5418,7 @@ const catalog = [
                 "name": "Anger Management",
                 "tip": {
                   "name": "Runic Cleats of Anger Management",
-                  "type": "Legendary Boots",
+                  "type": "Ancestral Legendary Boots",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -5419,7 +5438,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+31.3% Movement Speed",
+                      "text": "+31% Movement Speed",
                       "kind": "tempered"
                     },
                     {
@@ -5428,6 +5447,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -5437,7 +5457,7 @@ const catalog = [
                 "name": "Controle da Raiva",
                 "tip": {
                   "name": "Sapatos Rúnicos do Controle da Raiva",
-                  "type": "Botas Lendário",
+                  "type": "Botas Lendário Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -5457,7 +5477,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+31,3% de velocidade de movimento",
+                      "text": "+31% de velocidade de movimento",
                       "kind": "tempered"
                     },
                     {
@@ -5466,6 +5486,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -5484,11 +5505,11 @@ const catalog = [
             "name": "Canalização",
             "tip": {
               "name": "Quebra-ossos da Canalização",
-              "type": "Maça de Duas Mãos Lendário",
+              "type": "Maça de Duas Mãos Lendário Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "x87,5% de multiplicador de dano de acerto crítico",
+                  "text": "x88% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -5530,6 +5551,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -5539,11 +5561,11 @@ const catalog = [
                 "name": "Channeling",
                 "tip": {
                   "name": "Bonebreaker of Channeling",
-                  "type": "Legendary Two-Handed Mace",
+                  "type": "Ancestral Legendary Two-Handed Mace",
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "x87.5% Critical Strike Damage Multiplier",
+                      "text": "x88% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -5585,6 +5607,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -5594,11 +5617,11 @@ const catalog = [
                 "name": "Canalização",
                 "tip": {
                   "name": "Quebra-ossos da Canalização",
-                  "type": "Maça de Duas Mãos Lendário",
+                  "type": "Maça de Duas Mãos Lendário Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "x87,5% de multiplicador de dano de acerto crítico",
+                      "text": "x88% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -5640,6 +5663,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -5658,7 +5682,7 @@ const catalog = [
             "name": "Golpe Pesado",
             "tip": {
               "name": "Olho da Jaguatirica do Golpe Pesado",
-              "type": "Amuleto Lendário",
+              "type": "Amuleto Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -5674,11 +5698,7 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x52,5% de multiplicador de dano de acerto crítico",
-                  "kind": ""
-                },
-                {
-                  "text": "x21,3% de multiplicador de dano do tipo Física",
+                  "text": "x53% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -5704,6 +5724,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -5713,7 +5734,7 @@ const catalog = [
                 "name": "Heavy Hitting",
                 "tip": {
                   "name": "Heavy Hitting Ocelot's Eye",
-                  "type": "Legendary Amulet",
+                  "type": "Ancestral Horadric Legendary Amulet",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -5729,11 +5750,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x52.5% Critical Strike Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x21.3% Physical Damage Multiplier",
+                      "text": "x53% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -5759,6 +5776,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -5768,7 +5786,7 @@ const catalog = [
                 "name": "Golpe Pesado",
                 "tip": {
                   "name": "Olho da Jaguatirica do Golpe Pesado",
-                  "type": "Amuleto Lendário",
+                  "type": "Amuleto Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -5784,11 +5802,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x52,5% de multiplicador de dano de acerto crítico",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x21,3% de multiplicador de dano do tipo Física",
+                      "text": "x53% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -5814,6 +5828,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -5832,7 +5847,7 @@ const catalog = [
             "name": "Mestre das Lâminas",
             "tip": {
               "name": "Argola da Vigília Anímica do Mestre das Lâminas",
-              "type": "Anel Lendário",
+              "type": "Anel Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -5840,7 +5855,7 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                  "text": "x18% de multiplicador de dano de vulnerabilidade",
                   "kind": ""
                 },
                 {
@@ -5848,7 +5863,7 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x31,3% de multiplicador de dano de acerto crítico",
+                  "text": "x31% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -5874,6 +5889,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -5883,7 +5899,7 @@ const catalog = [
                 "name": "Edgemaster's",
                 "tip": {
                   "name": "Edgemaster's Soulwatch Hoop",
-                  "type": "Legendary Ring",
+                  "type": "Ancestral Horadric Legendary Ring",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -5891,7 +5907,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x17.5% Vulnerable Damage Multiplier",
+                      "text": "x18% Vulnerable Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -5899,7 +5915,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x31.3% Critical Strike Damage Multiplier",
+                      "text": "x31% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -5925,6 +5941,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -5934,7 +5951,7 @@ const catalog = [
                 "name": "Mestre das Lâminas",
                 "tip": {
                   "name": "Argola da Vigília Anímica do Mestre das Lâminas",
-                  "type": "Anel Lendário",
+                  "type": "Anel Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -5942,7 +5959,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                      "text": "x18% de multiplicador de dano de vulnerabilidade",
                       "kind": ""
                     },
                     {
@@ -5950,7 +5967,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x31,3% de multiplicador de dano de acerto crítico",
+                      "text": "x31% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -5976,6 +5993,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -5994,7 +6012,7 @@ const catalog = [
             "name": "Acaso Elemental",
             "tip": {
               "name": "Argola da Vigília Anímica do Acaso Elemental",
-              "type": "Anel Lendário",
+              "type": "Anel Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -6002,7 +6020,7 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                  "text": "x18% de multiplicador de dano de vulnerabilidade",
                   "kind": ""
                 },
                 {
@@ -6010,7 +6028,7 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x31,3% de multiplicador de dano de acerto crítico",
+                  "text": "x31% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -6036,6 +6054,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -6045,7 +6064,7 @@ const catalog = [
                 "name": "Elemental Fate",
                 "tip": {
                   "name": "Soulwatch Hoop of Elemental Fate",
-                  "type": "Legendary Ring",
+                  "type": "Ancestral Horadric Legendary Ring",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -6053,7 +6072,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x17.5% Vulnerable Damage Multiplier",
+                      "text": "x18% Vulnerable Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -6061,7 +6080,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x31.3% Critical Strike Damage Multiplier",
+                      "text": "x31% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -6087,6 +6106,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -6096,7 +6116,7 @@ const catalog = [
                 "name": "Acaso Elemental",
                 "tip": {
                   "name": "Argola da Vigília Anímica do Acaso Elemental",
-                  "type": "Anel Lendário",
+                  "type": "Anel Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -6104,7 +6124,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                      "text": "x18% de multiplicador de dano de vulnerabilidade",
                       "kind": ""
                     },
                     {
@@ -6112,7 +6132,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x31,3% de multiplicador de dano de acerto crítico",
+                      "text": "x31% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -6138,6 +6158,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -6156,7 +6177,7 @@ const catalog = [
             "name": "Esmagadora",
             "tip": {
               "name": "Crista de Guerra Esmagadora",
-              "type": "Arma de Haste Lendário",
+              "type": "Arma de Haste Lendário Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -6203,6 +6224,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -6212,7 +6234,7 @@ const catalog = [
                 "name": "Crushing",
                 "tip": {
                   "name": "Crushing War Crest",
-                  "type": "Legendary Polearm",
+                  "type": "Ancestral Legendary Polearm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -6259,6 +6281,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -6268,7 +6291,7 @@ const catalog = [
                 "name": "Esmagadora",
                 "tip": {
                   "name": "Crista de Guerra Esmagadora",
-                  "type": "Arma de Haste Lendário",
+                  "type": "Arma de Haste Lendário Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -6315,6 +6338,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -6333,11 +6357,11 @@ const catalog = [
             "name": "Obra-prima de Ramaladni",
             "tip": {
               "name": "Obra-prima de Ramaladni",
-              "type": "Espada Único",
+              "type": "Espada Único Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "x43,8% de multiplicador de dano de acerto crítico",
+                  "text": "x44% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -6349,11 +6373,7 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x12,5% de multiplicador de dano do tipo Física",
-                  "kind": ""
-                },
-                {
-                  "text": "x12,5% de multiplicador de todo o dano",
+                  "text": "x13% de multiplicador de dano do tipo Física",
                   "kind": ""
                 },
                 {
@@ -6375,6 +6395,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": "\"Sem ele, o vinho é menos doce, a lareira menos quente e nossas lâminas menos afiadas. Nosso irmão de sangue se foi, mas, se for da vontade de Bul-Kathos, nos encontraremos novamente algum dia.\" \r\n- Canção de luto por Ramaladni"
             },
             "i18n": {
@@ -6384,11 +6405,11 @@ const catalog = [
                 "name": "Ramaladni's Magnum Opus",
                 "tip": {
                   "name": "Ramaladni's Magnum Opus",
-                  "type": "Unique Sword",
+                  "type": "Ancestral Unique Sword",
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "x43.8% Critical Strike Damage Multiplier",
+                      "text": "x44% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -6400,11 +6421,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x12.5% Physical Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x12.5% All Damage Multiplier",
+                      "text": "x13% Physical Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -6426,6 +6443,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "\"Without him the wine is less sweet, the hearth less warm, and our blades less keen. Our blood brother is gone, but Bul-Kathos willing, we will meet again one day.\"\r\n- Sorrowsong for Ramaladni"
                 }
               },
@@ -6435,11 +6453,11 @@ const catalog = [
                 "name": "Obra-prima de Ramaladni",
                 "tip": {
                   "name": "Obra-prima de Ramaladni",
-                  "type": "Espada Único",
+                  "type": "Espada Único Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "x43,8% de multiplicador de dano de acerto crítico",
+                      "text": "x44% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -6451,11 +6469,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x12,5% de multiplicador de dano do tipo Física",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x12,5% de multiplicador de todo o dano",
+                      "text": "x13% de multiplicador de dano do tipo Física",
                       "kind": ""
                     },
                     {
@@ -6477,6 +6491,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "\"Sem ele, o vinho é menos doce, a lareira menos quente e nossas lâminas menos afiadas. Nosso irmão de sangue se foi, mas, se for da vontade de Bul-Kathos, nos encontraremos novamente algum dia.\" \r\n- Canção de luto por Ramaladni"
                 }
               }
@@ -6495,11 +6510,11 @@ const catalog = [
             "name": "Espancamento",
             "tip": {
               "name": "Lâmina Obsidiana do Espancamento",
-              "type": "Espada Lendário",
+              "type": "Espada Lendário Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "x43,8% de multiplicador de dano de acerto crítico",
+                  "text": "x44% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -6511,7 +6526,7 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x12,5% de multiplicador de dano do tipo Física",
+                  "text": "x13% de multiplicador de dano do tipo Física",
                   "kind": ""
                 },
                 {
@@ -6533,6 +6548,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -6542,11 +6558,11 @@ const catalog = [
                 "name": "Walloping",
                 "tip": {
                   "name": "Obsidian Blade of Walloping",
-                  "type": "Legendary Sword",
+                  "type": "Ancestral Legendary Sword",
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "x43.8% Critical Strike Damage Multiplier",
+                      "text": "x44% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -6558,7 +6574,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x12.5% Physical Damage Multiplier",
+                      "text": "x13% Physical Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -6580,6 +6596,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -6589,11 +6606,11 @@ const catalog = [
                 "name": "Espancamento",
                 "tip": {
                   "name": "Lâmina Obsidiana do Espancamento",
-                  "type": "Espada Lendário",
+                  "type": "Espada Lendário Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "x43,8% de multiplicador de dano de acerto crítico",
+                      "text": "x44% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -6605,7 +6622,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x12,5% de multiplicador de dano do tipo Física",
+                      "text": "x13% de multiplicador de dano do tipo Física",
                       "kind": ""
                     },
                     {
@@ -6627,6 +6644,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -6642,12 +6660,16 @@ const catalog = [
             "source": "",
             "slot": "Selo",
             "base": "Selo Horádrico Lendário",
-            "name": "Selo Horádrico Lendário",
+            "name": "Order Clash",
             "tip": {
-              "name": "Selo Horádrico Lendário",
-              "type": "Selo Horádrico Lendário",
+              "name": "Order Clash",
+              "type": "Selo Horádrico Lendário Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
+                {
+                  "text": "Libera {6} espaços de amuleto",
+                  "kind": "implicit"
+                },
                 {
                   "text": "+{1} espaço de amuleto.",
                   "kind": "aspect"
@@ -6658,22 +6680,27 @@ const catalog = [
                 },
                 {
                   "text": "Fúria de Sescheron:\n+{10%} de dano",
-                  "kind": "aspect"
+                  "kind": "horadric"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
               "en": {
                 "slot": "Seal",
                 "base": "Legendary Horadric Seal",
-                "name": "Legendary Horadric Seal",
+                "name": "Order Clash",
                 "tip": {
-                  "name": "Legendary Horadric Seal",
-                  "type": "Legendary Horadric Seal",
+                  "name": "Order Clash",
+                  "type": "Ancestral Legendary Horadric Seal",
                   "power": "900 Item Power",
                   "affixes": [
+                    {
+                      "text": "Unlocks {6} Charm Slots",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "+{1} Charm Slot",
                       "kind": "aspect"
@@ -6684,22 +6711,27 @@ const catalog = [
                     },
                     {
                       "text": "Sescheron's Fury:\n+{10%} Damage",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
               "pt": {
                 "slot": "Selo",
                 "base": "Selo Horádrico Lendário",
-                "name": "Selo Horádrico Lendário",
+                "name": "Order Clash",
                 "tip": {
-                  "name": "Selo Horádrico Lendário",
-                  "type": "Selo Horádrico Lendário",
+                  "name": "Order Clash",
+                  "type": "Selo Horádrico Lendário Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
+                    {
+                      "text": "Libera {6} espaços de amuleto",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "+{1} espaço de amuleto.",
                       "kind": "aspect"
@@ -6710,10 +6742,11 @@ const catalog = [
                     },
                     {
                       "text": "Fúria de Sescheron:\n+{10%} de dano",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -6736,7 +6769,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+3 para habilidades de __Dual Wield__",
+                  "text": "+3 para habilidades de __Marcial__",
                   "kind": ""
                 },
                 {
@@ -6745,6 +6778,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Fúria de Sescheron",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                  }
+                ]
+              },
               "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
             },
             "i18n": {
@@ -6758,7 +6808,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+3 to __Dual Wield__ Skills",
+                      "text": "+3 to __Martial__ Skills",
                       "kind": ""
                     },
                     {
@@ -6767,6 +6817,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Sescheron's Fury",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "While at or above {100} Fury, you become __Colossal__, losing {25%} Cast Speed but gaining {20%} Character and Skill Size and 80% increased damage."
+                      },
+                      {
+                        "req": 3,
+                        "text": "You gain an additional {10} Fury when hit and 40% Maximum Life."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Your Maximum Fury is increased by {50}. \n __Colossal__ further increases Skill size to {50%}, and damage to 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Barbarian female—exhumed amidst the corpses of two-score Khazra, presumably killed by this female single-handed before she fell. Impaled by five spears.\" -Jered Cain, notes from Bear Tribe dig site"
                 }
               },
@@ -6780,7 +6847,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+3 para habilidades de __Dual Wield__",
+                      "text": "+3 para habilidades de __Marcial__",
                       "kind": ""
                     },
                     {
@@ -6789,6 +6856,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Fúria de Sescheron",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
                 }
               }
@@ -6811,7 +6895,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+3 para habilidades de __Dual Wield__",
+                  "text": "+3 para habilidades de __Marcial__",
                   "kind": ""
                 },
                 {
@@ -6820,6 +6904,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Crisol do Berserker",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Recebe {30%} de redução de dano durante Berserk."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                  }
+                ]
+              },
               "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
             },
             "i18n": {
@@ -6833,7 +6934,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+3 to __Dual Wield__ Skills",
+                      "text": "+3 to __Martial__ Skills",
                       "kind": ""
                     },
                     {
@@ -6842,6 +6943,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Berserker's Crucible",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Berserking's damage bonus is increased by 50% and it also grants 20% Cast Speed."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Gain {30%} Damage Reduction while Berserking."
+                      },
+                      {
+                        "req": 5,
+                        "text": "You gain stacking bonuses the longer you stay Berserking:\n {5} seconds - 200% Damage and {30%} Fury Cost Reduction.\n {10} seconds - {10} Fury Per Second and {10%} Cooldown Reduction.\n {20} seconds - Every {5} seconds, trigger a random __Shout__ Skill.\n {60} seconds - 10% increased damage against Elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Each child of Arreat carries in them a fire. It loves to eat and kill, never to be sated. Each of us must tend this fire and take great care in stoking it.\" -Worusk, from the scrolls of Jered Cain"
                 }
               },
@@ -6855,7 +6973,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+3 para habilidades de __Dual Wield__",
+                      "text": "+3 para habilidades de __Marcial__",
                       "kind": ""
                     },
                     {
@@ -6864,6 +6982,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Crisol do Berserker",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Recebe {30%} de redução de dano durante Berserk."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
                 }
               }
@@ -6886,7 +7021,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+3 para habilidades de __Dual Wield__",
+                  "text": "+3 para habilidades de __Marcial__",
                   "kind": ""
                 },
                 {
@@ -6895,6 +7030,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Fúria de Sescheron",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                  }
+                ]
+              },
               "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
             },
             "i18n": {
@@ -6908,7 +7060,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+3 to __Dual Wield__ Skills",
+                      "text": "+3 to __Martial__ Skills",
                       "kind": ""
                     },
                     {
@@ -6917,6 +7069,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Sescheron's Fury",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "While at or above {100} Fury, you become __Colossal__, losing {25%} Cast Speed but gaining {20%} Character and Skill Size and 80% increased damage."
+                      },
+                      {
+                        "req": 3,
+                        "text": "You gain an additional {10} Fury when hit and 40% Maximum Life."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Your Maximum Fury is increased by {50}. \n __Colossal__ further increases Skill size to {50%}, and damage to 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Barbarian female—exhumed amidst the corpses of two-score Khazra, presumably killed by this female single-handed before she fell. Impaled by five spears.\" -Jered Cain, notes from Bear Tribe dig site"
                 }
               },
@@ -6930,7 +7099,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+3 para habilidades de __Dual Wield__",
+                      "text": "+3 para habilidades de __Marcial__",
                       "kind": ""
                     },
                     {
@@ -6939,6 +7108,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Fúria de Sescheron",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
                 }
               }
@@ -6961,7 +7147,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+3 para habilidades de __Dual Wield__",
+                  "text": "+3 para habilidades de __Marcial__",
                   "kind": ""
                 },
                 {
@@ -6970,6 +7156,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Fúria de Sescheron",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                  }
+                ]
+              },
               "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
             },
             "i18n": {
@@ -6983,7 +7186,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+3 to __Dual Wield__ Skills",
+                      "text": "+3 to __Martial__ Skills",
                       "kind": ""
                     },
                     {
@@ -6992,6 +7195,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Sescheron's Fury",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "While at or above {100} Fury, you become __Colossal__, losing {25%} Cast Speed but gaining {20%} Character and Skill Size and 80% increased damage."
+                      },
+                      {
+                        "req": 3,
+                        "text": "You gain an additional {10} Fury when hit and 40% Maximum Life."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Your Maximum Fury is increased by {50}. \n __Colossal__ further increases Skill size to {50%}, and damage to 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Barbarian female—exhumed amidst the corpses of two-score Khazra, presumably killed by this female single-handed before she fell. Impaled by five spears.\" -Jered Cain, notes from Bear Tribe dig site"
                 }
               },
@@ -7005,7 +7225,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+3 para habilidades de __Dual Wield__",
+                      "text": "+3 para habilidades de __Marcial__",
                       "kind": ""
                     },
                     {
@@ -7014,6 +7234,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Fúria de Sescheron",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
                 }
               }
@@ -7036,7 +7273,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+3 para habilidades de __Dual Wield__",
+                  "text": "+3 para habilidades de __Marcial__",
                   "kind": ""
                 },
                 {
@@ -7045,6 +7282,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Crisol do Berserker",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Recebe {30%} de redução de dano durante Berserk."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                  }
+                ]
+              },
               "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
             },
             "i18n": {
@@ -7058,7 +7312,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+3 to __Dual Wield__ Skills",
+                      "text": "+3 to __Martial__ Skills",
                       "kind": ""
                     },
                     {
@@ -7067,6 +7321,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Berserker's Crucible",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Berserking's damage bonus is increased by 50% and it also grants 20% Cast Speed."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Gain {30%} Damage Reduction while Berserking."
+                      },
+                      {
+                        "req": 5,
+                        "text": "You gain stacking bonuses the longer you stay Berserking:\n {5} seconds - 200% Damage and {30%} Fury Cost Reduction.\n {10} seconds - {10} Fury Per Second and {10%} Cooldown Reduction.\n {20} seconds - Every {5} seconds, trigger a random __Shout__ Skill.\n {60} seconds - 10% increased damage against Elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Each child of Arreat carries in them a fire. It loves to eat and kill, never to be sated. Each of us must tend this fire and take great care in stoking it.\" -Worusk, from the scrolls of Jered Cain"
                 }
               },
@@ -7080,7 +7351,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+3 para habilidades de __Dual Wield__",
+                      "text": "+3 para habilidades de __Marcial__",
                       "kind": ""
                     },
                     {
@@ -7089,6 +7360,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Crisol do Berserker",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Recebe {30%} de redução de dano durante Berserk."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
                 }
               }
@@ -7115,7 +7403,7 @@ const catalog = [
                   "kind": "aspect"
                 },
                 {
-                  "text": "+3 para habilidades de __Dual Wield__",
+                  "text": "+3 para habilidades de __Marcial__",
                   "kind": ""
                 },
                 {
@@ -7124,6 +7412,7 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": "\"Você deixará o medo te enganar, ou arriscará tudo em busca da compreensão? Afinal, a morte é simplesmente a moeda com a qual compramos a vida.\"\r\n– Zurke"
             },
             "i18n": {
@@ -7141,7 +7430,7 @@ const catalog = [
                       "kind": "aspect"
                     },
                     {
-                      "text": "+3 to __Dual Wield__ Skills",
+                      "text": "+3 to __Martial__ Skills",
                       "kind": ""
                     },
                     {
@@ -7150,6 +7439,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"Will you let fear cheat you, or will you risk everything to find understanding? After all, death is simply the coin with which we purchase life.\"\r\n- Zurke"
                 }
               },
@@ -7167,7 +7457,7 @@ const catalog = [
                       "kind": "aspect"
                     },
                     {
-                      "text": "+3 para habilidades de __Dual Wield__",
+                      "text": "+3 para habilidades de __Marcial__",
                       "kind": ""
                     },
                     {
@@ -7176,6 +7466,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"Você deixará o medo te enganar, ou arriscará tudo em busca da compreensão? Afinal, a morte é simplesmente a moeda com a qual compramos a vida.\"\r\n– Zurke"
                 }
               }
@@ -7198,7 +7489,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Gaste {s1}% do seu recurso máximo.",
+                  "text": "Gaste 5% do seu recurso máximo.",
                   "kind": "aspect"
                 }
               ],
@@ -7216,7 +7507,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Spend {s1}% of your Maximum Resource.{/c]",
+                      "text": "Spend 5% of your Maximum Resource.",
                       "kind": "aspect"
                     }
                   ],
@@ -7234,7 +7525,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Gaste {s1}% do seu recurso máximo.",
+                      "text": "Gaste 5% do seu recurso máximo.",
                       "kind": "aspect"
                     }
                   ],
@@ -7260,7 +7551,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                  "text": "Ganha {2%} de chance de acerto crítico por {5} s, até {10%}.",
                   "kind": "aspect"
                 }
               ],
@@ -7278,7 +7569,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Gain {s1}% Critical Strike Chance for {5} seconds, up to {10%}.",
+                      "text": "Gain {2%} Critical Strike Chance for {5} seconds, up to {10%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -7296,7 +7587,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                      "text": "Ganha {2%} de chance de acerto crítico por {5} s, até {10%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -7384,7 +7675,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Receba {10%} de velocidade de movimento por {s1} s, até um máximo de {50%}.",
+                  "text": "Receba {10%} de velocidade de movimento por {5} s, até um máximo de {50%}.",
                   "kind": "aspect"
                 }
               ],
@@ -7402,7 +7693,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Gain {10%} Movement Speed for {s1} seconds, up to {50%}.",
+                      "text": "Gain {10%} Movement Speed for {5} seconds, up to {50%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -7420,7 +7711,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Receba {10%} de velocidade de movimento por {s1} s, até um máximo de {50%}.",
+                      "text": "Receba {10%} de velocidade de movimento por {5} s, até um máximo de {50%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -7764,7 +8055,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Explode em um estado de fúria, repelindo inimigos em redor, ganhando 30%[x] a mais de dano e ficando sob efeito de Berserk e implacável por {#} s.",
+                  "text": "Explode em um estado de fúria, repelindo inimigos em redor, ganhando 30% a mais de dano e ficando sob efeito de Berserk e implacável por {#} s.",
                   "kind": "skill"
                 }
               ],
@@ -7781,7 +8072,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Explode into rage, Knocking Back surrounding enemies while gaining 30%[x] increased damage, Berserking, and Unstoppable for {#} seconds.",
+                      "text": "Explode into rage, Knocking Back surrounding enemies while gaining 30% increased damage, Berserking, and Unstoppable for {#} seconds.",
                       "kind": "skill"
                     }
                   ],
@@ -7798,7 +8089,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Explode em um estado de fúria, repelindo inimigos em redor, ganhando 30%[x] a mais de dano e ficando sob efeito de Berserk e implacável por {#} s.",
+                      "text": "Explode em um estado de fúria, repelindo inimigos em redor, ganhando 30% a mais de dano e ficando sob efeito de Berserk e implacável por {#} s.",
                       "kind": "skill"
                     }
                   ],
@@ -9377,7 +9668,7 @@ const catalog = [
             "name": "Elmo de Presas de Joritz, o Poderoso",
             "tip": {
               "name": "Elmo de Presas de Joritz, o Poderoso",
-              "type": "Elmo Único Mítico",
+              "type": "Elmo Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -9403,8 +9694,7 @@ const catalog = [
                 },
                 {
                   "text": "+3.000 de armadura",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [
@@ -9425,6 +9715,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": "Enquanto lutava lado a lado com Raekor para libertar o campo de trabalho, Joritz recuperou este elmo dentado de um inimigo morto. À medida que sua fama lendária aumentava, o formato peculiar do elmo tornou-se sinônimo de grandes feitos."
             },
             "i18n": {
@@ -9434,7 +9725,7 @@ const catalog = [
                 "name": "Tuskhelm of Joritz the Mighty",
                 "tip": {
                   "name": "Tuskhelm of Joritz the Mighty",
-                  "type": "Mythic Unique Helm",
+                  "type": "Ancestral Mythic Unique Helm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -9460,8 +9751,7 @@ const catalog = [
                     },
                     {
                       "text": "+3,000 Armor",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -9482,6 +9772,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "As he fought with side by side with Raekor to liberate the labor camp, Joritz claimed this dented helm from a fallen foe. As his legend grew, its unique shape became synonymous with his great deeds."
                 }
               },
@@ -9491,7 +9782,7 @@ const catalog = [
                 "name": "Elmo de Presas de Joritz, o Poderoso",
                 "tip": {
                   "name": "Elmo de Presas de Joritz, o Poderoso",
-                  "type": "Elmo Único Mítico",
+                  "type": "Elmo Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -9517,8 +9808,7 @@ const catalog = [
                     },
                     {
                       "text": "+3.000 de armadura",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -9539,6 +9829,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "Enquanto lutava lado a lado com Raekor para libertar o campo de trabalho, Joritz recuperou este elmo dentado de um inimigo morto. À medida que sua fama lendária aumentava, o formato peculiar do elmo tornou-se sinônimo de grandes feitos."
                 }
               }
@@ -9557,7 +9848,7 @@ const catalog = [
             "name": "Força do Paraíso",
             "tip": {
               "name": "Malha Rúnica da Força do Paraíso",
-              "type": "Peitoral Lendário",
+              "type": "Peitoral Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -9579,8 +9870,7 @@ const catalog = [
                 },
                 {
                   "text": "+2.250 da vida máxima",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "Fúria de Sescheron:\n+{15%} de redução de dano",
@@ -9598,19 +9888,25 @@ const catalog = [
                     "assets/maxroll/2231096106.webp"
                   ],
                   "name": "IgniJah",
-                  "title": "",
+                  "cost": "(25/350)",
+                  "title": "Bombardeira Enigma",
                   "lines": [
                     {
-                      "text": "Igni: Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
+                      "text": "Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
                       "tone": "legendary"
                     },
                     {
-                      "text": "Jah: Substitua seu próximo Evadir pela habilidade __Teleporte__ do Mago, teleportando para mais longe, causando mais dano e concedendo implacável.",
+                      "text": "Substitua seu próximo Evadir pela habilidade __Teleporte__ do Mago, teleportando para mais longe, causando mais dano e concedendo implacável.",
                       "tone": "rare"
+                    },
+                    {
+                      "text": "(Excedente: Armazenar Excesso de Oferenda)",
+                      "tone": "muted"
                     }
                   ]
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -9620,7 +9916,7 @@ const catalog = [
                 "name": "Heavenly Strength",
                 "tip": {
                   "name": "Runic Mail of Heavenly Strength",
-                  "type": "Legendary Chest Armor",
+                  "type": "Ancestral Horadric Legendary Chest Armor",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -9642,8 +9938,7 @@ const catalog = [
                     },
                     {
                       "text": "+2,250 Maximum Life",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Sescheron's Fury:\n+{15%} Damage Reduction",
@@ -9661,19 +9956,25 @@ const catalog = [
                         "assets/maxroll/2231096106.webp"
                       ],
                       "name": "IgniJah",
-                      "title": "",
+                      "cost": "(25/350)",
+                      "title": "Bomber Enigma",
                       "lines": [
                         {
-                          "text": "Igni: Stores Offering every {0.3} seconds. Cast a Non-__Basic__ Skill to gain the stored Offering. (Up to 500 Offering).",
+                          "text": "Stores Offering every {0.3} seconds. Cast a Non-__Basic__ Skill to gain the stored Offering. (Up to 500 Offering).",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Jah: Replace your next Evade with the Sorcerer's __Teleport__ Skill, blinking further, dealing damage, and becoming Unstoppable.",
+                          "text": "Replace your next Evade with the Sorcerer's __Teleport__ Skill, blinking further, dealing damage, and becoming Unstoppable.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Overflow: Store Excess Offering)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -9683,7 +9984,7 @@ const catalog = [
                 "name": "Força do Paraíso",
                 "tip": {
                   "name": "Malha Rúnica da Força do Paraíso",
-                  "type": "Peitoral Lendário",
+                  "type": "Peitoral Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -9705,8 +10006,7 @@ const catalog = [
                     },
                     {
                       "text": "+2.250 da vida máxima",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Fúria de Sescheron:\n+{15%} de redução de dano",
@@ -9724,19 +10024,25 @@ const catalog = [
                         "assets/maxroll/2231096106.webp"
                       ],
                       "name": "IgniJah",
-                      "title": "",
+                      "cost": "(25/350)",
+                      "title": "Bombardeira Enigma",
                       "lines": [
                         {
-                          "text": "Igni: Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
+                          "text": "Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Jah: Substitua seu próximo Evadir pela habilidade __Teleporte__ do Mago, teleportando para mais longe, causando mais dano e concedendo implacável.",
+                          "text": "Substitua seu próximo Evadir pela habilidade __Teleporte__ do Mago, teleportando para mais longe, causando mais dano e concedendo implacável.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Excedente: Armazenar Excesso de Oferenda)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -9755,7 +10061,7 @@ const catalog = [
             "name": "Punhos Devastadores de Gohr",
             "tip": {
               "name": "Punhos Devastadores de Gohr",
-              "type": "Luvas Único Mítico",
+              "type": "Luvas Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -9768,7 +10074,7 @@ const catalog = [
                   "greater": true
                 },
                 {
-                  "text": "x62,5% de multiplicador de dano de acerto crítico",
+                  "text": "x63% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -9781,11 +10087,11 @@ const catalog = [
                 },
                 {
                   "text": "+75% de dano de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": "\"A construção grosseira destas luvas esconde a força que elas conferem. Gohr claramente não era um artesão, mas seria tolice ignorar o sucesso de seu trabalho.\" – Livro de Acessórios de Berrett"
             },
             "i18n": {
@@ -9795,7 +10101,7 @@ const catalog = [
                 "name": "Gohr's Devastating Grips",
                 "tip": {
                   "name": "Gohr's Devastating Grips",
-                  "type": "Mythic Unique Gloves",
+                  "type": "Ancestral Mythic Unique Gloves",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -9808,7 +10114,7 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x62.5% Critical Strike Damage Multiplier",
+                      "text": "x63% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -9821,11 +10127,11 @@ const catalog = [
                     },
                     {
                       "text": "+75% Critical Strike Damage",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"The brutish construction of these gloves belies the strength they bestow. Gohr was clearly no craftsman, but it would be foolish to ignore the triumph of his work.\" -Barrett's Book of Implements"
                 }
               },
@@ -9835,7 +10141,7 @@ const catalog = [
                 "name": "Punhos Devastadores de Gohr",
                 "tip": {
                   "name": "Punhos Devastadores de Gohr",
-                  "type": "Luvas Único Mítico",
+                  "type": "Luvas Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -9848,7 +10154,7 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x62,5% de multiplicador de dano de acerto crítico",
+                      "text": "x63% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -9861,11 +10167,11 @@ const catalog = [
                     },
                     {
                       "text": "+75% de dano de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"A construção grosseira destas luvas esconde a força que elas conferem. Gohr claramente não era um artesão, mas seria tolice ignorar o sucesso de seu trabalho.\" – Livro de Acessórios de Berrett"
                 }
               }
@@ -9884,7 +10190,7 @@ const catalog = [
             "name": "Vontade de Tibault",
             "tip": {
               "name": "Vontade de Tibault",
-              "type": "Calças Único Mítico",
+              "type": "Calças Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -9905,17 +10211,12 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+3.500 de resistência a Física",
-                  "kind": ""
-                },
-                {
                   "text": "Você causa 26% a mais de dano e recebe {25} de regeneração de recurso primário enquanto estiver implacável e por {5} s depois.",
                   "kind": "aspect"
                 },
                 {
                   "text": "+2.250 da vida máxima",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [
@@ -9925,19 +10226,25 @@ const catalog = [
                     "assets/maxroll/2231096072.webp"
                   ],
                   "name": "BacGar",
-                  "title": "",
+                  "cost": "(50/25)",
+                  "title": "Seláquio Precisão",
                   "lines": [
                     {
-                      "text": "Bac: Percorra {s1}m.",
+                      "text": "Percorra 5m.",
                       "tone": "legendary"
                     },
                     {
-                      "text": "Gar: Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                      "text": "Ganha {4%} de chance de acerto crítico por {5} s, até {10%}.",
                       "tone": "rare"
+                    },
+                    {
+                      "text": "(Excedente: Receba vários acúmulos)",
+                      "tone": "muted"
                     }
                   ]
                 }
               ],
+              "set": null,
               "flavor": "\"Os aprendizes mais jovens pensam que usar armadura pesada no pântano é tolice. Não entendem que nossa armadura é nosso legado. E, sem ele, não somos nada.\"\r\n- Cruzado Pembroke"
             },
             "i18n": {
@@ -9947,7 +10254,7 @@ const catalog = [
                 "name": "Tibault's Will",
                 "tip": {
                   "name": "Tibault's Will",
-                  "type": "Mythic Unique Pants",
+                  "type": "Ancestral Mythic Unique Pants",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -9968,17 +10275,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3,500 Physical Resistance",
-                      "kind": ""
-                    },
-                    {
                       "text": "You deal 26% increased damage and gain {25} Primary Resource Regeneration while Unstoppable and for {5} seconds after.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+2,250 Maximum Life",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -9988,19 +10290,25 @@ const catalog = [
                         "assets/maxroll/2231096072.webp"
                       ],
                       "name": "BacGar",
-                      "title": "",
+                      "cost": "(50/25)",
+                      "title": "Selachian Precision",
                       "lines": [
                         {
-                          "text": "Bac: Travel {s1} meters.",
+                          "text": "Travel 5 meters.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Gar: Gain {s1}% Critical Strike Chance for {5} seconds, up to {10%}.",
+                          "text": "Gain {4%} Critical Strike Chance for {5} seconds, up to {10%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Overflow: Gain Multiple Stacks)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": "\"The younger apprentices think wearing heavy plate in the swamps is foolish. They fail to understand that our armor is our legacy, and without it we are nothing.\"\r\n- Crusader Pembroke"
                 }
               },
@@ -10010,7 +10318,7 @@ const catalog = [
                 "name": "Vontade de Tibault",
                 "tip": {
                   "name": "Vontade de Tibault",
-                  "type": "Calças Único Mítico",
+                  "type": "Calças Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -10031,17 +10339,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3.500 de resistência a Física",
-                      "kind": ""
-                    },
-                    {
                       "text": "Você causa 26% a mais de dano e recebe {25} de regeneração de recurso primário enquanto estiver implacável e por {5} s depois.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+2.250 da vida máxima",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -10051,19 +10354,25 @@ const catalog = [
                         "assets/maxroll/2231096072.webp"
                       ],
                       "name": "BacGar",
-                      "title": "",
+                      "cost": "(50/25)",
+                      "title": "Seláquio Precisão",
                       "lines": [
                         {
-                          "text": "Bac: Percorra {s1}m.",
+                          "text": "Percorra 5m.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Gar: Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                          "text": "Ganha {4%} de chance de acerto crítico por {5} s, até {10%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Excedente: Receba vários acúmulos)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": "\"Os aprendizes mais jovens pensam que usar armadura pesada no pântano é tolice. Não entendem que nossa armadura é nosso legado. E, sem ele, não somos nada.\"\r\n- Cruzado Pembroke"
                 }
               }
@@ -10082,7 +10391,7 @@ const catalog = [
             "name": "Frenesi de Batalha",
             "tip": {
               "name": "Sapatos Rúnicos do Frenesi de Batalha",
-              "type": "Botas Lendário",
+              "type": "Botas Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -10103,9 +10412,8 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+37,5% de velocidade de movimento",
-                  "kind": "tempered",
-                  "greater": true
+                  "text": "+38% de velocidade de movimento",
+                  "kind": "tempered"
                 },
                 {
                   "text": "Fúria de Sescheron:\n+{15%} de redução de dano",
@@ -10117,6 +10425,7 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -10126,7 +10435,7 @@ const catalog = [
                 "name": "Battle-Mad",
                 "tip": {
                   "name": "Battle-Mad Runic Cleats",
-                  "type": "Legendary Boots",
+                  "type": "Ancestral Horadric Legendary Boots",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -10147,9 +10456,8 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+37.5% Movement Speed",
-                      "kind": "tempered",
-                      "greater": true
+                      "text": "+38% Movement Speed",
+                      "kind": "tempered"
                     },
                     {
                       "text": "Sescheron's Fury:\n+{15%} Damage Reduction",
@@ -10161,6 +10469,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -10170,7 +10479,7 @@ const catalog = [
                 "name": "Frenesi de Batalha",
                 "tip": {
                   "name": "Sapatos Rúnicos do Frenesi de Batalha",
-                  "type": "Botas Lendário",
+                  "type": "Botas Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -10191,9 +10500,8 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+37,5% de velocidade de movimento",
-                      "kind": "tempered",
-                      "greater": true
+                      "text": "+38% de velocidade de movimento",
+                      "kind": "tempered"
                     },
                     {
                       "text": "Fúria de Sescheron:\n+{15%} de redução de dano",
@@ -10205,6 +10513,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -10223,7 +10532,7 @@ const catalog = [
             "name": "Canalização",
             "tip": {
               "name": "Quebra-ossos da Canalização",
-              "type": "Maça de Duas Mãos Lendário",
+              "type": "Maça de Duas Mãos Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -10245,8 +10554,7 @@ const catalog = [
                 },
                 {
                   "text": "+7,5% de chance de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "Fúria de Sescheron:\n+{20%} de dano",
@@ -10275,6 +10583,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -10284,7 +10593,7 @@ const catalog = [
                 "name": "Channeling",
                 "tip": {
                   "name": "Bonebreaker of Channeling",
-                  "type": "Legendary Two-Handed Mace",
+                  "type": "Ancestral Horadric Legendary Two-Handed Mace",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -10306,8 +10615,7 @@ const catalog = [
                     },
                     {
                       "text": "+7.5% Critical Strike Chance",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Sescheron's Fury:\n+{20%} Damage",
@@ -10336,6 +10644,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -10345,7 +10654,7 @@ const catalog = [
                 "name": "Canalização",
                 "tip": {
                   "name": "Quebra-ossos da Canalização",
-                  "type": "Maça de Duas Mãos Lendário",
+                  "type": "Maça de Duas Mãos Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -10367,8 +10676,7 @@ const catalog = [
                     },
                     {
                       "text": "+7,5% de chance de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Fúria de Sescheron:\n+{20%} de dano",
@@ -10397,6 +10705,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -10414,8 +10723,8 @@ const catalog = [
             "base": "Amuleto Lendário",
             "name": "Esmagador",
             "tip": {
-              "name": "Olho da Jaguatirica Esmagador do Controle da Raiva",
-              "type": "Amuleto Lendário",
+              "name": "Olho da Jaguatirica Esmagador",
+              "type": "Amuleto Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -10432,28 +10741,19 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x62,5% de multiplicador de dano de acerto crítico",
-                  "kind": ""
-                },
-                {
-                  "text": "x30% de multiplicador de dano do tipo Física",
-                  "kind": ""
-                },
-                {
-                  "text": "+225 de Força",
+                  "text": "x63% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
                   "text": "9,0% de redução de recarga",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "+1 na contagem do conjunto Crisol do Berserker.",
                   "kind": "horadric"
                 },
                 {
-                  "text": "Sob fortificação, você causa 97,5% a mais de dano.",
+                  "text": "Sob fortificação, você causa 98% a mais de dano.",
                   "kind": "aspect"
                 },
                 {
@@ -10471,6 +10771,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -10479,8 +10780,8 @@ const catalog = [
                 "base": "Legendary Amulet",
                 "name": "Crushing",
                 "tip": {
-                  "name": "Crushing Ocelot's Eye of Anger Management",
-                  "type": "Legendary Amulet",
+                  "name": "Crushing Ocelot's Eye",
+                  "type": "Ancestral Horadric Legendary Amulet",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -10497,28 +10798,19 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62.5% Critical Strike Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x30% Physical Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+225 Strength",
+                      "text": "x63% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
                       "text": "9.0% Cooldown Reduction",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 Set count to Berserker's Crucible.",
                       "kind": "horadric"
                     },
                     {
-                      "text": "While Fortified, you deal 97.5% increased damage.",
+                      "text": "While Fortified, you deal 98% increased damage.",
                       "kind": "aspect"
                     },
                     {
@@ -10536,6 +10828,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -10544,8 +10837,8 @@ const catalog = [
                 "base": "Amuleto Lendário",
                 "name": "Esmagador",
                 "tip": {
-                  "name": "Olho da Jaguatirica Esmagador do Controle da Raiva",
-                  "type": "Amuleto Lendário",
+                  "name": "Olho da Jaguatirica Esmagador",
+                  "type": "Amuleto Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -10562,28 +10855,19 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62,5% de multiplicador de dano de acerto crítico",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x30% de multiplicador de dano do tipo Física",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+225 de Força",
+                      "text": "x63% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
                       "text": "9,0% de redução de recarga",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 na contagem do conjunto Crisol do Berserker.",
                       "kind": "horadric"
                     },
                     {
-                      "text": "Sob fortificação, você causa 97,5% a mais de dano.",
+                      "text": "Sob fortificação, você causa 98% a mais de dano.",
                       "kind": "aspect"
                     },
                     {
@@ -10601,6 +10885,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -10619,7 +10904,7 @@ const catalog = [
             "name": "Acaso Elemental",
             "tip": {
               "name": "Argola da Vigília Anímica do Acaso Elemental",
-              "type": "Anel Lendário",
+              "type": "Anel Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -10628,11 +10913,11 @@ const catalog = [
                   "greater": true
                 },
                 {
-                  "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                  "text": "x18% de multiplicador de dano de vulnerabilidade",
                   "kind": ""
                 },
                 {
-                  "text": "x31,3% de multiplicador de dano de acerto crítico",
+                  "text": "x31% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -10640,13 +10925,8 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+151 de Força",
-                  "kind": ""
-                },
-                {
                   "text": "9,0% de redução de recarga",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "+1 na contagem do conjunto Fúria de Secheron.",
@@ -10667,6 +10947,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -10676,7 +10957,7 @@ const catalog = [
                 "name": "Elemental Fate",
                 "tip": {
                   "name": "Soulwatch Hoop of Elemental Fate",
-                  "type": "Legendary Ring",
+                  "type": "Ancestral Horadric Legendary Ring",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -10685,11 +10966,11 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x17.5% Vulnerable Damage Multiplier",
+                      "text": "x18% Vulnerable Damage Multiplier",
                       "kind": ""
                     },
                     {
-                      "text": "x31.3% Critical Strike Damage Multiplier",
+                      "text": "x31% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -10697,13 +10978,8 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+151 Strength",
-                      "kind": ""
-                    },
-                    {
                       "text": "9.0% Cooldown Reduction",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 Set count to Secheron's Fury.",
@@ -10724,6 +11000,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -10733,7 +11010,7 @@ const catalog = [
                 "name": "Acaso Elemental",
                 "tip": {
                   "name": "Argola da Vigília Anímica do Acaso Elemental",
-                  "type": "Anel Lendário",
+                  "type": "Anel Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -10742,11 +11019,11 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                      "text": "x18% de multiplicador de dano de vulnerabilidade",
                       "kind": ""
                     },
                     {
-                      "text": "x31,3% de multiplicador de dano de acerto crítico",
+                      "text": "x31% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -10754,13 +11031,8 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+151 de Força",
-                      "kind": ""
-                    },
-                    {
                       "text": "9,0% de redução de recarga",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 na contagem do conjunto Fúria de Secheron.",
@@ -10781,6 +11053,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -10799,7 +11072,7 @@ const catalog = [
             "name": "Espancamento",
             "tip": {
               "name": "Argola da Vigília Anímica do Espancamento",
-              "type": "Anel Lendário",
+              "type": "Anel Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -10808,11 +11081,11 @@ const catalog = [
                   "greater": true
                 },
                 {
-                  "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                  "text": "x18% de multiplicador de dano de vulnerabilidade",
                   "kind": ""
                 },
                 {
-                  "text": "x31,3% de multiplicador de dano de acerto crítico",
+                  "text": "x31% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -10821,8 +11094,7 @@ const catalog = [
                 },
                 {
                   "text": "9,0% de redução de recarga",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "+1 na contagem do conjunto Fúria de Secheron.",
@@ -10843,6 +11115,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -10852,7 +11125,7 @@ const catalog = [
                 "name": "Walloping",
                 "tip": {
                   "name": "Soulwatch Hoop of Walloping",
-                  "type": "Legendary Ring",
+                  "type": "Ancestral Horadric Legendary Ring",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -10861,11 +11134,11 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x17.5% Vulnerable Damage Multiplier",
+                      "text": "x18% Vulnerable Damage Multiplier",
                       "kind": ""
                     },
                     {
-                      "text": "x31.3% Critical Strike Damage Multiplier",
+                      "text": "x31% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -10874,8 +11147,7 @@ const catalog = [
                     },
                     {
                       "text": "9.0% Cooldown Reduction",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 Set count to Secheron's Fury.",
@@ -10896,6 +11168,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -10905,7 +11178,7 @@ const catalog = [
                 "name": "Espancamento",
                 "tip": {
                   "name": "Argola da Vigília Anímica do Espancamento",
-                  "type": "Anel Lendário",
+                  "type": "Anel Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -10914,11 +11187,11 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                      "text": "x18% de multiplicador de dano de vulnerabilidade",
                       "kind": ""
                     },
                     {
-                      "text": "x31,3% de multiplicador de dano de acerto crítico",
+                      "text": "x31% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -10927,8 +11200,7 @@ const catalog = [
                     },
                     {
                       "text": "9,0% de redução de recarga",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 na contagem do conjunto Fúria de Secheron.",
@@ -10949,6 +11221,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -10957,19 +11230,23 @@ const catalog = [
           {
             "id": "weapon-2h-b",
             "side": "right",
-            "rarity": "unique",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/2952066822.webp",
             "origin": "",
             "source": "",
             "slot": "Arma de duas mãos II",
-            "base": "Espada de Duas Mãos Único",
+            "base": "Espada de Duas Mãos Único Mítico",
             "name": "O Avô",
             "tip": {
               "name": "O Avô",
-              "type": "Espada de Duas Mãos Único",
+              "type": "Espada de Duas Mãos Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
+                {
+                  "text": "Indestrutível",
+                  "kind": "implicit"
+                },
                 {
                   "text": "+34,0% de chance de acerto crítico",
                   "kind": "",
@@ -10984,7 +11261,7 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x62,5% de multiplicador de dano de acerto crítico",
+                  "text": "x63% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -10993,8 +11270,7 @@ const catalog = [
                 },
                 {
                   "text": "+7,5% de chance de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [
@@ -11015,18 +11291,23 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": "Uma linhagem ininterrupta de força inabalável."
             },
             "i18n": {
               "en": {
                 "slot": "Two-Handed Weapon II",
-                "base": "Unique Two-Handed Sword",
+                "base": "Mythic Unique Two-Handed Sword",
                 "name": "The Grandfather",
                 "tip": {
                   "name": "The Grandfather",
-                  "type": "Unique Two-Handed Sword",
+                  "type": "Ancestral Mythic Unique Two-Handed Sword",
                   "power": "900 Item Power",
                   "affixes": [
+                    {
+                      "text": "Indestructible",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "+34.0% Critical Strike Chance",
                       "kind": "",
@@ -11041,7 +11322,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62.5% Critical Strike Damage Multiplier",
+                      "text": "x63% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -11050,8 +11331,7 @@ const catalog = [
                     },
                     {
                       "text": "+7.5% Critical Strike Chance",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -11072,18 +11352,23 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "An unbroken lineage of unwavering strength."
                 }
               },
               "pt": {
                 "slot": "Arma de duas mãos II",
-                "base": "Espada de Duas Mãos Único",
+                "base": "Espada de Duas Mãos Único Mítico",
                 "name": "O Avô",
                 "tip": {
                   "name": "O Avô",
-                  "type": "Espada de Duas Mãos Único",
+                  "type": "Espada de Duas Mãos Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
+                    {
+                      "text": "Indestrutível",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "+34,0% de chance de acerto crítico",
                       "kind": "",
@@ -11098,7 +11383,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62,5% de multiplicador de dano de acerto crítico",
+                      "text": "x63% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -11107,8 +11392,7 @@ const catalog = [
                     },
                     {
                       "text": "+7,5% de chance de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -11129,6 +11413,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "Uma linhagem ininterrupta de força inabalável."
                 }
               }
@@ -11147,7 +11432,7 @@ const catalog = [
             "name": "Obra-prima de Ramaladni",
             "tip": {
               "name": "Obra-prima de Ramaladni",
-              "type": "Espada Único Mítico",
+              "type": "Espada Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -11168,21 +11453,12 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x12,5% de multiplicador de dano do tipo Física",
-                  "kind": ""
-                },
-                {
-                  "text": "x12,5% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
                   "text": "Habilidades causam 0,65% a mais de dano por ponto de fúria, mas {7%} da fúria é drenada por segundo em combate.",
                   "kind": "aspect"
                 },
                 {
                   "text": "+3,8% de chance de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [
@@ -11195,6 +11471,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": "\"Sem ele, o vinho é menos doce, a lareira menos quente e nossas lâminas menos afiadas. Nosso irmão de sangue se foi, mas, se for da vontade de Bul-Kathos, nos encontraremos novamente algum dia.\" \r\n- Canção de luto por Ramaladni"
             },
             "i18n": {
@@ -11204,7 +11481,7 @@ const catalog = [
                 "name": "Ramaladni's Magnum Opus",
                 "tip": {
                   "name": "Ramaladni's Magnum Opus",
-                  "type": "Mythic Unique Sword",
+                  "type": "Ancestral Mythic Unique Sword",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -11225,21 +11502,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x12.5% Physical Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x12.5% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
                       "text": "Skills deal 0.65% increased damage per point of Fury you have, but {7%} Fury Drains per second while in combat.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+3.8% Critical Strike Chance",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -11252,6 +11520,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "\"Without him the wine is less sweet, the hearth less warm, and our blades less keen. Our blood brother is gone, but Bul-Kathos willing, we will meet again one day.\"\r\n- Sorrowsong for Ramaladni"
                 }
               },
@@ -11261,7 +11530,7 @@ const catalog = [
                 "name": "Obra-prima de Ramaladni",
                 "tip": {
                   "name": "Obra-prima de Ramaladni",
-                  "type": "Espada Único Mítico",
+                  "type": "Espada Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -11282,21 +11551,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x12,5% de multiplicador de dano do tipo Física",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x12,5% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
                       "text": "Habilidades causam 0,65% a mais de dano por ponto de fúria, mas {7%} da fúria é drenada por segundo em combate.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+3,8% de chance de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -11309,6 +11569,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "\"Sem ele, o vinho é menos doce, a lareira menos quente e nossas lâminas menos afiadas. Nosso irmão de sangue se foi, mas, se for da vontade de Bul-Kathos, nos encontraremos novamente algum dia.\" \r\n- Canção de luto por Ramaladni"
                 }
               }
@@ -11327,7 +11588,7 @@ const catalog = [
             "name": "Golpe Pesado",
             "tip": {
               "name": "Lâmina Obsidiana do Golpe Pesado",
-              "type": "Espada Lendário",
+              "type": "Espada Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -11344,13 +11605,12 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x12,5% de multiplicador de dano do tipo Física",
+                  "text": "x13% de multiplicador de dano do tipo Física",
                   "kind": ""
                 },
                 {
                   "text": "+3,8% de chance de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "Fúria de Sescheron:\n+{10%} de dano",
@@ -11371,6 +11631,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -11380,7 +11641,7 @@ const catalog = [
                 "name": "Heavy Hitting",
                 "tip": {
                   "name": "Heavy Hitting Obsidian Blade",
-                  "type": "Legendary Sword",
+                  "type": "Ancestral Horadric Legendary Sword",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -11397,13 +11658,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x12.5% Physical Damage Multiplier",
+                      "text": "x13% Physical Damage Multiplier",
                       "kind": ""
                     },
                     {
                       "text": "+3.8% Critical Strike Chance",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Sescheron's Fury:\n+{10%} Damage",
@@ -11424,6 +11684,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -11433,7 +11694,7 @@ const catalog = [
                 "name": "Golpe Pesado",
                 "tip": {
                   "name": "Lâmina Obsidiana do Golpe Pesado",
-                  "type": "Espada Lendário",
+                  "type": "Espada Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -11450,13 +11711,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x12,5% de multiplicador de dano do tipo Física",
+                      "text": "x13% de multiplicador de dano do tipo Física",
                       "kind": ""
                     },
                     {
                       "text": "+3,8% de chance de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Fúria de Sescheron:\n+{10%} de dano",
@@ -11477,6 +11737,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -11495,16 +11756,20 @@ const catalog = [
             "name": "Selo da Mente de Diamante",
             "tip": {
               "name": "Selo da Mente de Diamante",
-              "type": "Selo Horádrico Único Mítico",
+              "type": "Selo Horádrico Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
+                {
+                  "text": "Libera {6} espaços de amuleto",
+                  "kind": "implicit"
+                },
                 {
                   "text": "Reduz o número de __amuletos__ necessários para os bônus de conjunto em {1} (até o mínimo de 2).",
                   "kind": "aspect"
                 },
                 {
                   "text": "Crisol do Berserker:\n+{10%} de dano a elites",
-                  "kind": "aspect"
+                  "kind": "horadric"
                 },
                 {
                   "text": "25,0% de dano de acerto crítico",
@@ -11512,10 +11777,11 @@ const catalog = [
                 },
                 {
                   "text": "Fúria de Sescheron:\n+{10%} de dano",
-                  "kind": "aspect"
+                  "kind": "horadric"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": "\"Em cada faceta, precisão. Em cada giro da pedra, uma sinfonia de luz refratada. O quão milagrosas são suas propriedades? Quão empolgantes as possibilidades?\" – Zoltun Kell"
             },
             "i18n": {
@@ -11525,16 +11791,20 @@ const catalog = [
                 "name": "Seal of the Diamond Mind",
                 "tip": {
                   "name": "Seal of the Diamond Mind",
-                  "type": "Mythic Unique Horadric Seal",
+                  "type": "Ancestral Mythic Unique Horadric Seal",
                   "power": "900 Item Power",
                   "affixes": [
+                    {
+                      "text": "Unlocks {6} Charm Slots",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "Reduces the number of __Charms__ needed for Set bonuses by {1} (to a minimum of 2).",
                       "kind": "aspect"
                     },
                     {
                       "text": "Berserker's Crucible:\n+{10%} Elite Damage",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     },
                     {
                       "text": "25.0% Critical Strike Damage",
@@ -11542,10 +11812,11 @@ const catalog = [
                     },
                     {
                       "text": "Sescheron's Fury:\n+{10%} Damage",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"Every facet, precise. Each turn of the stone, a symphony of refracted light. How miraculous the properties? How thrilling the possibilities?\" -Zoltun Kulle"
                 }
               },
@@ -11555,16 +11826,20 @@ const catalog = [
                 "name": "Selo da Mente de Diamante",
                 "tip": {
                   "name": "Selo da Mente de Diamante",
-                  "type": "Selo Horádrico Único Mítico",
+                  "type": "Selo Horádrico Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
+                    {
+                      "text": "Libera {6} espaços de amuleto",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "Reduz o número de __amuletos__ necessários para os bônus de conjunto em {1} (até o mínimo de 2).",
                       "kind": "aspect"
                     },
                     {
                       "text": "Crisol do Berserker:\n+{10%} de dano a elites",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     },
                     {
                       "text": "25,0% de dano de acerto crítico",
@@ -11572,10 +11847,11 @@ const catalog = [
                     },
                     {
                       "text": "Fúria de Sescheron:\n+{10%} de dano",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"Em cada faceta, precisão. Em cada giro da pedra, uma sinfonia de luz refratada. O quão milagrosas são suas propriedades? Quão empolgantes as possibilidades?\" – Zoltun Kell"
                 }
               }
@@ -11603,7 +11879,7 @@ const catalog = [
                 },
                 {
                   "text": "+1 na contagem do conjunto Crisol do Berserker.",
-                  "kind": "aspect"
+                  "kind": "horadric"
                 },
                 {
                   "text": "+20,0% para todos os atributos",
@@ -11616,18 +11892,10 @@ const catalog = [
                 {
                   "text": "Pode equipar mais 1 amuleto Único",
                   "kind": ""
-                },
-                {
-                  "text": "+25 de recurso máximo",
-                  "kind": "",
-                  "greater": true
-                },
-                {
-                  "text": "+2.800 de resistência a Física",
-                  "kind": ""
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -11646,7 +11914,7 @@ const catalog = [
                     },
                     {
                       "text": "+1 Set count to Berserker's Crucible.",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     },
                     {
                       "text": "+20.0% All Stats",
@@ -11659,18 +11927,10 @@ const catalog = [
                     {
                       "text": "Can equip 1 more Unique Charm",
                       "kind": ""
-                    },
-                    {
-                      "text": "+25 Maximum Resource",
-                      "kind": "",
-                      "greater": true
-                    },
-                    {
-                      "text": "+2,800 Physical Resistance",
-                      "kind": ""
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -11689,7 +11949,7 @@ const catalog = [
                     },
                     {
                       "text": "+1 na contagem do conjunto Crisol do Berserker.",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     },
                     {
                       "text": "+20,0% para todos os atributos",
@@ -11702,18 +11962,10 @@ const catalog = [
                     {
                       "text": "Pode equipar mais 1 amuleto Único",
                       "kind": ""
-                    },
-                    {
-                      "text": "+25 de recurso máximo",
-                      "kind": "",
-                      "greater": true
-                    },
-                    {
-                      "text": "+2.800 de resistência a Física",
-                      "kind": ""
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -11736,7 +11988,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Dual Wield__",
+                  "text": "+4 para habilidades de __Marcial__",
                   "kind": "",
                   "greater": true
                 },
@@ -11746,6 +11998,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Crisol do Berserker",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Recebe {30%} de redução de dano durante Berserk."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                  }
+                ]
+              },
               "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
             },
             "i18n": {
@@ -11759,7 +12028,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+4 to __Dual Wield__ Skills",
+                      "text": "+4 to __Martial__ Skills",
                       "kind": "",
                       "greater": true
                     },
@@ -11769,6 +12038,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Berserker's Crucible",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Berserking's damage bonus is increased by 50% and it also grants 20% Cast Speed."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Gain {30%} Damage Reduction while Berserking."
+                      },
+                      {
+                        "req": 5,
+                        "text": "You gain stacking bonuses the longer you stay Berserking:\n {5} seconds - 200% Damage and {30%} Fury Cost Reduction.\n {10} seconds - {10} Fury Per Second and {10%} Cooldown Reduction.\n {20} seconds - Every {5} seconds, trigger a random __Shout__ Skill.\n {60} seconds - 10% increased damage against Elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Each child of Arreat carries in them a fire. It loves to eat and kill, never to be sated. Each of us must tend this fire and take great care in stoking it.\" -Worusk, from the scrolls of Jered Cain"
                 }
               },
@@ -11782,7 +12068,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Dual Wield__",
+                      "text": "+4 para habilidades de __Marcial__",
                       "kind": "",
                       "greater": true
                     },
@@ -11792,6 +12078,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Crisol do Berserker",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Recebe {30%} de redução de dano durante Berserk."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
                 }
               }
@@ -11814,7 +12117,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Dual Wield__",
+                  "text": "+4 para habilidades de __Marcial__",
                   "kind": "",
                   "greater": true
                 },
@@ -11824,6 +12127,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Fúria de Sescheron",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                  }
+                ]
+              },
               "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
             },
             "i18n": {
@@ -11837,7 +12157,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+4 to __Dual Wield__ Skills",
+                      "text": "+4 to __Martial__ Skills",
                       "kind": "",
                       "greater": true
                     },
@@ -11847,6 +12167,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Sescheron's Fury",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "While at or above {100} Fury, you become __Colossal__, losing {25%} Cast Speed but gaining {20%} Character and Skill Size and 80% increased damage."
+                      },
+                      {
+                        "req": 3,
+                        "text": "You gain an additional {10} Fury when hit and 40% Maximum Life."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Your Maximum Fury is increased by {50}. \n __Colossal__ further increases Skill size to {50%}, and damage to 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Barbarian female—exhumed amidst the corpses of two-score Khazra, presumably killed by this female single-handed before she fell. Impaled by five spears.\" -Jered Cain, notes from Bear Tribe dig site"
                 }
               },
@@ -11860,7 +12197,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Dual Wield__",
+                      "text": "+4 para habilidades de __Marcial__",
                       "kind": "",
                       "greater": true
                     },
@@ -11870,6 +12207,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Fúria de Sescheron",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
                 }
               }
@@ -11892,7 +12246,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Dual Wield__",
+                  "text": "+4 para habilidades de __Marcial__",
                   "kind": "",
                   "greater": true
                 },
@@ -11902,6 +12256,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Fúria de Sescheron",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                  }
+                ]
+              },
               "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
             },
             "i18n": {
@@ -11915,7 +12286,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+4 to __Dual Wield__ Skills",
+                      "text": "+4 to __Martial__ Skills",
                       "kind": "",
                       "greater": true
                     },
@@ -11925,6 +12296,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Sescheron's Fury",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "While at or above {100} Fury, you become __Colossal__, losing {25%} Cast Speed but gaining {20%} Character and Skill Size and 80% increased damage."
+                      },
+                      {
+                        "req": 3,
+                        "text": "You gain an additional {10} Fury when hit and 40% Maximum Life."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Your Maximum Fury is increased by {50}. \n __Colossal__ further increases Skill size to {50%}, and damage to 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Barbarian female—exhumed amidst the corpses of two-score Khazra, presumably killed by this female single-handed before she fell. Impaled by five spears.\" -Jered Cain, notes from Bear Tribe dig site"
                 }
               },
@@ -11938,7 +12326,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Dual Wield__",
+                      "text": "+4 para habilidades de __Marcial__",
                       "kind": "",
                       "greater": true
                     },
@@ -11948,6 +12336,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Fúria de Sescheron",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
                 }
               }
@@ -11970,7 +12375,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Dual Wield__",
+                  "text": "+4 para habilidades de __Marcial__",
                   "kind": "",
                   "greater": true
                 },
@@ -11980,6 +12385,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Crisol do Berserker",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Recebe {30%} de redução de dano durante Berserk."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                  }
+                ]
+              },
               "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
             },
             "i18n": {
@@ -11993,7 +12415,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+4 to __Dual Wield__ Skills",
+                      "text": "+4 to __Martial__ Skills",
                       "kind": "",
                       "greater": true
                     },
@@ -12003,6 +12425,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Berserker's Crucible",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Berserking's damage bonus is increased by 50% and it also grants 20% Cast Speed."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Gain {30%} Damage Reduction while Berserking."
+                      },
+                      {
+                        "req": 5,
+                        "text": "You gain stacking bonuses the longer you stay Berserking:\n {5} seconds - 200% Damage and {30%} Fury Cost Reduction.\n {10} seconds - {10} Fury Per Second and {10%} Cooldown Reduction.\n {20} seconds - Every {5} seconds, trigger a random __Shout__ Skill.\n {60} seconds - 10% increased damage against Elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Each child of Arreat carries in them a fire. It loves to eat and kill, never to be sated. Each of us must tend this fire and take great care in stoking it.\" -Worusk, from the scrolls of Jered Cain"
                 }
               },
@@ -12016,7 +12455,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Dual Wield__",
+                      "text": "+4 para habilidades de __Marcial__",
                       "kind": "",
                       "greater": true
                     },
@@ -12026,6 +12465,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Crisol do Berserker",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Recebe {30%} de redução de dano durante Berserk."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
                 }
               }
@@ -12052,7 +12508,7 @@ const catalog = [
                   "kind": "aspect"
                 },
                 {
-                  "text": "+4 para habilidades de __Dual Wield__",
+                  "text": "+4 para habilidades de __Marcial__",
                   "kind": "",
                   "greater": true
                 },
@@ -12062,6 +12518,7 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": "Nove a cada dez avaliadores veriam uma pedra sem graça, de corte grosseiro e cravação simplória. Mas o olho treinado veria além da ilusão imposta pelo artesão Ammuit... e se admiraria com a fonte de magia dentro dela."
             },
             "i18n": {
@@ -12079,7 +12536,7 @@ const catalog = [
                       "kind": "aspect"
                     },
                     {
-                      "text": "+4 to __Dual Wield__ Skills",
+                      "text": "+4 to __Martial__ Skills",
                       "kind": "",
                       "greater": true
                     },
@@ -12089,6 +12546,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "Nine out of ten appraisers would see a dull stone. Crudely cut. Simply set. But a trained eye might see past the illusion placed by its Ammuit craftsman...and marvel at the wellspring of magic within."
                 }
               },
@@ -12106,7 +12564,7 @@ const catalog = [
                       "kind": "aspect"
                     },
                     {
-                      "text": "+4 para habilidades de __Dual Wield__",
+                      "text": "+4 para habilidades de __Marcial__",
                       "kind": "",
                       "greater": true
                     },
@@ -12116,6 +12574,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "Nove a cada dez avaliadores veriam uma pedra sem graça, de corte grosseiro e cravação simplória. Mas o olho treinado veria além da ilusão imposta pelo artesão Ammuit... e se admiraria com a fonte de magia dentro dela."
                 }
               }
@@ -12262,7 +12721,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Percorra {s1}m.",
+                  "text": "Percorra 5m.",
                   "kind": "aspect"
                 }
               ],
@@ -12280,7 +12739,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Travel {s1} meters.",
+                      "text": "Travel 5 meters.",
                       "kind": "aspect"
                     }
                   ],
@@ -12298,7 +12757,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Percorra {s1}m.",
+                      "text": "Percorra 5m.",
                       "kind": "aspect"
                     }
                   ],
@@ -12324,7 +12783,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                  "text": "Ganha {2%} de chance de acerto crítico por {5} s, até {10%}.",
                   "kind": "aspect"
                 }
               ],
@@ -12342,7 +12801,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Gain {s1}% Critical Strike Chance for {5} seconds, up to {10%}.",
+                      "text": "Gain {2%} Critical Strike Chance for {5} seconds, up to {10%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -12360,7 +12819,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                      "text": "Ganha {2%} de chance de acerto crítico por {5} s, até {10%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -12704,7 +13163,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Explode em um estado de fúria, repelindo inimigos em redor, ganhando 30%[x] a mais de dano e ficando sob efeito de Berserk e implacável por {#} s.",
+                  "text": "Explode em um estado de fúria, repelindo inimigos em redor, ganhando 30% a mais de dano e ficando sob efeito de Berserk e implacável por {#} s.",
                   "kind": "skill"
                 }
               ],
@@ -12721,7 +13180,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Explode into rage, Knocking Back surrounding enemies while gaining 30%[x] increased damage, Berserking, and Unstoppable for {#} seconds.",
+                      "text": "Explode into rage, Knocking Back surrounding enemies while gaining 30% increased damage, Berserking, and Unstoppable for {#} seconds.",
                       "kind": "skill"
                     }
                   ],
@@ -12738,7 +13197,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Explode em um estado de fúria, repelindo inimigos em redor, ganhando 30%[x] a mais de dano e ficando sob efeito de Berserk e implacável por {#} s.",
+                      "text": "Explode em um estado de fúria, repelindo inimigos em redor, ganhando 30% a mais de dano e ficando sob efeito de Berserk e implacável por {#} s.",
                       "kind": "skill"
                     }
                   ],
@@ -14453,7 +14912,7 @@ const catalog = [
             "name": "Elmo de Presas de Joritz, o Poderoso",
             "tip": {
               "name": "Elmo de Presas de Joritz, o Poderoso",
-              "type": "Elmo Único Mítico",
+              "type": "Elmo Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -14479,12 +14938,11 @@ const catalog = [
                 },
                 {
                   "text": "7,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "+3.000 de armadura",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [
@@ -14505,6 +14963,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": "Enquanto lutava lado a lado com Raekor para libertar o campo de trabalho, Joritz recuperou este elmo dentado de um inimigo morto. À medida que sua fama lendária aumentava, o formato peculiar do elmo tornou-se sinônimo de grandes feitos."
             },
             "i18n": {
@@ -14514,7 +14973,7 @@ const catalog = [
                 "name": "Tuskhelm of Joritz the Mighty",
                 "tip": {
                   "name": "Tuskhelm of Joritz the Mighty",
-                  "type": "Mythic Unique Helm",
+                  "type": "Ancestral Mythic Unique Helm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -14540,12 +14999,11 @@ const catalog = [
                     },
                     {
                       "text": "7.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+3,000 Armor",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -14566,6 +15024,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "As he fought with side by side with Raekor to liberate the labor camp, Joritz claimed this dented helm from a fallen foe. As his legend grew, its unique shape became synonymous with his great deeds."
                 }
               },
@@ -14575,7 +15034,7 @@ const catalog = [
                 "name": "Elmo de Presas de Joritz, o Poderoso",
                 "tip": {
                   "name": "Elmo de Presas de Joritz, o Poderoso",
-                  "type": "Elmo Único Mítico",
+                  "type": "Elmo Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -14601,12 +15060,11 @@ const catalog = [
                     },
                     {
                       "text": "7,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+3.000 de armadura",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -14627,6 +15085,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "Enquanto lutava lado a lado com Raekor para libertar o campo de trabalho, Joritz recuperou este elmo dentado de um inimigo morto. À medida que sua fama lendária aumentava, o formato peculiar do elmo tornou-se sinônimo de grandes feitos."
                 }
               }
@@ -14645,7 +15104,7 @@ const catalog = [
             "name": "Força do Paraíso",
             "tip": {
               "name": "Malha Rúnica da Força do Paraíso",
-              "type": "Peitoral Lendário",
+              "type": "Peitoral Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -14667,12 +15126,11 @@ const catalog = [
                 },
                 {
                   "text": "7,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "+2.250 da vida máxima",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "Fúria de Sescheron:\n+{15%} de redução de dano",
@@ -14690,19 +15148,25 @@ const catalog = [
                     "assets/maxroll/2231096139.webp"
                   ],
                   "name": "IgniOhm",
-                  "title": "",
+                  "cost": "(25/600)",
+                  "title": "Bombardeira Chamado às Armas",
                   "lines": [
                     {
-                      "text": "Igni: Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
+                      "text": "Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
                       "tone": "legendary"
                     },
                     {
-                      "text": "Ohm: Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {s1} s.",
+                      "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {6} s.",
                       "tone": "rare"
+                    },
+                    {
+                      "text": "(Excedente: Duração aumentada)",
+                      "tone": "muted"
                     }
                   ]
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -14712,7 +15176,7 @@ const catalog = [
                 "name": "Heavenly Strength",
                 "tip": {
                   "name": "Runic Mail of Heavenly Strength",
-                  "type": "Legendary Chest Armor",
+                  "type": "Ancestral Horadric Legendary Chest Armor",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -14734,12 +15198,11 @@ const catalog = [
                     },
                     {
                       "text": "7.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+2,250 Maximum Life",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Sescheron's Fury:\n+{15%} Damage Reduction",
@@ -14757,19 +15220,25 @@ const catalog = [
                         "assets/maxroll/2231096139.webp"
                       ],
                       "name": "IgniOhm",
-                      "title": "",
+                      "cost": "(25/600)",
+                      "title": "Bomber Call to Arms",
                       "lines": [
                         {
-                          "text": "Igni: Stores Offering every {0.3} seconds. Cast a Non-__Basic__ Skill to gain the stored Offering. (Up to 500 Offering).",
+                          "text": "Stores Offering every {0.3} seconds. Cast a Non-__Basic__ Skill to gain the stored Offering. (Up to 500 Offering).",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Ohm: Invoke the Barbarian's __War Cry__ Skill, increasing your damage dealt by {7.5%} for {s1} seconds.",
+                          "text": "Invoke the Barbarian's __War Cry__ Skill, increasing your damage dealt by {7.5%} for {6} seconds.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Overflow: Increased Duration)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -14779,7 +15248,7 @@ const catalog = [
                 "name": "Força do Paraíso",
                 "tip": {
                   "name": "Malha Rúnica da Força do Paraíso",
-                  "type": "Peitoral Lendário",
+                  "type": "Peitoral Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -14801,12 +15270,11 @@ const catalog = [
                     },
                     {
                       "text": "7,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+2.250 da vida máxima",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Fúria de Sescheron:\n+{15%} de redução de dano",
@@ -14824,19 +15292,25 @@ const catalog = [
                         "assets/maxroll/2231096139.webp"
                       ],
                       "name": "IgniOhm",
-                      "title": "",
+                      "cost": "(25/600)",
+                      "title": "Bombardeira Chamado às Armas",
                       "lines": [
                         {
-                          "text": "Igni: Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
+                          "text": "Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Ohm: Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {s1} s.",
+                          "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {6} s.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Excedente: Duração aumentada)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -14855,7 +15329,7 @@ const catalog = [
             "name": "Punhos Devastadores de Gohr",
             "tip": {
               "name": "Punhos Devastadores de Gohr",
-              "type": "Luvas Único Mítico",
+              "type": "Luvas Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -14868,7 +15342,7 @@ const catalog = [
                   "greater": true
                 },
                 {
-                  "text": "x62,5% de multiplicador de dano de acerto crítico",
+                  "text": "x63% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -14881,15 +15355,15 @@ const catalog = [
                 },
                 {
                   "text": "7,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "+75% de dano de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": "\"A construção grosseira destas luvas esconde a força que elas conferem. Gohr claramente não era um artesão, mas seria tolice ignorar o sucesso de seu trabalho.\" – Livro de Acessórios de Berrett"
             },
             "i18n": {
@@ -14899,7 +15373,7 @@ const catalog = [
                 "name": "Gohr's Devastating Grips",
                 "tip": {
                   "name": "Gohr's Devastating Grips",
-                  "type": "Mythic Unique Gloves",
+                  "type": "Ancestral Mythic Unique Gloves",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -14912,7 +15386,7 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x62.5% Critical Strike Damage Multiplier",
+                      "text": "x63% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -14925,15 +15399,15 @@ const catalog = [
                     },
                     {
                       "text": "7.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+75% Critical Strike Damage",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"The brutish construction of these gloves belies the strength they bestow. Gohr was clearly no craftsman, but it would be foolish to ignore the triumph of his work.\" -Barrett's Book of Implements"
                 }
               },
@@ -14943,7 +15417,7 @@ const catalog = [
                 "name": "Punhos Devastadores de Gohr",
                 "tip": {
                   "name": "Punhos Devastadores de Gohr",
-                  "type": "Luvas Único Mítico",
+                  "type": "Luvas Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -14956,7 +15430,7 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x62,5% de multiplicador de dano de acerto crítico",
+                      "text": "x63% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -14969,15 +15443,15 @@ const catalog = [
                     },
                     {
                       "text": "7,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+75% de dano de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"A construção grosseira destas luvas esconde a força que elas conferem. Gohr claramente não era um artesão, mas seria tolice ignorar o sucesso de seu trabalho.\" – Livro de Acessórios de Berrett"
                 }
               }
@@ -14996,7 +15470,7 @@ const catalog = [
             "name": "Vontade de Tibault",
             "tip": {
               "name": "Vontade de Tibault",
-              "type": "Calças Único Mítico",
+              "type": "Calças Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -15006,7 +15480,7 @@ const catalog = [
                 },
                 {
                   "text": "7,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "+1.813 da vida máxima",
@@ -15021,17 +15495,12 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+3.500 de resistência a Física",
-                  "kind": ""
-                },
-                {
                   "text": "Você causa 26% a mais de dano e recebe {25} de regeneração de recurso primário enquanto estiver implacável e por {5} s depois.",
                   "kind": "aspect"
                 },
                 {
                   "text": "+2.250 da vida máxima",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [
@@ -15041,19 +15510,25 @@ const catalog = [
                     "assets/maxroll/2231096074.webp"
                   ],
                   "name": "BacQue",
-                  "title": "",
+                  "cost": "(50/500)",
+                  "title": "Seláquio Fortaleza",
                   "lines": [
                     {
-                      "text": "Bac: Percorra {s1}m.",
+                      "text": "Percorra 50m.",
                       "tone": "legendary"
                     },
                     {
-                      "text": "Que: Invoque a habilidade __Baluarte Terreno__ do Druida por {s1} s, ganhando uma barreira.",
+                      "text": "Invoque a habilidade __Baluarte Terreno__ do Druida por {3} s, ganhando uma barreira.",
                       "tone": "rare"
+                    },
+                    {
+                      "text": "(Excedente: Duração aumentada)",
+                      "tone": "muted"
                     }
                   ]
                 }
               ],
+              "set": null,
               "flavor": "\"Os aprendizes mais jovens pensam que usar armadura pesada no pântano é tolice. Não entendem que nossa armadura é nosso legado. E, sem ele, não somos nada.\"\r\n- Cruzado Pembroke"
             },
             "i18n": {
@@ -15063,7 +15538,7 @@ const catalog = [
                 "name": "Tibault's Will",
                 "tip": {
                   "name": "Tibault's Will",
-                  "type": "Mythic Unique Pants",
+                  "type": "Ancestral Mythic Unique Pants",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -15073,7 +15548,7 @@ const catalog = [
                     },
                     {
                       "text": "7.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+1,813 Maximum Life",
@@ -15088,17 +15563,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3,500 Physical Resistance",
-                      "kind": ""
-                    },
-                    {
                       "text": "You deal 26% increased damage and gain {25} Primary Resource Regeneration while Unstoppable and for {5} seconds after.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+2,250 Maximum Life",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -15108,19 +15578,25 @@ const catalog = [
                         "assets/maxroll/2231096074.webp"
                       ],
                       "name": "BacQue",
-                      "title": "",
+                      "cost": "(50/500)",
+                      "title": "Selachian Fortress",
                       "lines": [
                         {
-                          "text": "Bac: Travel {s1} meters.",
+                          "text": "Travel 50 meters.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Que: Invoke the Druid's __Earthen Bulwark__ Skill for {s1} seconds, granting yourself a Barrier.",
+                          "text": "Invoke the Druid's __Earthen Bulwark__ Skill for {3} seconds, granting yourself a Barrier.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Overflow: Increased Duration)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": "\"The younger apprentices think wearing heavy plate in the swamps is foolish. They fail to understand that our armor is our legacy, and without it we are nothing.\"\r\n- Crusader Pembroke"
                 }
               },
@@ -15130,7 +15606,7 @@ const catalog = [
                 "name": "Vontade de Tibault",
                 "tip": {
                   "name": "Vontade de Tibault",
-                  "type": "Calças Único Mítico",
+                  "type": "Calças Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -15140,7 +15616,7 @@ const catalog = [
                     },
                     {
                       "text": "7,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+1.813 da vida máxima",
@@ -15155,17 +15631,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3.500 de resistência a Física",
-                      "kind": ""
-                    },
-                    {
                       "text": "Você causa 26% a mais de dano e recebe {25} de regeneração de recurso primário enquanto estiver implacável e por {5} s depois.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+2.250 da vida máxima",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -15175,19 +15646,25 @@ const catalog = [
                         "assets/maxroll/2231096074.webp"
                       ],
                       "name": "BacQue",
-                      "title": "",
+                      "cost": "(50/500)",
+                      "title": "Seláquio Fortaleza",
                       "lines": [
                         {
-                          "text": "Bac: Percorra {s1}m.",
+                          "text": "Percorra 50m.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Que: Invoque a habilidade __Baluarte Terreno__ do Druida por {s1} s, ganhando uma barreira.",
+                          "text": "Invoque a habilidade __Baluarte Terreno__ do Druida por {3} s, ganhando uma barreira.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Excedente: Duração aumentada)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": "\"Os aprendizes mais jovens pensam que usar armadura pesada no pântano é tolice. Não entendem que nossa armadura é nosso legado. E, sem ele, não somos nada.\"\r\n- Cruzado Pembroke"
                 }
               }
@@ -15206,7 +15683,7 @@ const catalog = [
             "name": "Frenesi de Batalha",
             "tip": {
               "name": "Sapatos Rúnicos do Frenesi de Batalha",
-              "type": "Botas Lendário",
+              "type": "Botas Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -15228,12 +15705,11 @@ const catalog = [
                 },
                 {
                   "text": "12,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
-                  "text": "+37,5% de velocidade de movimento",
-                  "kind": "tempered",
-                  "greater": true
+                  "text": "+38% de velocidade de movimento",
+                  "kind": "tempered"
                 },
                 {
                   "text": "Fúria de Sescheron:\n+{15%} de redução de dano",
@@ -15245,6 +15721,7 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -15254,7 +15731,7 @@ const catalog = [
                 "name": "Battle-Mad",
                 "tip": {
                   "name": "Battle-Mad Runic Cleats",
-                  "type": "Legendary Boots",
+                  "type": "Ancestral Horadric Legendary Boots",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -15276,12 +15753,11 @@ const catalog = [
                     },
                     {
                       "text": "12.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
-                      "text": "+37.5% Movement Speed",
-                      "kind": "tempered",
-                      "greater": true
+                      "text": "+38% Movement Speed",
+                      "kind": "tempered"
                     },
                     {
                       "text": "Sescheron's Fury:\n+{15%} Damage Reduction",
@@ -15293,6 +15769,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -15302,7 +15779,7 @@ const catalog = [
                 "name": "Frenesi de Batalha",
                 "tip": {
                   "name": "Sapatos Rúnicos do Frenesi de Batalha",
-                  "type": "Botas Lendário",
+                  "type": "Botas Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -15324,12 +15801,11 @@ const catalog = [
                     },
                     {
                       "text": "12,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
-                      "text": "+37,5% de velocidade de movimento",
-                      "kind": "tempered",
-                      "greater": true
+                      "text": "+38% de velocidade de movimento",
+                      "kind": "tempered"
                     },
                     {
                       "text": "Fúria de Sescheron:\n+{15%} de redução de dano",
@@ -15341,6 +15817,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -15359,7 +15836,7 @@ const catalog = [
             "name": "Canalização",
             "tip": {
               "name": "Quebra-ossos da Canalização",
-              "type": "Maça de Duas Mãos Lendário",
+              "type": "Maça de Duas Mãos Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -15381,12 +15858,11 @@ const catalog = [
                 },
                 {
                   "text": "15,0% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "+7,5% de chance de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "Fúria de Sescheron:\n+{20%} de dano",
@@ -15415,6 +15891,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -15424,7 +15901,7 @@ const catalog = [
                 "name": "Channeling",
                 "tip": {
                   "name": "Bonebreaker of Channeling",
-                  "type": "Legendary Two-Handed Mace",
+                  "type": "Ancestral Horadric Legendary Two-Handed Mace",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -15446,12 +15923,11 @@ const catalog = [
                     },
                     {
                       "text": "15.0% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+7.5% Critical Strike Chance",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Sescheron's Fury:\n+{20%} Damage",
@@ -15480,6 +15956,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -15489,7 +15966,7 @@ const catalog = [
                 "name": "Canalização",
                 "tip": {
                   "name": "Quebra-ossos da Canalização",
-                  "type": "Maça de Duas Mãos Lendário",
+                  "type": "Maça de Duas Mãos Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -15511,12 +15988,11 @@ const catalog = [
                     },
                     {
                       "text": "15,0% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+7,5% de chance de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Fúria de Sescheron:\n+{20%} de dano",
@@ -15545,6 +16021,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -15562,8 +16039,8 @@ const catalog = [
             "base": "Amuleto Lendário",
             "name": "Esmagador",
             "tip": {
-              "name": "Olho da Jaguatirica Esmagador do Controle da Raiva",
-              "type": "Amuleto Lendário",
+              "name": "Olho da Jaguatirica Esmagador",
+              "type": "Amuleto Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -15580,32 +16057,23 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x62,5% de multiplicador de dano de acerto crítico",
-                  "kind": ""
-                },
-                {
-                  "text": "+10,6% de chance de acerto crítico",
-                  "kind": ""
-                },
-                {
-                  "text": "+225 de Força",
+                  "text": "x63% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
                   "text": "7,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "9,0% de redução de recarga",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "+1 na contagem do conjunto Crisol do Berserker.",
                   "kind": "horadric"
                 },
                 {
-                  "text": "Sob fortificação, você causa 97,5% a mais de dano.",
+                  "text": "Sob fortificação, você causa 98% a mais de dano.",
                   "kind": "aspect"
                 },
                 {
@@ -15623,6 +16091,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -15631,8 +16100,8 @@ const catalog = [
                 "base": "Legendary Amulet",
                 "name": "Crushing",
                 "tip": {
-                  "name": "Crushing Ocelot's Eye of Anger Management",
-                  "type": "Legendary Amulet",
+                  "name": "Crushing Ocelot's Eye",
+                  "type": "Ancestral Horadric Legendary Amulet",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -15649,32 +16118,23 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62.5% Critical Strike Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+10.6% Critical Strike Chance",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+225 Strength",
+                      "text": "x63% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
                       "text": "7.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "9.0% Cooldown Reduction",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 Set count to Berserker's Crucible.",
                       "kind": "horadric"
                     },
                     {
-                      "text": "While Fortified, you deal 97.5% increased damage.",
+                      "text": "While Fortified, you deal 98% increased damage.",
                       "kind": "aspect"
                     },
                     {
@@ -15692,6 +16152,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -15700,8 +16161,8 @@ const catalog = [
                 "base": "Amuleto Lendário",
                 "name": "Esmagador",
                 "tip": {
-                  "name": "Olho da Jaguatirica Esmagador do Controle da Raiva",
-                  "type": "Amuleto Lendário",
+                  "name": "Olho da Jaguatirica Esmagador",
+                  "type": "Amuleto Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -15718,32 +16179,23 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62,5% de multiplicador de dano de acerto crítico",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+10,6% de chance de acerto crítico",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+225 de Força",
+                      "text": "x63% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
                       "text": "7,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "9,0% de redução de recarga",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 na contagem do conjunto Crisol do Berserker.",
                       "kind": "horadric"
                     },
                     {
-                      "text": "Sob fortificação, você causa 97,5% a mais de dano.",
+                      "text": "Sob fortificação, você causa 98% a mais de dano.",
                       "kind": "aspect"
                     },
                     {
@@ -15761,6 +16213,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -15779,7 +16232,7 @@ const catalog = [
             "name": "Acaso Elemental",
             "tip": {
               "name": "Argola da Vigília Anímica do Acaso Elemental",
-              "type": "Anel Lendário",
+              "type": "Anel Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -15788,11 +16241,11 @@ const catalog = [
                   "greater": true
                 },
                 {
-                  "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                  "text": "x18% de multiplicador de dano de vulnerabilidade",
                   "kind": ""
                 },
                 {
-                  "text": "x31,3% de multiplicador de dano de acerto crítico",
+                  "text": "x31% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -15800,17 +16253,12 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+151 de Força",
-                  "kind": ""
-                },
-                {
                   "text": "7,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "9,0% de redução de recarga",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "+1 na contagem do conjunto Fúria de Secheron.",
@@ -15831,6 +16279,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -15840,7 +16289,7 @@ const catalog = [
                 "name": "Elemental Fate",
                 "tip": {
                   "name": "Soulwatch Hoop of Elemental Fate",
-                  "type": "Legendary Ring",
+                  "type": "Ancestral Horadric Legendary Ring",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -15849,11 +16298,11 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x17.5% Vulnerable Damage Multiplier",
+                      "text": "x18% Vulnerable Damage Multiplier",
                       "kind": ""
                     },
                     {
-                      "text": "x31.3% Critical Strike Damage Multiplier",
+                      "text": "x31% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -15861,17 +16310,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+151 Strength",
-                      "kind": ""
-                    },
-                    {
                       "text": "7.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "9.0% Cooldown Reduction",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 Set count to Secheron's Fury.",
@@ -15892,6 +16336,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -15901,7 +16346,7 @@ const catalog = [
                 "name": "Acaso Elemental",
                 "tip": {
                   "name": "Argola da Vigília Anímica do Acaso Elemental",
-                  "type": "Anel Lendário",
+                  "type": "Anel Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -15910,11 +16355,11 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                      "text": "x18% de multiplicador de dano de vulnerabilidade",
                       "kind": ""
                     },
                     {
-                      "text": "x31,3% de multiplicador de dano de acerto crítico",
+                      "text": "x31% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -15922,17 +16367,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+151 de Força",
-                      "kind": ""
-                    },
-                    {
                       "text": "7,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "9,0% de redução de recarga",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 na contagem do conjunto Fúria de Secheron.",
@@ -15953,6 +16393,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -15971,7 +16412,7 @@ const catalog = [
             "name": "Espancamento",
             "tip": {
               "name": "Argola da Vigília Anímica do Espancamento",
-              "type": "Anel Lendário",
+              "type": "Anel Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -15980,11 +16421,11 @@ const catalog = [
                   "greater": true
                 },
                 {
-                  "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                  "text": "x18% de multiplicador de dano de vulnerabilidade",
                   "kind": ""
                 },
                 {
-                  "text": "x31,3% de multiplicador de dano de acerto crítico",
+                  "text": "x31% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -15993,12 +16434,11 @@ const catalog = [
                 },
                 {
                   "text": "7,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "9,0% de redução de recarga",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "+1 na contagem do conjunto Fúria de Secheron.",
@@ -16019,6 +16459,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -16028,7 +16469,7 @@ const catalog = [
                 "name": "Walloping",
                 "tip": {
                   "name": "Soulwatch Hoop of Walloping",
-                  "type": "Legendary Ring",
+                  "type": "Ancestral Horadric Legendary Ring",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -16037,11 +16478,11 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x17.5% Vulnerable Damage Multiplier",
+                      "text": "x18% Vulnerable Damage Multiplier",
                       "kind": ""
                     },
                     {
-                      "text": "x31.3% Critical Strike Damage Multiplier",
+                      "text": "x31% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -16050,12 +16491,11 @@ const catalog = [
                     },
                     {
                       "text": "7.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "9.0% Cooldown Reduction",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 Set count to Secheron's Fury.",
@@ -16076,6 +16516,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -16085,7 +16526,7 @@ const catalog = [
                 "name": "Espancamento",
                 "tip": {
                   "name": "Argola da Vigília Anímica do Espancamento",
-                  "type": "Anel Lendário",
+                  "type": "Anel Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -16094,11 +16535,11 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                      "text": "x18% de multiplicador de dano de vulnerabilidade",
                       "kind": ""
                     },
                     {
-                      "text": "x31,3% de multiplicador de dano de acerto crítico",
+                      "text": "x31% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -16107,12 +16548,11 @@ const catalog = [
                     },
                     {
                       "text": "7,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "9,0% de redução de recarga",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 na contagem do conjunto Fúria de Secheron.",
@@ -16133,6 +16573,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -16141,19 +16582,23 @@ const catalog = [
           {
             "id": "weapon-2h-b",
             "side": "right",
-            "rarity": "unique",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/2952066822.webp",
             "origin": "",
             "source": "",
             "slot": "Arma de duas mãos II",
-            "base": "Espada de Duas Mãos Único",
+            "base": "Espada de Duas Mãos Único Mítico",
             "name": "O Avô",
             "tip": {
               "name": "O Avô",
-              "type": "Espada de Duas Mãos Único",
+              "type": "Espada de Duas Mãos Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
+                {
+                  "text": "Indestrutível",
+                  "kind": "implicit"
+                },
                 {
                   "text": "+34,0% de chance de acerto crítico",
                   "kind": "",
@@ -16168,7 +16613,7 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x62,5% de multiplicador de dano de acerto crítico",
+                  "text": "x63% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -16177,12 +16622,11 @@ const catalog = [
                 },
                 {
                   "text": "15,0% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "+7,5% de chance de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [
@@ -16203,18 +16647,23 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": "Uma linhagem ininterrupta de força inabalável."
             },
             "i18n": {
               "en": {
                 "slot": "Two-Handed Weapon II",
-                "base": "Unique Two-Handed Sword",
+                "base": "Mythic Unique Two-Handed Sword",
                 "name": "The Grandfather",
                 "tip": {
                   "name": "The Grandfather",
-                  "type": "Unique Two-Handed Sword",
+                  "type": "Ancestral Mythic Unique Two-Handed Sword",
                   "power": "900 Item Power",
                   "affixes": [
+                    {
+                      "text": "Indestructible",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "+34.0% Critical Strike Chance",
                       "kind": "",
@@ -16229,7 +16678,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62.5% Critical Strike Damage Multiplier",
+                      "text": "x63% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -16238,12 +16687,11 @@ const catalog = [
                     },
                     {
                       "text": "15.0% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+7.5% Critical Strike Chance",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -16264,18 +16712,23 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "An unbroken lineage of unwavering strength."
                 }
               },
               "pt": {
                 "slot": "Arma de duas mãos II",
-                "base": "Espada de Duas Mãos Único",
+                "base": "Espada de Duas Mãos Único Mítico",
                 "name": "O Avô",
                 "tip": {
                   "name": "O Avô",
-                  "type": "Espada de Duas Mãos Único",
+                  "type": "Espada de Duas Mãos Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
+                    {
+                      "text": "Indestrutível",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "+34,0% de chance de acerto crítico",
                       "kind": "",
@@ -16290,7 +16743,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62,5% de multiplicador de dano de acerto crítico",
+                      "text": "x63% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -16299,12 +16752,11 @@ const catalog = [
                     },
                     {
                       "text": "15,0% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+7,5% de chance de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -16325,6 +16777,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "Uma linhagem ininterrupta de força inabalável."
                 }
               }
@@ -16343,7 +16796,7 @@ const catalog = [
             "name": "Obra-prima de Ramaladni",
             "tip": {
               "name": "Obra-prima de Ramaladni",
-              "type": "Espada Único Mítico",
+              "type": "Espada Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -16364,25 +16817,16 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x12,5% de multiplicador de dano do tipo Física",
-                  "kind": ""
-                },
-                {
-                  "text": "x12,5% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
                   "text": "Habilidades causam 0,65% a mais de dano por ponto de fúria, mas {7%} da fúria é drenada por segundo em combate.",
                   "kind": "aspect"
                 },
                 {
                   "text": "7,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "+3,8% de chance de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [
@@ -16395,6 +16839,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": "\"Sem ele, o vinho é menos doce, a lareira menos quente e nossas lâminas menos afiadas. Nosso irmão de sangue se foi, mas, se for da vontade de Bul-Kathos, nos encontraremos novamente algum dia.\" \r\n- Canção de luto por Ramaladni"
             },
             "i18n": {
@@ -16404,7 +16849,7 @@ const catalog = [
                 "name": "Ramaladni's Magnum Opus",
                 "tip": {
                   "name": "Ramaladni's Magnum Opus",
-                  "type": "Mythic Unique Sword",
+                  "type": "Ancestral Mythic Unique Sword",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -16425,25 +16870,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x12.5% Physical Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x12.5% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
                       "text": "Skills deal 0.65% increased damage per point of Fury you have, but {7%} Fury Drains per second while in combat.",
                       "kind": "aspect"
                     },
                     {
                       "text": "7.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+3.8% Critical Strike Chance",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -16456,6 +16892,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "\"Without him the wine is less sweet, the hearth less warm, and our blades less keen. Our blood brother is gone, but Bul-Kathos willing, we will meet again one day.\"\r\n- Sorrowsong for Ramaladni"
                 }
               },
@@ -16465,7 +16902,7 @@ const catalog = [
                 "name": "Obra-prima de Ramaladni",
                 "tip": {
                   "name": "Obra-prima de Ramaladni",
-                  "type": "Espada Único Mítico",
+                  "type": "Espada Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -16486,25 +16923,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x12,5% de multiplicador de dano do tipo Física",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x12,5% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
                       "text": "Habilidades causam 0,65% a mais de dano por ponto de fúria, mas {7%} da fúria é drenada por segundo em combate.",
                       "kind": "aspect"
                     },
                     {
                       "text": "7,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+3,8% de chance de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -16517,6 +16945,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "\"Sem ele, o vinho é menos doce, a lareira menos quente e nossas lâminas menos afiadas. Nosso irmão de sangue se foi, mas, se for da vontade de Bul-Kathos, nos encontraremos novamente algum dia.\" \r\n- Canção de luto por Ramaladni"
                 }
               }
@@ -16535,7 +16964,7 @@ const catalog = [
             "name": "Golpe Pesado",
             "tip": {
               "name": "Lâmina Obsidiana do Golpe Pesado",
-              "type": "Espada Lendário",
+              "type": "Espada Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -16552,17 +16981,16 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x12,5% de multiplicador de dano do tipo Física",
+                  "text": "x13% de multiplicador de dano do tipo Física",
                   "kind": ""
                 },
                 {
                   "text": "12,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "+3,8% de chance de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "Fúria de Sescheron:\n+{10%} de dano",
@@ -16583,6 +17011,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -16592,7 +17021,7 @@ const catalog = [
                 "name": "Heavy Hitting",
                 "tip": {
                   "name": "Heavy Hitting Obsidian Blade",
-                  "type": "Legendary Sword",
+                  "type": "Ancestral Horadric Legendary Sword",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -16609,17 +17038,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x12.5% Physical Damage Multiplier",
+                      "text": "x13% Physical Damage Multiplier",
                       "kind": ""
                     },
                     {
                       "text": "12.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+3.8% Critical Strike Chance",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Sescheron's Fury:\n+{10%} Damage",
@@ -16640,6 +17068,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -16649,7 +17078,7 @@ const catalog = [
                 "name": "Golpe Pesado",
                 "tip": {
                   "name": "Lâmina Obsidiana do Golpe Pesado",
-                  "type": "Espada Lendário",
+                  "type": "Espada Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -16666,17 +17095,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x12,5% de multiplicador de dano do tipo Física",
+                      "text": "x13% de multiplicador de dano do tipo Física",
                       "kind": ""
                     },
                     {
                       "text": "12,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+3,8% de chance de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Fúria de Sescheron:\n+{10%} de dano",
@@ -16697,6 +17125,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -16715,16 +17144,20 @@ const catalog = [
             "name": "Selo da Mente de Diamante",
             "tip": {
               "name": "Selo da Mente de Diamante",
-              "type": "Selo Horádrico Único Mítico",
+              "type": "Selo Horádrico Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
+                {
+                  "text": "Libera {6} espaços de amuleto",
+                  "kind": "implicit"
+                },
                 {
                   "text": "Reduz o número de __amuletos__ necessários para os bônus de conjunto em {1} (até o mínimo de 2).",
                   "kind": "aspect"
                 },
                 {
                   "text": "Crisol do Berserker:\n+{10%} de dano a elites",
-                  "kind": "aspect"
+                  "kind": "horadric"
                 },
                 {
                   "text": "25,0% de dano de acerto crítico",
@@ -16732,10 +17165,11 @@ const catalog = [
                 },
                 {
                   "text": "Fúria de Sescheron:\n+{10%} de dano",
-                  "kind": "aspect"
+                  "kind": "horadric"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": "\"Em cada faceta, precisão. Em cada giro da pedra, uma sinfonia de luz refratada. O quão milagrosas são suas propriedades? Quão empolgantes as possibilidades?\" – Zoltun Kell"
             },
             "i18n": {
@@ -16745,16 +17179,20 @@ const catalog = [
                 "name": "Seal of the Diamond Mind",
                 "tip": {
                   "name": "Seal of the Diamond Mind",
-                  "type": "Mythic Unique Horadric Seal",
+                  "type": "Ancestral Mythic Unique Horadric Seal",
                   "power": "900 Item Power",
                   "affixes": [
+                    {
+                      "text": "Unlocks {6} Charm Slots",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "Reduces the number of __Charms__ needed for Set bonuses by {1} (to a minimum of 2).",
                       "kind": "aspect"
                     },
                     {
                       "text": "Berserker's Crucible:\n+{10%} Elite Damage",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     },
                     {
                       "text": "25.0% Critical Strike Damage",
@@ -16762,10 +17200,11 @@ const catalog = [
                     },
                     {
                       "text": "Sescheron's Fury:\n+{10%} Damage",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"Every facet, precise. Each turn of the stone, a symphony of refracted light. How miraculous the properties? How thrilling the possibilities?\" -Zoltun Kulle"
                 }
               },
@@ -16775,16 +17214,20 @@ const catalog = [
                 "name": "Selo da Mente de Diamante",
                 "tip": {
                   "name": "Selo da Mente de Diamante",
-                  "type": "Selo Horádrico Único Mítico",
+                  "type": "Selo Horádrico Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
+                    {
+                      "text": "Libera {6} espaços de amuleto",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "Reduz o número de __amuletos__ necessários para os bônus de conjunto em {1} (até o mínimo de 2).",
                       "kind": "aspect"
                     },
                     {
                       "text": "Crisol do Berserker:\n+{10%} de dano a elites",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     },
                     {
                       "text": "25,0% de dano de acerto crítico",
@@ -16792,10 +17235,11 @@ const catalog = [
                     },
                     {
                       "text": "Fúria de Sescheron:\n+{10%} de dano",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"Em cada faceta, precisão. Em cada giro da pedra, uma sinfonia de luz refratada. O quão milagrosas são suas propriedades? Quão empolgantes as possibilidades?\" – Zoltun Kell"
                 }
               }
@@ -16823,7 +17267,7 @@ const catalog = [
                 },
                 {
                   "text": "+1 na contagem do conjunto Crisol do Berserker.",
-                  "kind": "aspect"
+                  "kind": "horadric"
                 },
                 {
                   "text": "+20,0% para todos os atributos",
@@ -16836,18 +17280,10 @@ const catalog = [
                 {
                   "text": "Pode equipar mais 1 amuleto Único",
                   "kind": ""
-                },
-                {
-                  "text": "+25 de recurso máximo",
-                  "kind": "",
-                  "greater": true
-                },
-                {
-                  "text": "+2.800 de resistência a Física",
-                  "kind": ""
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -16866,7 +17302,7 @@ const catalog = [
                     },
                     {
                       "text": "+1 Set count to Berserker's Crucible.",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     },
                     {
                       "text": "+20.0% All Stats",
@@ -16879,18 +17315,10 @@ const catalog = [
                     {
                       "text": "Can equip 1 more Unique Charm",
                       "kind": ""
-                    },
-                    {
-                      "text": "+25 Maximum Resource",
-                      "kind": "",
-                      "greater": true
-                    },
-                    {
-                      "text": "+2,800 Physical Resistance",
-                      "kind": ""
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -16909,7 +17337,7 @@ const catalog = [
                     },
                     {
                       "text": "+1 na contagem do conjunto Crisol do Berserker.",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     },
                     {
                       "text": "+20,0% para todos os atributos",
@@ -16922,18 +17350,10 @@ const catalog = [
                     {
                       "text": "Pode equipar mais 1 amuleto Único",
                       "kind": ""
-                    },
-                    {
-                      "text": "+25 de recurso máximo",
-                      "kind": "",
-                      "greater": true
-                    },
-                    {
-                      "text": "+2.800 de resistência a Física",
-                      "kind": ""
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -16956,7 +17376,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Dual Wield__",
+                  "text": "+4 para habilidades de __Marcial__",
                   "kind": "",
                   "greater": true
                 },
@@ -16966,6 +17386,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Crisol do Berserker",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Recebe {30%} de redução de dano durante Berserk."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                  }
+                ]
+              },
               "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
             },
             "i18n": {
@@ -16979,7 +17416,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+4 to __Dual Wield__ Skills",
+                      "text": "+4 to __Martial__ Skills",
                       "kind": "",
                       "greater": true
                     },
@@ -16989,6 +17426,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Berserker's Crucible",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Berserking's damage bonus is increased by 50% and it also grants 20% Cast Speed."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Gain {30%} Damage Reduction while Berserking."
+                      },
+                      {
+                        "req": 5,
+                        "text": "You gain stacking bonuses the longer you stay Berserking:\n {5} seconds - 200% Damage and {30%} Fury Cost Reduction.\n {10} seconds - {10} Fury Per Second and {10%} Cooldown Reduction.\n {20} seconds - Every {5} seconds, trigger a random __Shout__ Skill.\n {60} seconds - 10% increased damage against Elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Each child of Arreat carries in them a fire. It loves to eat and kill, never to be sated. Each of us must tend this fire and take great care in stoking it.\" -Worusk, from the scrolls of Jered Cain"
                 }
               },
@@ -17002,7 +17456,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Dual Wield__",
+                      "text": "+4 para habilidades de __Marcial__",
                       "kind": "",
                       "greater": true
                     },
@@ -17012,6 +17466,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Crisol do Berserker",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Recebe {30%} de redução de dano durante Berserk."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
                 }
               }
@@ -17034,7 +17505,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Dual Wield__",
+                  "text": "+4 para habilidades de __Marcial__",
                   "kind": "",
                   "greater": true
                 },
@@ -17044,6 +17515,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Fúria de Sescheron",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                  }
+                ]
+              },
               "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
             },
             "i18n": {
@@ -17057,7 +17545,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+4 to __Dual Wield__ Skills",
+                      "text": "+4 to __Martial__ Skills",
                       "kind": "",
                       "greater": true
                     },
@@ -17067,6 +17555,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Sescheron's Fury",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "While at or above {100} Fury, you become __Colossal__, losing {25%} Cast Speed but gaining {20%} Character and Skill Size and 80% increased damage."
+                      },
+                      {
+                        "req": 3,
+                        "text": "You gain an additional {10} Fury when hit and 40% Maximum Life."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Your Maximum Fury is increased by {50}. \n __Colossal__ further increases Skill size to {50%}, and damage to 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Barbarian female—exhumed amidst the corpses of two-score Khazra, presumably killed by this female single-handed before she fell. Impaled by five spears.\" -Jered Cain, notes from Bear Tribe dig site"
                 }
               },
@@ -17080,7 +17585,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Dual Wield__",
+                      "text": "+4 para habilidades de __Marcial__",
                       "kind": "",
                       "greater": true
                     },
@@ -17090,6 +17595,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Fúria de Sescheron",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
                 }
               }
@@ -17112,7 +17634,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Dual Wield__",
+                  "text": "+4 para habilidades de __Marcial__",
                   "kind": "",
                   "greater": true
                 },
@@ -17122,6 +17644,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Fúria de Sescheron",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                  }
+                ]
+              },
               "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
             },
             "i18n": {
@@ -17135,7 +17674,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+4 to __Dual Wield__ Skills",
+                      "text": "+4 to __Martial__ Skills",
                       "kind": "",
                       "greater": true
                     },
@@ -17145,6 +17684,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Sescheron's Fury",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "While at or above {100} Fury, you become __Colossal__, losing {25%} Cast Speed but gaining {20%} Character and Skill Size and 80% increased damage."
+                      },
+                      {
+                        "req": 3,
+                        "text": "You gain an additional {10} Fury when hit and 40% Maximum Life."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Your Maximum Fury is increased by {50}. \n __Colossal__ further increases Skill size to {50%}, and damage to 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Barbarian female—exhumed amidst the corpses of two-score Khazra, presumably killed by this female single-handed before she fell. Impaled by five spears.\" -Jered Cain, notes from Bear Tribe dig site"
                 }
               },
@@ -17158,7 +17714,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Dual Wield__",
+                      "text": "+4 para habilidades de __Marcial__",
                       "kind": "",
                       "greater": true
                     },
@@ -17168,6 +17724,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Fúria de Sescheron",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
                 }
               }
@@ -17190,7 +17763,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Dual Wield__",
+                  "text": "+4 para habilidades de __Marcial__",
                   "kind": "",
                   "greater": true
                 },
@@ -17200,6 +17773,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Crisol do Berserker",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Recebe {30%} de redução de dano durante Berserk."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                  }
+                ]
+              },
               "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
             },
             "i18n": {
@@ -17213,7 +17803,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+4 to __Dual Wield__ Skills",
+                      "text": "+4 to __Martial__ Skills",
                       "kind": "",
                       "greater": true
                     },
@@ -17223,6 +17813,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Berserker's Crucible",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Berserking's damage bonus is increased by 50% and it also grants 20% Cast Speed."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Gain {30%} Damage Reduction while Berserking."
+                      },
+                      {
+                        "req": 5,
+                        "text": "You gain stacking bonuses the longer you stay Berserking:\n {5} seconds - 200% Damage and {30%} Fury Cost Reduction.\n {10} seconds - {10} Fury Per Second and {10%} Cooldown Reduction.\n {20} seconds - Every {5} seconds, trigger a random __Shout__ Skill.\n {60} seconds - 10% increased damage against Elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Each child of Arreat carries in them a fire. It loves to eat and kill, never to be sated. Each of us must tend this fire and take great care in stoking it.\" -Worusk, from the scrolls of Jered Cain"
                 }
               },
@@ -17236,7 +17843,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Dual Wield__",
+                      "text": "+4 para habilidades de __Marcial__",
                       "kind": "",
                       "greater": true
                     },
@@ -17246,6 +17853,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Crisol do Berserker",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Recebe {30%} de redução de dano durante Berserk."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
                 }
               }
@@ -17272,7 +17896,7 @@ const catalog = [
                   "kind": "aspect"
                 },
                 {
-                  "text": "+4 para habilidades de __Dual Wield__",
+                  "text": "+4 para habilidades de __Marcial__",
                   "kind": "",
                   "greater": true
                 },
@@ -17282,6 +17906,7 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": "Nove a cada dez avaliadores veriam uma pedra sem graça, de corte grosseiro e cravação simplória. Mas o olho treinado veria além da ilusão imposta pelo artesão Ammuit... e se admiraria com a fonte de magia dentro dela."
             },
             "i18n": {
@@ -17299,7 +17924,7 @@ const catalog = [
                       "kind": "aspect"
                     },
                     {
-                      "text": "+4 to __Dual Wield__ Skills",
+                      "text": "+4 to __Martial__ Skills",
                       "kind": "",
                       "greater": true
                     },
@@ -17309,6 +17934,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "Nine out of ten appraisers would see a dull stone. Crudely cut. Simply set. But a trained eye might see past the illusion placed by its Ammuit craftsman...and marvel at the wellspring of magic within."
                 }
               },
@@ -17326,7 +17952,7 @@ const catalog = [
                       "kind": "aspect"
                     },
                     {
-                      "text": "+4 para habilidades de __Dual Wield__",
+                      "text": "+4 para habilidades de __Marcial__",
                       "kind": "",
                       "greater": true
                     },
@@ -17336,6 +17962,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "Nove a cada dez avaliadores veriam uma pedra sem graça, de corte grosseiro e cravação simplória. Mas o olho treinado veria além da ilusão imposta pelo artesão Ammuit... e se admiraria com a fonte de magia dentro dela."
                 }
               }
@@ -17420,7 +18047,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {s1} s.",
+                  "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {6} s.",
                   "kind": "aspect"
                 }
               ],
@@ -17438,7 +18065,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Invoke the Barbarian's __War Cry__ Skill, increasing your damage dealt by {7.5%} for {s1} seconds.",
+                      "text": "Invoke the Barbarian's __War Cry__ Skill, increasing your damage dealt by {7.5%} for {6} seconds.",
                       "kind": "aspect"
                     }
                   ],
@@ -17456,7 +18083,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {s1} s.",
+                      "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {6} s.",
                       "kind": "aspect"
                     }
                   ],
@@ -17482,7 +18109,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Percorra {s1}m.",
+                  "text": "Percorra 5m.",
                   "kind": "aspect"
                 }
               ],
@@ -17500,7 +18127,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Travel {s1} meters.",
+                      "text": "Travel 5 meters.",
                       "kind": "aspect"
                     }
                   ],
@@ -17518,7 +18145,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Percorra {s1}m.",
+                      "text": "Percorra 5m.",
                       "kind": "aspect"
                     }
                   ],
@@ -17544,7 +18171,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Invoque a habilidade __Baluarte Terreno__ do Druida por {s1} s, ganhando uma barreira.",
+                  "text": "Invoque a habilidade __Baluarte Terreno__ do Druida por {3} s, ganhando uma barreira.",
                   "kind": "aspect"
                 }
               ],
@@ -17562,7 +18189,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Invoke the Druid's __Earthen Bulwark__ Skill for {s1} seconds, granting yourself a Barrier.",
+                      "text": "Invoke the Druid's __Earthen Bulwark__ Skill for {3} seconds, granting yourself a Barrier.",
                       "kind": "aspect"
                     }
                   ],
@@ -17580,7 +18207,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Invoque a habilidade __Baluarte Terreno__ do Druida por {s1} s, ganhando uma barreira.",
+                      "text": "Invoque a habilidade __Baluarte Terreno__ do Druida por {3} s, ganhando uma barreira.",
                       "kind": "aspect"
                     }
                   ],
@@ -17924,7 +18551,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Explode em um estado de fúria, repelindo inimigos em redor, ganhando 30%[x] a mais de dano e ficando sob efeito de Berserk e implacável por {#} s.",
+                  "text": "Explode em um estado de fúria, repelindo inimigos em redor, ganhando 30% a mais de dano e ficando sob efeito de Berserk e implacável por {#} s.",
                   "kind": "skill"
                 }
               ],
@@ -17941,7 +18568,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Explode into rage, Knocking Back surrounding enemies while gaining 30%[x] increased damage, Berserking, and Unstoppable for {#} seconds.",
+                      "text": "Explode into rage, Knocking Back surrounding enemies while gaining 30% increased damage, Berserking, and Unstoppable for {#} seconds.",
                       "kind": "skill"
                     }
                   ],
@@ -17958,7 +18585,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Explode em um estado de fúria, repelindo inimigos em redor, ganhando 30%[x] a mais de dano e ficando sob efeito de Berserk e implacável por {#} s.",
+                      "text": "Explode em um estado de fúria, repelindo inimigos em redor, ganhando 30% a mais de dano e ficando sob efeito de Berserk e implacável por {#} s.",
                       "kind": "skill"
                     }
                   ],
@@ -19385,7 +20012,7 @@ const catalog = [
             "name": "Elmo de Presas de Joritz, o Poderoso",
             "tip": {
               "name": "Elmo de Presas de Joritz, o Poderoso",
-              "type": "Elmo Único Mítico",
+              "type": "Elmo Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -19411,12 +20038,11 @@ const catalog = [
                 },
                 {
                   "text": "7,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "+3.000 de armadura",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [
@@ -19437,6 +20063,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": "Enquanto lutava lado a lado com Raekor para libertar o campo de trabalho, Joritz recuperou este elmo dentado de um inimigo morto. À medida que sua fama lendária aumentava, o formato peculiar do elmo tornou-se sinônimo de grandes feitos."
             },
             "i18n": {
@@ -19446,7 +20073,7 @@ const catalog = [
                 "name": "Tuskhelm of Joritz the Mighty",
                 "tip": {
                   "name": "Tuskhelm of Joritz the Mighty",
-                  "type": "Mythic Unique Helm",
+                  "type": "Ancestral Mythic Unique Helm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -19472,12 +20099,11 @@ const catalog = [
                     },
                     {
                       "text": "7.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+3,000 Armor",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -19498,6 +20124,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "As he fought with side by side with Raekor to liberate the labor camp, Joritz claimed this dented helm from a fallen foe. As his legend grew, its unique shape became synonymous with his great deeds."
                 }
               },
@@ -19507,7 +20134,7 @@ const catalog = [
                 "name": "Elmo de Presas de Joritz, o Poderoso",
                 "tip": {
                   "name": "Elmo de Presas de Joritz, o Poderoso",
-                  "type": "Elmo Único Mítico",
+                  "type": "Elmo Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -19533,12 +20160,11 @@ const catalog = [
                     },
                     {
                       "text": "7,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+3.000 de armadura",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -19559,6 +20185,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "Enquanto lutava lado a lado com Raekor para libertar o campo de trabalho, Joritz recuperou este elmo dentado de um inimigo morto. À medida que sua fama lendária aumentava, o formato peculiar do elmo tornou-se sinônimo de grandes feitos."
                 }
               }
@@ -19577,7 +20204,7 @@ const catalog = [
             "name": "Força do Paraíso",
             "tip": {
               "name": "Malha Rúnica da Força do Paraíso",
-              "type": "Peitoral Lendário",
+              "type": "Peitoral Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -19599,12 +20226,11 @@ const catalog = [
                 },
                 {
                   "text": "7,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "+2.250 da vida máxima",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "Fúria de Sescheron:\n+{15%} de redução de dano",
@@ -19622,19 +20248,25 @@ const catalog = [
                     "assets/maxroll/2231096106.webp"
                   ],
                   "name": "IgniJah",
-                  "title": "",
+                  "cost": "(25/350)",
+                  "title": "Bombardeira Enigma",
                   "lines": [
                     {
-                      "text": "Igni: Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
+                      "text": "Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
                       "tone": "legendary"
                     },
                     {
-                      "text": "Jah: Substitua seu próximo Evadir pela habilidade __Teleporte__ do Mago, teleportando para mais longe, causando mais dano e concedendo implacável.",
+                      "text": "Substitua seu próximo Evadir pela habilidade __Teleporte__ do Mago, teleportando para mais longe, causando mais dano e concedendo implacável.",
                       "tone": "rare"
+                    },
+                    {
+                      "text": "(Excedente: Armazenar Excesso de Oferenda)",
+                      "tone": "muted"
                     }
                   ]
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -19644,7 +20276,7 @@ const catalog = [
                 "name": "Heavenly Strength",
                 "tip": {
                   "name": "Runic Mail of Heavenly Strength",
-                  "type": "Legendary Chest Armor",
+                  "type": "Ancestral Horadric Legendary Chest Armor",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -19666,12 +20298,11 @@ const catalog = [
                     },
                     {
                       "text": "7.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+2,250 Maximum Life",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Sescheron's Fury:\n+{15%} Damage Reduction",
@@ -19689,19 +20320,25 @@ const catalog = [
                         "assets/maxroll/2231096106.webp"
                       ],
                       "name": "IgniJah",
-                      "title": "",
+                      "cost": "(25/350)",
+                      "title": "Bomber Enigma",
                       "lines": [
                         {
-                          "text": "Igni: Stores Offering every {0.3} seconds. Cast a Non-__Basic__ Skill to gain the stored Offering. (Up to 500 Offering).",
+                          "text": "Stores Offering every {0.3} seconds. Cast a Non-__Basic__ Skill to gain the stored Offering. (Up to 500 Offering).",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Jah: Replace your next Evade with the Sorcerer's __Teleport__ Skill, blinking further, dealing damage, and becoming Unstoppable.",
+                          "text": "Replace your next Evade with the Sorcerer's __Teleport__ Skill, blinking further, dealing damage, and becoming Unstoppable.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Overflow: Store Excess Offering)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -19711,7 +20348,7 @@ const catalog = [
                 "name": "Força do Paraíso",
                 "tip": {
                   "name": "Malha Rúnica da Força do Paraíso",
-                  "type": "Peitoral Lendário",
+                  "type": "Peitoral Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -19733,12 +20370,11 @@ const catalog = [
                     },
                     {
                       "text": "7,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+2.250 da vida máxima",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Fúria de Sescheron:\n+{15%} de redução de dano",
@@ -19756,19 +20392,25 @@ const catalog = [
                         "assets/maxroll/2231096106.webp"
                       ],
                       "name": "IgniJah",
-                      "title": "",
+                      "cost": "(25/350)",
+                      "title": "Bombardeira Enigma",
                       "lines": [
                         {
-                          "text": "Igni: Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
+                          "text": "Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Jah: Substitua seu próximo Evadir pela habilidade __Teleporte__ do Mago, teleportando para mais longe, causando mais dano e concedendo implacável.",
+                          "text": "Substitua seu próximo Evadir pela habilidade __Teleporte__ do Mago, teleportando para mais longe, causando mais dano e concedendo implacável.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Excedente: Armazenar Excesso de Oferenda)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -19787,7 +20429,7 @@ const catalog = [
             "name": "Punhos Devastadores de Gohr",
             "tip": {
               "name": "Punhos Devastadores de Gohr",
-              "type": "Luvas Único Mítico",
+              "type": "Luvas Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -19800,7 +20442,7 @@ const catalog = [
                   "greater": true
                 },
                 {
-                  "text": "x62,5% de multiplicador de dano de acerto crítico",
+                  "text": "x63% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -19813,15 +20455,15 @@ const catalog = [
                 },
                 {
                   "text": "7,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "+75% de dano de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": "\"A construção grosseira destas luvas esconde a força que elas conferem. Gohr claramente não era um artesão, mas seria tolice ignorar o sucesso de seu trabalho.\" – Livro de Acessórios de Berrett"
             },
             "i18n": {
@@ -19831,7 +20473,7 @@ const catalog = [
                 "name": "Gohr's Devastating Grips",
                 "tip": {
                   "name": "Gohr's Devastating Grips",
-                  "type": "Mythic Unique Gloves",
+                  "type": "Ancestral Mythic Unique Gloves",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -19844,7 +20486,7 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x62.5% Critical Strike Damage Multiplier",
+                      "text": "x63% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -19857,15 +20499,15 @@ const catalog = [
                     },
                     {
                       "text": "7.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+75% Critical Strike Damage",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"The brutish construction of these gloves belies the strength they bestow. Gohr was clearly no craftsman, but it would be foolish to ignore the triumph of his work.\" -Barrett's Book of Implements"
                 }
               },
@@ -19875,7 +20517,7 @@ const catalog = [
                 "name": "Punhos Devastadores de Gohr",
                 "tip": {
                   "name": "Punhos Devastadores de Gohr",
-                  "type": "Luvas Único Mítico",
+                  "type": "Luvas Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -19888,7 +20530,7 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x62,5% de multiplicador de dano de acerto crítico",
+                      "text": "x63% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -19901,15 +20543,15 @@ const catalog = [
                     },
                     {
                       "text": "7,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+75% de dano de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"A construção grosseira destas luvas esconde a força que elas conferem. Gohr claramente não era um artesão, mas seria tolice ignorar o sucesso de seu trabalho.\" – Livro de Acessórios de Berrett"
                 }
               }
@@ -19928,7 +20570,7 @@ const catalog = [
             "name": "Vontade de Tibault",
             "tip": {
               "name": "Vontade de Tibault",
-              "type": "Calças Único Mítico",
+              "type": "Calças Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -19938,7 +20580,7 @@ const catalog = [
                 },
                 {
                   "text": "7,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "+1.813 da vida máxima",
@@ -19953,17 +20595,12 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+3.500 de resistência a Física",
-                  "kind": ""
-                },
-                {
                   "text": "Você causa 26% a mais de dano e recebe {25} de regeneração de recurso primário enquanto estiver implacável e por {5} s depois.",
                   "kind": "aspect"
                 },
                 {
                   "text": "+2.250 da vida máxima",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [
@@ -19973,19 +20610,25 @@ const catalog = [
                     "assets/maxroll/2231096074.webp"
                   ],
                   "name": "BacQue",
-                  "title": "",
+                  "cost": "(50/500)",
+                  "title": "Seláquio Fortaleza",
                   "lines": [
                     {
-                      "text": "Bac: Percorra {s1}m.",
+                      "text": "Percorra 50m.",
                       "tone": "legendary"
                     },
                     {
-                      "text": "Que: Invoque a habilidade __Baluarte Terreno__ do Druida por {s1} s, ganhando uma barreira.",
+                      "text": "Invoque a habilidade __Baluarte Terreno__ do Druida por {3} s, ganhando uma barreira.",
                       "tone": "rare"
+                    },
+                    {
+                      "text": "(Excedente: Duração aumentada)",
+                      "tone": "muted"
                     }
                   ]
                 }
               ],
+              "set": null,
               "flavor": "\"Os aprendizes mais jovens pensam que usar armadura pesada no pântano é tolice. Não entendem que nossa armadura é nosso legado. E, sem ele, não somos nada.\"\r\n- Cruzado Pembroke"
             },
             "i18n": {
@@ -19995,7 +20638,7 @@ const catalog = [
                 "name": "Tibault's Will",
                 "tip": {
                   "name": "Tibault's Will",
-                  "type": "Mythic Unique Pants",
+                  "type": "Ancestral Mythic Unique Pants",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -20005,7 +20648,7 @@ const catalog = [
                     },
                     {
                       "text": "7.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+1,813 Maximum Life",
@@ -20020,17 +20663,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3,500 Physical Resistance",
-                      "kind": ""
-                    },
-                    {
                       "text": "You deal 26% increased damage and gain {25} Primary Resource Regeneration while Unstoppable and for {5} seconds after.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+2,250 Maximum Life",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -20040,19 +20678,25 @@ const catalog = [
                         "assets/maxroll/2231096074.webp"
                       ],
                       "name": "BacQue",
-                      "title": "",
+                      "cost": "(50/500)",
+                      "title": "Selachian Fortress",
                       "lines": [
                         {
-                          "text": "Bac: Travel {s1} meters.",
+                          "text": "Travel 50 meters.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Que: Invoke the Druid's __Earthen Bulwark__ Skill for {s1} seconds, granting yourself a Barrier.",
+                          "text": "Invoke the Druid's __Earthen Bulwark__ Skill for {3} seconds, granting yourself a Barrier.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Overflow: Increased Duration)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": "\"The younger apprentices think wearing heavy plate in the swamps is foolish. They fail to understand that our armor is our legacy, and without it we are nothing.\"\r\n- Crusader Pembroke"
                 }
               },
@@ -20062,7 +20706,7 @@ const catalog = [
                 "name": "Vontade de Tibault",
                 "tip": {
                   "name": "Vontade de Tibault",
-                  "type": "Calças Único Mítico",
+                  "type": "Calças Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -20072,7 +20716,7 @@ const catalog = [
                     },
                     {
                       "text": "7,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+1.813 da vida máxima",
@@ -20087,17 +20731,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3.500 de resistência a Física",
-                      "kind": ""
-                    },
-                    {
                       "text": "Você causa 26% a mais de dano e recebe {25} de regeneração de recurso primário enquanto estiver implacável e por {5} s depois.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+2.250 da vida máxima",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -20107,19 +20746,25 @@ const catalog = [
                         "assets/maxroll/2231096074.webp"
                       ],
                       "name": "BacQue",
-                      "title": "",
+                      "cost": "(50/500)",
+                      "title": "Seláquio Fortaleza",
                       "lines": [
                         {
-                          "text": "Bac: Percorra {s1}m.",
+                          "text": "Percorra 50m.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Que: Invoque a habilidade __Baluarte Terreno__ do Druida por {s1} s, ganhando uma barreira.",
+                          "text": "Invoque a habilidade __Baluarte Terreno__ do Druida por {3} s, ganhando uma barreira.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Excedente: Duração aumentada)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": "\"Os aprendizes mais jovens pensam que usar armadura pesada no pântano é tolice. Não entendem que nossa armadura é nosso legado. E, sem ele, não somos nada.\"\r\n- Cruzado Pembroke"
                 }
               }
@@ -20138,7 +20783,7 @@ const catalog = [
             "name": "Frenesi de Batalha",
             "tip": {
               "name": "Sapatos Rúnicos do Frenesi de Batalha",
-              "type": "Botas Lendário",
+              "type": "Botas Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -20160,12 +20805,11 @@ const catalog = [
                 },
                 {
                   "text": "12,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
-                  "text": "+37,5% de velocidade de movimento",
-                  "kind": "tempered",
-                  "greater": true
+                  "text": "+38% de velocidade de movimento",
+                  "kind": "tempered"
                 },
                 {
                   "text": "Fúria de Sescheron:\n+{15%} de redução de dano",
@@ -20177,6 +20821,7 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -20186,7 +20831,7 @@ const catalog = [
                 "name": "Battle-Mad",
                 "tip": {
                   "name": "Battle-Mad Runic Cleats",
-                  "type": "Legendary Boots",
+                  "type": "Ancestral Horadric Legendary Boots",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -20208,12 +20853,11 @@ const catalog = [
                     },
                     {
                       "text": "12.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
-                      "text": "+37.5% Movement Speed",
-                      "kind": "tempered",
-                      "greater": true
+                      "text": "+38% Movement Speed",
+                      "kind": "tempered"
                     },
                     {
                       "text": "Sescheron's Fury:\n+{15%} Damage Reduction",
@@ -20225,6 +20869,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -20234,7 +20879,7 @@ const catalog = [
                 "name": "Frenesi de Batalha",
                 "tip": {
                   "name": "Sapatos Rúnicos do Frenesi de Batalha",
-                  "type": "Botas Lendário",
+                  "type": "Botas Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -20256,12 +20901,11 @@ const catalog = [
                     },
                     {
                       "text": "12,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
-                      "text": "+37,5% de velocidade de movimento",
-                      "kind": "tempered",
-                      "greater": true
+                      "text": "+38% de velocidade de movimento",
+                      "kind": "tempered"
                     },
                     {
                       "text": "Fúria de Sescheron:\n+{15%} de redução de dano",
@@ -20273,6 +20917,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -20291,7 +20936,7 @@ const catalog = [
             "name": "Canalização",
             "tip": {
               "name": "Quebra-ossos da Canalização",
-              "type": "Maça de Duas Mãos Lendário",
+              "type": "Maça de Duas Mãos Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -20313,12 +20958,11 @@ const catalog = [
                 },
                 {
                   "text": "15,0% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "+7,5% de chance de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "Fúria de Sescheron:\n+{20%} de dano",
@@ -20347,6 +20991,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -20356,7 +21001,7 @@ const catalog = [
                 "name": "Channeling",
                 "tip": {
                   "name": "Bonebreaker of Channeling",
-                  "type": "Legendary Two-Handed Mace",
+                  "type": "Ancestral Horadric Legendary Two-Handed Mace",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -20378,12 +21023,11 @@ const catalog = [
                     },
                     {
                       "text": "15.0% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+7.5% Critical Strike Chance",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Sescheron's Fury:\n+{20%} Damage",
@@ -20412,6 +21056,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -20421,7 +21066,7 @@ const catalog = [
                 "name": "Canalização",
                 "tip": {
                   "name": "Quebra-ossos da Canalização",
-                  "type": "Maça de Duas Mãos Lendário",
+                  "type": "Maça de Duas Mãos Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -20443,12 +21088,11 @@ const catalog = [
                     },
                     {
                       "text": "15,0% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+7,5% de chance de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Fúria de Sescheron:\n+{20%} de dano",
@@ -20477,6 +21121,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -20494,8 +21139,8 @@ const catalog = [
             "base": "Amuleto Lendário",
             "name": "Esmagador",
             "tip": {
-              "name": "Olho da Jaguatirica Esmagador do Controle da Raiva",
-              "type": "Amuleto Lendário",
+              "name": "Olho da Jaguatirica Esmagador",
+              "type": "Amuleto Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -20512,32 +21157,23 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x62,5% de multiplicador de dano de acerto crítico",
-                  "kind": ""
-                },
-                {
-                  "text": "+10,6% de chance de acerto crítico",
-                  "kind": ""
-                },
-                {
-                  "text": "+225 de Força",
+                  "text": "x63% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
                   "text": "7,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "9,0% de redução de recarga",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "+1 na contagem do conjunto Crisol do Berserker.",
                   "kind": "horadric"
                 },
                 {
-                  "text": "Sob fortificação, você causa 97,5% a mais de dano.",
+                  "text": "Sob fortificação, você causa 98% a mais de dano.",
                   "kind": "aspect"
                 },
                 {
@@ -20555,6 +21191,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -20563,8 +21200,8 @@ const catalog = [
                 "base": "Legendary Amulet",
                 "name": "Crushing",
                 "tip": {
-                  "name": "Crushing Ocelot's Eye of Anger Management",
-                  "type": "Legendary Amulet",
+                  "name": "Crushing Ocelot's Eye",
+                  "type": "Ancestral Horadric Legendary Amulet",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -20581,32 +21218,23 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62.5% Critical Strike Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+10.6% Critical Strike Chance",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+225 Strength",
+                      "text": "x63% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
                       "text": "7.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "9.0% Cooldown Reduction",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 Set count to Berserker's Crucible.",
                       "kind": "horadric"
                     },
                     {
-                      "text": "While Fortified, you deal 97.5% increased damage.",
+                      "text": "While Fortified, you deal 98% increased damage.",
                       "kind": "aspect"
                     },
                     {
@@ -20624,6 +21252,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -20632,8 +21261,8 @@ const catalog = [
                 "base": "Amuleto Lendário",
                 "name": "Esmagador",
                 "tip": {
-                  "name": "Olho da Jaguatirica Esmagador do Controle da Raiva",
-                  "type": "Amuleto Lendário",
+                  "name": "Olho da Jaguatirica Esmagador",
+                  "type": "Amuleto Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -20650,32 +21279,23 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62,5% de multiplicador de dano de acerto crítico",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+10,6% de chance de acerto crítico",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+225 de Força",
+                      "text": "x63% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
                       "text": "7,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "9,0% de redução de recarga",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 na contagem do conjunto Crisol do Berserker.",
                       "kind": "horadric"
                     },
                     {
-                      "text": "Sob fortificação, você causa 97,5% a mais de dano.",
+                      "text": "Sob fortificação, você causa 98% a mais de dano.",
                       "kind": "aspect"
                     },
                     {
@@ -20693,6 +21313,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -20711,7 +21332,7 @@ const catalog = [
             "name": "Acaso Elemental",
             "tip": {
               "name": "Argola da Vigília Anímica do Acaso Elemental",
-              "type": "Anel Lendário",
+              "type": "Anel Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -20720,11 +21341,11 @@ const catalog = [
                   "greater": true
                 },
                 {
-                  "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                  "text": "x18% de multiplicador de dano de vulnerabilidade",
                   "kind": ""
                 },
                 {
-                  "text": "x31,3% de multiplicador de dano de acerto crítico",
+                  "text": "x31% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -20732,17 +21353,12 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+151 de Força",
-                  "kind": ""
-                },
-                {
                   "text": "7,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "9,0% de redução de recarga",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "+1 na contagem do conjunto Fúria de Secheron.",
@@ -20763,6 +21379,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -20772,7 +21389,7 @@ const catalog = [
                 "name": "Elemental Fate",
                 "tip": {
                   "name": "Soulwatch Hoop of Elemental Fate",
-                  "type": "Legendary Ring",
+                  "type": "Ancestral Horadric Legendary Ring",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -20781,11 +21398,11 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x17.5% Vulnerable Damage Multiplier",
+                      "text": "x18% Vulnerable Damage Multiplier",
                       "kind": ""
                     },
                     {
-                      "text": "x31.3% Critical Strike Damage Multiplier",
+                      "text": "x31% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -20793,17 +21410,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+151 Strength",
-                      "kind": ""
-                    },
-                    {
                       "text": "7.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "9.0% Cooldown Reduction",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 Set count to Secheron's Fury.",
@@ -20824,6 +21436,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -20833,7 +21446,7 @@ const catalog = [
                 "name": "Acaso Elemental",
                 "tip": {
                   "name": "Argola da Vigília Anímica do Acaso Elemental",
-                  "type": "Anel Lendário",
+                  "type": "Anel Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -20842,11 +21455,11 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                      "text": "x18% de multiplicador de dano de vulnerabilidade",
                       "kind": ""
                     },
                     {
-                      "text": "x31,3% de multiplicador de dano de acerto crítico",
+                      "text": "x31% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -20854,17 +21467,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+151 de Força",
-                      "kind": ""
-                    },
-                    {
                       "text": "7,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "9,0% de redução de recarga",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 na contagem do conjunto Fúria de Secheron.",
@@ -20885,6 +21493,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -20903,7 +21512,7 @@ const catalog = [
             "name": "Espancamento",
             "tip": {
               "name": "Argola da Vigília Anímica do Espancamento",
-              "type": "Anel Lendário",
+              "type": "Anel Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -20912,11 +21521,11 @@ const catalog = [
                   "greater": true
                 },
                 {
-                  "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                  "text": "x18% de multiplicador de dano de vulnerabilidade",
                   "kind": ""
                 },
                 {
-                  "text": "x31,3% de multiplicador de dano de acerto crítico",
+                  "text": "x31% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -20925,12 +21534,11 @@ const catalog = [
                 },
                 {
                   "text": "7,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "9,0% de redução de recarga",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "+1 na contagem do conjunto Fúria de Secheron.",
@@ -20951,6 +21559,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -20960,7 +21569,7 @@ const catalog = [
                 "name": "Walloping",
                 "tip": {
                   "name": "Soulwatch Hoop of Walloping",
-                  "type": "Legendary Ring",
+                  "type": "Ancestral Horadric Legendary Ring",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -20969,11 +21578,11 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x17.5% Vulnerable Damage Multiplier",
+                      "text": "x18% Vulnerable Damage Multiplier",
                       "kind": ""
                     },
                     {
-                      "text": "x31.3% Critical Strike Damage Multiplier",
+                      "text": "x31% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -20982,12 +21591,11 @@ const catalog = [
                     },
                     {
                       "text": "7.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "9.0% Cooldown Reduction",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 Set count to Secheron's Fury.",
@@ -21008,6 +21616,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -21017,7 +21626,7 @@ const catalog = [
                 "name": "Espancamento",
                 "tip": {
                   "name": "Argola da Vigília Anímica do Espancamento",
-                  "type": "Anel Lendário",
+                  "type": "Anel Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -21026,11 +21635,11 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                      "text": "x18% de multiplicador de dano de vulnerabilidade",
                       "kind": ""
                     },
                     {
-                      "text": "x31,3% de multiplicador de dano de acerto crítico",
+                      "text": "x31% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -21039,12 +21648,11 @@ const catalog = [
                     },
                     {
                       "text": "7,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "9,0% de redução de recarga",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 na contagem do conjunto Fúria de Secheron.",
@@ -21065,6 +21673,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -21073,19 +21682,23 @@ const catalog = [
           {
             "id": "weapon-2h-b",
             "side": "right",
-            "rarity": "unique",
+            "rarity": "mythic",
             "group": "Equipamentos",
             "image": "assets/maxroll/2952066822.webp",
             "origin": "",
             "source": "",
             "slot": "Arma de duas mãos II",
-            "base": "Espada de Duas Mãos Único",
+            "base": "Espada de Duas Mãos Único Mítico",
             "name": "O Avô",
             "tip": {
               "name": "O Avô",
-              "type": "Espada de Duas Mãos Único",
+              "type": "Espada de Duas Mãos Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
+                {
+                  "text": "Indestrutível",
+                  "kind": "implicit"
+                },
                 {
                   "text": "+34,0% de chance de acerto crítico",
                   "kind": "",
@@ -21100,7 +21713,7 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x62,5% de multiplicador de dano de acerto crítico",
+                  "text": "x63% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -21109,12 +21722,11 @@ const catalog = [
                 },
                 {
                   "text": "15,0% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "+7,5% de chance de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [
@@ -21135,18 +21747,23 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": "Uma linhagem ininterrupta de força inabalável."
             },
             "i18n": {
               "en": {
                 "slot": "Two-Handed Weapon II",
-                "base": "Unique Two-Handed Sword",
+                "base": "Mythic Unique Two-Handed Sword",
                 "name": "The Grandfather",
                 "tip": {
                   "name": "The Grandfather",
-                  "type": "Unique Two-Handed Sword",
+                  "type": "Ancestral Mythic Unique Two-Handed Sword",
                   "power": "900 Item Power",
                   "affixes": [
+                    {
+                      "text": "Indestructible",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "+34.0% Critical Strike Chance",
                       "kind": "",
@@ -21161,7 +21778,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62.5% Critical Strike Damage Multiplier",
+                      "text": "x63% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -21170,12 +21787,11 @@ const catalog = [
                     },
                     {
                       "text": "15.0% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+7.5% Critical Strike Chance",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -21196,18 +21812,23 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "An unbroken lineage of unwavering strength."
                 }
               },
               "pt": {
                 "slot": "Arma de duas mãos II",
-                "base": "Espada de Duas Mãos Único",
+                "base": "Espada de Duas Mãos Único Mítico",
                 "name": "O Avô",
                 "tip": {
                   "name": "O Avô",
-                  "type": "Espada de Duas Mãos Único",
+                  "type": "Espada de Duas Mãos Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
+                    {
+                      "text": "Indestrutível",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "+34,0% de chance de acerto crítico",
                       "kind": "",
@@ -21222,7 +21843,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62,5% de multiplicador de dano de acerto crítico",
+                      "text": "x63% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -21231,12 +21852,11 @@ const catalog = [
                     },
                     {
                       "text": "15,0% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+7,5% de chance de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -21257,6 +21877,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "Uma linhagem ininterrupta de força inabalável."
                 }
               }
@@ -21275,7 +21896,7 @@ const catalog = [
             "name": "Obra-prima de Ramaladni",
             "tip": {
               "name": "Obra-prima de Ramaladni",
-              "type": "Espada Único Mítico",
+              "type": "Espada Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -21296,25 +21917,16 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x12,5% de multiplicador de dano do tipo Física",
-                  "kind": ""
-                },
-                {
-                  "text": "x12,5% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
                   "text": "Habilidades causam 0,65% a mais de dano por ponto de fúria, mas {7%} da fúria é drenada por segundo em combate.",
                   "kind": "aspect"
                 },
                 {
                   "text": "7,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "+3,8% de chance de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [
@@ -21327,6 +21939,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": "\"Sem ele, o vinho é menos doce, a lareira menos quente e nossas lâminas menos afiadas. Nosso irmão de sangue se foi, mas, se for da vontade de Bul-Kathos, nos encontraremos novamente algum dia.\" \r\n- Canção de luto por Ramaladni"
             },
             "i18n": {
@@ -21336,7 +21949,7 @@ const catalog = [
                 "name": "Ramaladni's Magnum Opus",
                 "tip": {
                   "name": "Ramaladni's Magnum Opus",
-                  "type": "Mythic Unique Sword",
+                  "type": "Ancestral Mythic Unique Sword",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -21357,25 +21970,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x12.5% Physical Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x12.5% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
                       "text": "Skills deal 0.65% increased damage per point of Fury you have, but {7%} Fury Drains per second while in combat.",
                       "kind": "aspect"
                     },
                     {
                       "text": "7.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+3.8% Critical Strike Chance",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -21388,6 +21992,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "\"Without him the wine is less sweet, the hearth less warm, and our blades less keen. Our blood brother is gone, but Bul-Kathos willing, we will meet again one day.\"\r\n- Sorrowsong for Ramaladni"
                 }
               },
@@ -21397,7 +22002,7 @@ const catalog = [
                 "name": "Obra-prima de Ramaladni",
                 "tip": {
                   "name": "Obra-prima de Ramaladni",
-                  "type": "Espada Único Mítico",
+                  "type": "Espada Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -21418,25 +22023,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x12,5% de multiplicador de dano do tipo Física",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x12,5% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
                       "text": "Habilidades causam 0,65% a mais de dano por ponto de fúria, mas {7%} da fúria é drenada por segundo em combate.",
                       "kind": "aspect"
                     },
                     {
                       "text": "7,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+3,8% de chance de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -21449,6 +22045,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "\"Sem ele, o vinho é menos doce, a lareira menos quente e nossas lâminas menos afiadas. Nosso irmão de sangue se foi, mas, se for da vontade de Bul-Kathos, nos encontraremos novamente algum dia.\" \r\n- Canção de luto por Ramaladni"
                 }
               }
@@ -21467,7 +22064,7 @@ const catalog = [
             "name": "Golpe Pesado",
             "tip": {
               "name": "Lâmina Obsidiana do Golpe Pesado",
-              "type": "Espada Lendário",
+              "type": "Espada Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -21484,17 +22081,16 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x12,5% de multiplicador de dano do tipo Física",
+                  "text": "x13% de multiplicador de dano do tipo Física",
                   "kind": ""
                 },
                 {
                   "text": "12,5% de dano do tipo Física",
-                  "kind": ""
+                  "kind": "cube"
                 },
                 {
                   "text": "+3,8% de chance de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "Fúria de Sescheron:\n+{10%} de dano",
@@ -21515,6 +22111,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -21524,7 +22121,7 @@ const catalog = [
                 "name": "Heavy Hitting",
                 "tip": {
                   "name": "Heavy Hitting Obsidian Blade",
-                  "type": "Legendary Sword",
+                  "type": "Ancestral Horadric Legendary Sword",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -21541,17 +22138,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x12.5% Physical Damage Multiplier",
+                      "text": "x13% Physical Damage Multiplier",
                       "kind": ""
                     },
                     {
                       "text": "12.5% Physical Damage",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+3.8% Critical Strike Chance",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Sescheron's Fury:\n+{10%} Damage",
@@ -21572,6 +22168,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -21581,7 +22178,7 @@ const catalog = [
                 "name": "Golpe Pesado",
                 "tip": {
                   "name": "Lâmina Obsidiana do Golpe Pesado",
-                  "type": "Espada Lendário",
+                  "type": "Espada Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -21598,17 +22195,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x12,5% de multiplicador de dano do tipo Física",
+                      "text": "x13% de multiplicador de dano do tipo Física",
                       "kind": ""
                     },
                     {
                       "text": "12,5% de dano do tipo Física",
-                      "kind": ""
+                      "kind": "cube"
                     },
                     {
                       "text": "+3,8% de chance de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Fúria de Sescheron:\n+{10%} de dano",
@@ -21629,6 +22225,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -21647,16 +22244,20 @@ const catalog = [
             "name": "Selo da Mente de Diamante",
             "tip": {
               "name": "Selo da Mente de Diamante",
-              "type": "Selo Horádrico Único Mítico",
+              "type": "Selo Horádrico Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
+                {
+                  "text": "Libera {6} espaços de amuleto",
+                  "kind": "implicit"
+                },
                 {
                   "text": "Reduz o número de __amuletos__ necessários para os bônus de conjunto em {1} (até o mínimo de 2).",
                   "kind": "aspect"
                 },
                 {
                   "text": "Crisol do Berserker:\n+{10%} de dano a elites",
-                  "kind": "aspect"
+                  "kind": "horadric"
                 },
                 {
                   "text": "25,0% de dano de acerto crítico",
@@ -21664,10 +22265,11 @@ const catalog = [
                 },
                 {
                   "text": "Fúria de Sescheron:\n+{10%} de dano",
-                  "kind": "aspect"
+                  "kind": "horadric"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": "\"Em cada faceta, precisão. Em cada giro da pedra, uma sinfonia de luz refratada. O quão milagrosas são suas propriedades? Quão empolgantes as possibilidades?\" – Zoltun Kell"
             },
             "i18n": {
@@ -21677,16 +22279,20 @@ const catalog = [
                 "name": "Seal of the Diamond Mind",
                 "tip": {
                   "name": "Seal of the Diamond Mind",
-                  "type": "Mythic Unique Horadric Seal",
+                  "type": "Ancestral Mythic Unique Horadric Seal",
                   "power": "900 Item Power",
                   "affixes": [
+                    {
+                      "text": "Unlocks {6} Charm Slots",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "Reduces the number of __Charms__ needed for Set bonuses by {1} (to a minimum of 2).",
                       "kind": "aspect"
                     },
                     {
                       "text": "Berserker's Crucible:\n+{10%} Elite Damage",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     },
                     {
                       "text": "25.0% Critical Strike Damage",
@@ -21694,10 +22300,11 @@ const catalog = [
                     },
                     {
                       "text": "Sescheron's Fury:\n+{10%} Damage",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"Every facet, precise. Each turn of the stone, a symphony of refracted light. How miraculous the properties? How thrilling the possibilities?\" -Zoltun Kulle"
                 }
               },
@@ -21707,16 +22314,20 @@ const catalog = [
                 "name": "Selo da Mente de Diamante",
                 "tip": {
                   "name": "Selo da Mente de Diamante",
-                  "type": "Selo Horádrico Único Mítico",
+                  "type": "Selo Horádrico Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
+                    {
+                      "text": "Libera {6} espaços de amuleto",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "Reduz o número de __amuletos__ necessários para os bônus de conjunto em {1} (até o mínimo de 2).",
                       "kind": "aspect"
                     },
                     {
                       "text": "Crisol do Berserker:\n+{10%} de dano a elites",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     },
                     {
                       "text": "25,0% de dano de acerto crítico",
@@ -21724,10 +22335,11 @@ const catalog = [
                     },
                     {
                       "text": "Fúria de Sescheron:\n+{10%} de dano",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"Em cada faceta, precisão. Em cada giro da pedra, uma sinfonia de luz refratada. O quão milagrosas são suas propriedades? Quão empolgantes as possibilidades?\" – Zoltun Kell"
                 }
               }
@@ -21755,7 +22367,7 @@ const catalog = [
                 },
                 {
                   "text": "+1 na contagem do conjunto Crisol do Berserker.",
-                  "kind": "aspect"
+                  "kind": "horadric"
                 },
                 {
                   "text": "+20,0% para todos os atributos",
@@ -21768,18 +22380,10 @@ const catalog = [
                 {
                   "text": "Pode equipar mais 1 amuleto Único",
                   "kind": ""
-                },
-                {
-                  "text": "+25 de recurso máximo",
-                  "kind": "",
-                  "greater": true
-                },
-                {
-                  "text": "+2.800 de resistência a Física",
-                  "kind": ""
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -21798,7 +22402,7 @@ const catalog = [
                     },
                     {
                       "text": "+1 Set count to Berserker's Crucible.",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     },
                     {
                       "text": "+20.0% All Stats",
@@ -21811,18 +22415,10 @@ const catalog = [
                     {
                       "text": "Can equip 1 more Unique Charm",
                       "kind": ""
-                    },
-                    {
-                      "text": "+25 Maximum Resource",
-                      "kind": "",
-                      "greater": true
-                    },
-                    {
-                      "text": "+2,800 Physical Resistance",
-                      "kind": ""
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -21841,7 +22437,7 @@ const catalog = [
                     },
                     {
                       "text": "+1 na contagem do conjunto Crisol do Berserker.",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     },
                     {
                       "text": "+20,0% para todos os atributos",
@@ -21854,18 +22450,10 @@ const catalog = [
                     {
                       "text": "Pode equipar mais 1 amuleto Único",
                       "kind": ""
-                    },
-                    {
-                      "text": "+25 de recurso máximo",
-                      "kind": "",
-                      "greater": true
-                    },
-                    {
-                      "text": "+2.800 de resistência a Física",
-                      "kind": ""
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -21888,7 +22476,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Dual Wield__",
+                  "text": "+4 para habilidades de __Marcial__",
                   "kind": "",
                   "greater": true
                 },
@@ -21898,6 +22486,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Crisol do Berserker",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Recebe {30%} de redução de dano durante Berserk."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                  }
+                ]
+              },
               "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
             },
             "i18n": {
@@ -21911,7 +22516,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+4 to __Dual Wield__ Skills",
+                      "text": "+4 to __Martial__ Skills",
                       "kind": "",
                       "greater": true
                     },
@@ -21921,6 +22526,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Berserker's Crucible",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Berserking's damage bonus is increased by 50% and it also grants 20% Cast Speed."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Gain {30%} Damage Reduction while Berserking."
+                      },
+                      {
+                        "req": 5,
+                        "text": "You gain stacking bonuses the longer you stay Berserking:\n {5} seconds - 200% Damage and {30%} Fury Cost Reduction.\n {10} seconds - {10} Fury Per Second and {10%} Cooldown Reduction.\n {20} seconds - Every {5} seconds, trigger a random __Shout__ Skill.\n {60} seconds - 10% increased damage against Elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Each child of Arreat carries in them a fire. It loves to eat and kill, never to be sated. Each of us must tend this fire and take great care in stoking it.\" -Worusk, from the scrolls of Jered Cain"
                 }
               },
@@ -21934,7 +22556,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Dual Wield__",
+                      "text": "+4 para habilidades de __Marcial__",
                       "kind": "",
                       "greater": true
                     },
@@ -21944,6 +22566,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Crisol do Berserker",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Recebe {30%} de redução de dano durante Berserk."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
                 }
               }
@@ -21966,7 +22605,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Dual Wield__",
+                  "text": "+4 para habilidades de __Marcial__",
                   "kind": "",
                   "greater": true
                 },
@@ -21976,6 +22615,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Fúria de Sescheron",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                  }
+                ]
+              },
               "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
             },
             "i18n": {
@@ -21989,7 +22645,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+4 to __Dual Wield__ Skills",
+                      "text": "+4 to __Martial__ Skills",
                       "kind": "",
                       "greater": true
                     },
@@ -21999,6 +22655,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Sescheron's Fury",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "While at or above {100} Fury, you become __Colossal__, losing {25%} Cast Speed but gaining {20%} Character and Skill Size and 80% increased damage."
+                      },
+                      {
+                        "req": 3,
+                        "text": "You gain an additional {10} Fury when hit and 40% Maximum Life."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Your Maximum Fury is increased by {50}. \n __Colossal__ further increases Skill size to {50%}, and damage to 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Barbarian female—exhumed amidst the corpses of two-score Khazra, presumably killed by this female single-handed before she fell. Impaled by five spears.\" -Jered Cain, notes from Bear Tribe dig site"
                 }
               },
@@ -22012,7 +22685,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Dual Wield__",
+                      "text": "+4 para habilidades de __Marcial__",
                       "kind": "",
                       "greater": true
                     },
@@ -22022,6 +22695,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Fúria de Sescheron",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
                 }
               }
@@ -22044,7 +22734,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Dual Wield__",
+                  "text": "+4 para habilidades de __Marcial__",
                   "kind": "",
                   "greater": true
                 },
@@ -22054,6 +22744,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Fúria de Sescheron",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                  }
+                ]
+              },
               "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
             },
             "i18n": {
@@ -22067,7 +22774,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+4 to __Dual Wield__ Skills",
+                      "text": "+4 to __Martial__ Skills",
                       "kind": "",
                       "greater": true
                     },
@@ -22077,6 +22784,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Sescheron's Fury",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "While at or above {100} Fury, you become __Colossal__, losing {25%} Cast Speed but gaining {20%} Character and Skill Size and 80% increased damage."
+                      },
+                      {
+                        "req": 3,
+                        "text": "You gain an additional {10} Fury when hit and 40% Maximum Life."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Your Maximum Fury is increased by {50}. \n __Colossal__ further increases Skill size to {50%}, and damage to 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Barbarian female—exhumed amidst the corpses of two-score Khazra, presumably killed by this female single-handed before she fell. Impaled by five spears.\" -Jered Cain, notes from Bear Tribe dig site"
                 }
               },
@@ -22090,7 +22814,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Dual Wield__",
+                      "text": "+4 para habilidades de __Marcial__",
                       "kind": "",
                       "greater": true
                     },
@@ -22100,6 +22824,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Fúria de Sescheron",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Enquanto estiver com {100} de fúria máxima ou acima, você se torna __Colossal__, perde {25%} de velocidade de lançamento, mas ganha {20%} de tamanho de personagem e habilidade, e 80% a mais de dano."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Você ganha {10} a mais de fúria ao ser atingido e 40% de vida máxima."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Sua fúria máxima aumenta em {50}. \n __Colossal__ aumenta ainda mais o tamanho da habilidade para {50%} e o dano para 500%."
+                      }
+                    ]
+                  },
                   "flavor": "\"Mulher bárbara, exumada em meio a quarenta cadáveres de Khazra, supostamente mortos pela mulher sozinha antes de ela falecer. Empalada por cinco lanças.\" – Jered Cain, registros do sítio arqueológico da Tribo do Urso"
                 }
               }
@@ -22122,7 +22863,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Dual Wield__",
+                  "text": "+4 para habilidades de __Marcial__",
                   "kind": "",
                   "greater": true
                 },
@@ -22132,6 +22873,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Crisol do Berserker",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Recebe {30%} de redução de dano durante Berserk."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                  }
+                ]
+              },
               "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
             },
             "i18n": {
@@ -22145,7 +22903,7 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "+4 to __Dual Wield__ Skills",
+                      "text": "+4 to __Martial__ Skills",
                       "kind": "",
                       "greater": true
                     },
@@ -22155,6 +22913,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Berserker's Crucible",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Berserking's damage bonus is increased by 50% and it also grants 20% Cast Speed."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Gain {30%} Damage Reduction while Berserking."
+                      },
+                      {
+                        "req": 5,
+                        "text": "You gain stacking bonuses the longer you stay Berserking:\n {5} seconds - 200% Damage and {30%} Fury Cost Reduction.\n {10} seconds - {10} Fury Per Second and {10%} Cooldown Reduction.\n {20} seconds - Every {5} seconds, trigger a random __Shout__ Skill.\n {60} seconds - 10% increased damage against Elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Each child of Arreat carries in them a fire. It loves to eat and kill, never to be sated. Each of us must tend this fire and take great care in stoking it.\" -Worusk, from the scrolls of Jered Cain"
                 }
               },
@@ -22168,7 +22943,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Dual Wield__",
+                      "text": "+4 para habilidades de __Marcial__",
                       "kind": "",
                       "greater": true
                     },
@@ -22178,6 +22953,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Crisol do Berserker",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "O bônus de dano de Berserk aumenta em 50% e também concede 20% de velocidade de lançamento."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Recebe {30%} de redução de dano durante Berserk."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Você ganha bônus acumulativos quanto mais tempo permanecer em Berserk:\n {5} s – 200% de dano e {30%} de redução do custo de fúria.\n {10} s – {10} de fúria por segundo e {10%} de redução de recarga.\n {20} s – A cada {5} s, ativa aleatoriamente uma habilidade de __Grito__.\n {60} s - 10% a mais de dano contra elites."
+                      }
+                    ]
+                  },
                   "flavor": "\"Todas as crianças de Arreat carregam um fogo em si. Ele ama comer e matar, insaciável. Cada um de nós precisa cuidar deste fogo, atiçando suas chamas com muito cuidado.\" – Worusk, retirado dos pergaminhos de Jered Cain"
                 }
               }
@@ -22204,7 +22996,7 @@ const catalog = [
                   "kind": "aspect"
                 },
                 {
-                  "text": "+4 para habilidades de __Dual Wield__",
+                  "text": "+4 para habilidades de __Marcial__",
                   "kind": "",
                   "greater": true
                 },
@@ -22214,6 +23006,7 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": "Nove a cada dez avaliadores veriam uma pedra sem graça, de corte grosseiro e cravação simplória. Mas o olho treinado veria além da ilusão imposta pelo artesão Ammuit... e se admiraria com a fonte de magia dentro dela."
             },
             "i18n": {
@@ -22231,7 +23024,7 @@ const catalog = [
                       "kind": "aspect"
                     },
                     {
-                      "text": "+4 to __Dual Wield__ Skills",
+                      "text": "+4 to __Martial__ Skills",
                       "kind": "",
                       "greater": true
                     },
@@ -22241,6 +23034,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "Nine out of ten appraisers would see a dull stone. Crudely cut. Simply set. But a trained eye might see past the illusion placed by its Ammuit craftsman...and marvel at the wellspring of magic within."
                 }
               },
@@ -22258,7 +23052,7 @@ const catalog = [
                       "kind": "aspect"
                     },
                     {
-                      "text": "+4 para habilidades de __Dual Wield__",
+                      "text": "+4 para habilidades de __Marcial__",
                       "kind": "",
                       "greater": true
                     },
@@ -22268,6 +23062,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "Nove a cada dez avaliadores veriam uma pedra sem graça, de corte grosseiro e cravação simplória. Mas o olho treinado veria além da ilusão imposta pelo artesão Ammuit... e se admiraria com a fonte de magia dentro dela."
                 }
               }
@@ -22414,7 +23209,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Percorra {s1}m.",
+                  "text": "Percorra 5m.",
                   "kind": "aspect"
                 }
               ],
@@ -22432,7 +23227,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Travel {s1} meters.",
+                      "text": "Travel 5 meters.",
                       "kind": "aspect"
                     }
                   ],
@@ -22450,7 +23245,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Percorra {s1}m.",
+                      "text": "Percorra 5m.",
                       "kind": "aspect"
                     }
                   ],
@@ -22476,7 +23271,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Invoque a habilidade __Baluarte Terreno__ do Druida por {s1} s, ganhando uma barreira.",
+                  "text": "Invoque a habilidade __Baluarte Terreno__ do Druida por {3} s, ganhando uma barreira.",
                   "kind": "aspect"
                 }
               ],
@@ -22494,7 +23289,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Invoke the Druid's __Earthen Bulwark__ Skill for {s1} seconds, granting yourself a Barrier.",
+                      "text": "Invoke the Druid's __Earthen Bulwark__ Skill for {3} seconds, granting yourself a Barrier.",
                       "kind": "aspect"
                     }
                   ],
@@ -22512,7 +23307,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Invoque a habilidade __Baluarte Terreno__ do Druida por {s1} s, ganhando uma barreira.",
+                      "text": "Invoque a habilidade __Baluarte Terreno__ do Druida por {3} s, ganhando uma barreira.",
                       "kind": "aspect"
                     }
                   ],
@@ -22856,7 +23651,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Explode em um estado de fúria, repelindo inimigos em redor, ganhando 30%[x] a mais de dano e ficando sob efeito de Berserk e implacável por {#} s.",
+                  "text": "Explode em um estado de fúria, repelindo inimigos em redor, ganhando 30% a mais de dano e ficando sob efeito de Berserk e implacável por {#} s.",
                   "kind": "skill"
                 }
               ],
@@ -22873,7 +23668,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Explode into rage, Knocking Back surrounding enemies while gaining 30%[x] increased damage, Berserking, and Unstoppable for {#} seconds.",
+                      "text": "Explode into rage, Knocking Back surrounding enemies while gaining 30% increased damage, Berserking, and Unstoppable for {#} seconds.",
                       "kind": "skill"
                     }
                   ],
@@ -22890,7 +23685,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Explode em um estado de fúria, repelindo inimigos em redor, ganhando 30%[x] a mais de dano e ficando sob efeito de Berserk e implacável por {#} s.",
+                      "text": "Explode em um estado de fúria, repelindo inimigos em redor, ganhando 30% a mais de dano e ficando sob efeito de Berserk e implacável por {#} s.",
                       "kind": "skill"
                     }
                   ],
@@ -24362,7 +25157,7 @@ const catalog = [
       "profile": "hr9ax07q",
       "updated": "2026-12-02 02:28:23",
       "season": "16",
-      "importedAt": "2026-12-02T17:18:04.099Z"
+      "importedAt": "2026-12-02T17:41:57.028Z"
     },
     "intro": [
       {
@@ -24437,7 +25232,7 @@ const catalog = [
               "power": "850 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+2 para habilidades de __Abyss__",
+                  "text": "+2 para habilidades de __Abismo__",
                   "kind": ""
                 },
                 {
@@ -24453,19 +25248,11 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "8,0% de redução de recarga",
-                  "kind": ""
-                },
-                {
-                  "text": "+4 de regeneração de",
-                  "kind": ""
-                },
-                {
                   "text": "+1.500 da vida máxima",
                   "kind": "tempered"
                 },
                 {
-                  "text": "O máximo de acúmulos de Forma de Sombra aumenta em 6. Sua resistência a dano sombrio aumenta em 50%[+].",
+                  "text": "O máximo de acúmulos de Forma de Sombra aumenta em 6. Sua resistência a dano sombrio aumenta em 50%.",
                   "kind": "aspect"
                 }
               ],
@@ -24476,19 +25263,25 @@ const catalog = [
                     "assets/maxroll/2231096072.webp"
                   ],
                   "name": "MoniGar",
-                  "title": "",
+                  "cost": "(100/25)",
+                  "title": "da Vivacidade Precisão",
                   "lines": [
                     {
-                      "text": "Moni: Lance {2} habilidades de __Mobilidade__ ou __Macabras__.",
+                      "text": "Lance {2} habilidades de __Mobilidade__ ou __Macabras__.",
                       "tone": "legendary"
                     },
                     {
-                      "text": "Gar: Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                      "text": "Ganha {8%} de chance de acerto crítico por {5} s, até {10%}.",
                       "tone": "rare"
+                    },
+                    {
+                      "text": "(Excedente: Receba vários acúmulos)",
+                      "tone": "muted"
                     }
                   ]
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -24518,19 +25311,11 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "8.0% Cooldown Reduction",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+4 Regeneration",
-                      "kind": ""
-                    },
-                    {
                       "text": "+1,500 Maximum Life",
                       "kind": "tempered"
                     },
                     {
-                      "text": "Maximum Shadowform stacks increased by 6. Your Shadow Resistance is increased by 50%[+].",
+                      "text": "Maximum Shadowform stacks increased by 6. Your Shadow Resistance is increased by 50%.",
                       "kind": "aspect"
                     }
                   ],
@@ -24541,19 +25326,25 @@ const catalog = [
                         "assets/maxroll/2231096072.webp"
                       ],
                       "name": "MoniGar",
-                      "title": "",
+                      "cost": "(100/25)",
+                      "title": "Alacrity Precision",
                       "lines": [
                         {
-                          "text": "Moni: Cast {2} __Mobility__ or __Macabre__ Skills.",
+                          "text": "Cast {2} __Mobility__ or __Macabre__ Skills.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Gar: Gain {s1}% Critical Strike Chance for {5} seconds, up to {10%}.",
+                          "text": "Gain {8%} Critical Strike Chance for {5} seconds, up to {10%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Overflow: Gain Multiple Stacks)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -24567,7 +25358,7 @@ const catalog = [
                   "power": "850 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+2 para habilidades de __Abyss__",
+                      "text": "+2 para habilidades de __Abismo__",
                       "kind": ""
                     },
                     {
@@ -24583,19 +25374,11 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "8,0% de redução de recarga",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+4 de regeneração de",
-                      "kind": ""
-                    },
-                    {
                       "text": "+1.500 da vida máxima",
                       "kind": "tempered"
                     },
                     {
-                      "text": "O máximo de acúmulos de Forma de Sombra aumenta em 6. Sua resistência a dano sombrio aumenta em 50%[+].",
+                      "text": "O máximo de acúmulos de Forma de Sombra aumenta em 6. Sua resistência a dano sombrio aumenta em 50%.",
                       "kind": "aspect"
                     }
                   ],
@@ -24606,19 +25389,25 @@ const catalog = [
                         "assets/maxroll/2231096072.webp"
                       ],
                       "name": "MoniGar",
-                      "title": "",
+                      "cost": "(100/25)",
+                      "title": "da Vivacidade Precisão",
                       "lines": [
                         {
-                          "text": "Moni: Lance {2} habilidades de __Mobilidade__ ou __Macabras__.",
+                          "text": "Lance {2} habilidades de __Mobilidade__ ou __Macabras__.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Gar: Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                          "text": "Ganha {8%} de chance de acerto crítico por {5} s, até {10%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Excedente: Receba vários acúmulos)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -24657,18 +25446,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+2 para habilidades de __Defensive__",
-                  "kind": ""
-                },
-                {
-                  "text": "+2.274 de resistência a Sombra",
-                  "kind": ""
-                },
-                {
-                  "text": "+324 de resistência a todos os elementos",
-                  "kind": ""
-                },
-                {
                   "text": "+1.500 da vida máxima",
                   "kind": "tempered"
                 },
@@ -24684,19 +25461,25 @@ const catalog = [
                     "assets/maxroll/2231096143.webp"
                   ],
                   "name": "CirQua",
-                  "title": "",
+                  "cost": "(300/50)",
+                  "title": "Letárgica Passo Eólico",
                   "lines": [
                     {
-                      "text": "Cir: Lance {5} habilidades, depois fique exausto por {3} s.",
+                      "text": "Lance {5} habilidades, depois fique exausto por {3} s.",
                       "tone": "legendary"
                     },
                     {
-                      "text": "Qua: Receba {10%} de velocidade de movimento por {s1} s, até um máximo de {50%}.",
+                      "text": "Receba {10%} de velocidade de movimento por {30} s, até um máximo de {50%}.",
                       "tone": "rare"
+                    },
+                    {
+                      "text": "(Excedente: Duração aumentada)",
+                      "tone": "muted"
                     }
                   ]
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -24726,18 +25509,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+2 to __Defensive__ Skills",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+2,274 Shadow Resistance",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+324 Resistance to All Elements",
-                      "kind": ""
-                    },
-                    {
                       "text": "+1,500 Maximum Life",
                       "kind": "tempered"
                     },
@@ -24753,19 +25524,25 @@ const catalog = [
                         "assets/maxroll/2231096143.webp"
                       ],
                       "name": "CirQua",
-                      "title": "",
+                      "cost": "(300/50)",
+                      "title": "Lethargic Wind Walk",
                       "lines": [
                         {
-                          "text": "Cir: Cast {5} Skills then become exhausted for {3} seconds.",
+                          "text": "Cast {5} Skills then become exhausted for {3} seconds.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Qua: Gain {10%} Movement Speed for {s1} seconds, up to {50%}.",
+                          "text": "Gain {10%} Movement Speed for {30} seconds, up to {50%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Overflow: Increased Duration)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -24795,18 +25572,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+2 para habilidades de __Defensive__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+2.274 de resistência a Sombra",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+324 de resistência a todos os elementos",
-                      "kind": ""
-                    },
-                    {
                       "text": "+1.500 da vida máxima",
                       "kind": "tempered"
                     },
@@ -24822,19 +25587,25 @@ const catalog = [
                         "assets/maxroll/2231096143.webp"
                       ],
                       "name": "CirQua",
-                      "title": "",
+                      "cost": "(300/50)",
+                      "title": "Letárgica Passo Eólico",
                       "lines": [
                         {
-                          "text": "Cir: Lance {5} habilidades, depois fique exausto por {3} s.",
+                          "text": "Lance {5} habilidades, depois fique exausto por {3} s.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Qua: Receba {10%} de velocidade de movimento por {s1} s, até um máximo de {50%}.",
+                          "text": "Receba {10%} de velocidade de movimento por {30} s, até um máximo de {50%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Excedente: Duração aumentada)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -24873,22 +25644,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x20% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
-                  "text": "+8,5% de chance de acerto crítico",
-                  "kind": ""
-                },
-                {
-                  "text": "+149 de Determinação",
-                  "kind": ""
-                },
-                {
-                  "text": "+1.830 da vida máxima",
-                  "kind": ""
-                },
-                {
                   "text": "+50% de dano de acerto crítico",
                   "kind": "tempered"
                 },
@@ -24898,6 +25653,7 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -24927,22 +25683,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x20% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+8.5% Critical Strike Chance",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+149 Willpower",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+1,830 Maximum Life",
-                      "kind": ""
-                    },
-                    {
                       "text": "+50% Critical Strike Damage",
                       "kind": "tempered"
                     },
@@ -24952,6 +25692,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -24981,22 +25722,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x20% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+8,5% de chance de acerto crítico",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+149 de Determinação",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+1.830 da vida máxima",
-                      "kind": ""
-                    },
-                    {
                       "text": "+50% de dano de acerto crítico",
                       "kind": "tempered"
                     },
@@ -25006,6 +25731,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -25044,18 +25770,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+2 para habilidades de __Basic__",
-                  "kind": ""
-                },
-                {
-                  "text": "+2.274 de resistência a Sombra",
-                  "kind": ""
-                },
-                {
-                  "text": "+324 de resistência a todos os elementos",
-                  "kind": ""
-                },
-                {
                   "text": "+1.500 da vida máxima",
                   "kind": "tempered"
                 },
@@ -25082,6 +25796,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -25111,18 +25826,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+2 to __Basic__ Skills",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+2,274 Shadow Resistance",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+324 Resistance to All Elements",
-                      "kind": ""
-                    },
-                    {
                       "text": "+1,500 Maximum Life",
                       "kind": "tempered"
                     },
@@ -25149,6 +25852,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -25178,18 +25882,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+2 para habilidades de __Basic__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+2.274 de resistência a Sombra",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+324 de resistência a todos os elementos",
-                      "kind": ""
-                    },
-                    {
                       "text": "+1.500 da vida máxima",
                       "kind": "tempered"
                     },
@@ -25216,6 +25908,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -25242,7 +25935,7 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+2 para habilidades de __Occult__",
+                  "text": "+2 para habilidades de __Ocultismo__",
                   "kind": ""
                 },
                 {
@@ -25254,27 +25947,16 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+980 de armadura",
-                  "kind": ""
-                },
-                {
-                  "text": "+2.274 de resistência a Sombra",
-                  "kind": ""
-                },
-                {
-                  "text": "+324 de resistência a todos os elementos",
-                  "kind": ""
-                },
-                {
-                  "text": "8,0% de redução de recarga de ____",
+                  "text": "8,0% de redução de recarga de __Mobilidade__",
                   "kind": "tempered"
                 },
                 {
-                  "text": "Seu Golpe Brutal máximo aumenta em #.",
+                  "text": "Seu Golpe Brutal máximo aumenta em 3.",
                   "kind": "aspect"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -25304,27 +25986,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+980 Armor",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+2,274 Shadow Resistance",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+324 Resistance to All Elements",
-                      "kind": ""
-                    },
-                    {
-                      "text": "8.0% ____ Cooldown Reduction",
+                      "text": "8.0% __Mobility__ Cooldown Reduction",
                       "kind": "tempered"
                     },
                     {
-                      "text": "Your Maximum Overpower is increased by #.",
+                      "text": "Your Maximum Overpower is increased by 3.",
                       "kind": "aspect"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -25342,7 +26013,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+2 para habilidades de __Occult__",
+                      "text": "+2 para habilidades de __Ocultismo__",
                       "kind": ""
                     },
                     {
@@ -25354,27 +26025,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+980 de armadura",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+2.274 de resistência a Sombra",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+324 de resistência a todos os elementos",
-                      "kind": ""
-                    },
-                    {
-                      "text": "8,0% de redução de recarga de ____",
+                      "text": "8,0% de redução de recarga de __Mobilidade__",
                       "kind": "tempered"
                     },
                     {
-                      "text": "Seu Golpe Brutal máximo aumenta em #.",
+                      "text": "Seu Golpe Brutal máximo aumenta em 3.",
                       "kind": "aspect"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -25397,7 +26057,7 @@ const catalog = [
               "power": "850 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+2 para habilidades de __Occult__",
+                  "text": "+2 para habilidades de __Ocultismo__",
                   "kind": ""
                 },
                 {
@@ -25410,26 +26070,6 @@ const catalog = [
                 },
                 {
                   "text": "x24% de multiplicador de dano do tipo Sombra",
-                  "kind": ""
-                },
-                {
-                  "text": "+2 para todas as habilidades",
-                  "kind": ""
-                },
-                {
-                  "text": "+2 para habilidades de __Abyss__",
-                  "kind": ""
-                },
-                {
-                  "text": "x20% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
-                  "text": "+8,0% de velocidade de ataque",
-                  "kind": ""
-                },
-                {
-                  "text": "+8,5% de chance de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -25451,6 +26091,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -25480,26 +26121,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+2 to All Skills",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+2 to __Abyss__ Skills",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x20% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+8.0% Attack Speed",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+8.5% Critical Strike Chance",
-                      "kind": ""
-                    },
-                    {
                       "text": "+1,500 Maximum Life",
                       "kind": "tempered"
                     },
@@ -25518,6 +26139,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -25531,7 +26153,7 @@ const catalog = [
                   "power": "850 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+2 para habilidades de __Occult__",
+                      "text": "+2 para habilidades de __Ocultismo__",
                       "kind": ""
                     },
                     {
@@ -25544,26 +26166,6 @@ const catalog = [
                     },
                     {
                       "text": "x24% de multiplicador de dano do tipo Sombra",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+2 para todas as habilidades",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+2 para habilidades de __Abyss__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x20% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+8,0% de velocidade de ataque",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+8,5% de chance de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -25585,6 +26187,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -25623,18 +26226,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+1.225 da vida máxima",
-                  "kind": ""
-                },
-                {
-                  "text": "+99 de Determinação",
-                  "kind": ""
-                },
-                {
-                  "text": "+5,0% de chance de acerto crítico",
-                  "kind": ""
-                },
-                {
                   "text": "6,0% de redução de recarga",
                   "kind": "tempered"
                 },
@@ -25653,6 +26244,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -25682,18 +26274,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+1,225 Maximum Life",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+99 Willpower",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+5.0% Critical Strike Chance",
-                      "kind": ""
-                    },
-                    {
                       "text": "6.0% Cooldown Reduction",
                       "kind": "tempered"
                     },
@@ -25712,6 +26292,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -25741,18 +26322,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+1.225 da vida máxima",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+99 de Determinação",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+5,0% de chance de acerto crítico",
-                      "kind": ""
-                    },
-                    {
                       "text": "6,0% de redução de recarga",
                       "kind": "tempered"
                     },
@@ -25771,6 +26340,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -25809,18 +26379,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+1.225 da vida máxima",
-                  "kind": ""
-                },
-                {
-                  "text": "+99 de Determinação",
-                  "kind": ""
-                },
-                {
-                  "text": "+5,0% de chance de acerto crítico",
-                  "kind": ""
-                },
-                {
                   "text": "6,0% de redução de recarga",
                   "kind": "tempered"
                 },
@@ -25839,6 +26397,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -25868,18 +26427,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+1,225 Maximum Life",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+99 Willpower",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+5.0% Critical Strike Chance",
-                      "kind": ""
-                    },
-                    {
                       "text": "6.0% Cooldown Reduction",
                       "kind": "tempered"
                     },
@@ -25898,6 +26445,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -25927,18 +26475,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+1.225 da vida máxima",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+99 de Determinação",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+5,0% de chance de acerto crítico",
-                      "kind": ""
-                    },
-                    {
                       "text": "6,0% de redução de recarga",
                       "kind": "tempered"
                     },
@@ -25957,6 +26493,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -25995,14 +26532,6 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x20% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
-                  "text": "x20% de multiplicador de dano do tipo Sombra",
-                  "kind": ""
-                },
-                {
                   "text": "+16,0% de velocidade de ataque",
                   "kind": "tempered"
                 },
@@ -26029,6 +26558,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -26058,14 +26588,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x20% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x20% Shadow Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
                       "text": "+16.0% Attack Speed",
                       "kind": "tempered"
                     },
@@ -26092,6 +26614,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -26121,14 +26644,6 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x20% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x20% de multiplicador de dano do tipo Sombra",
-                      "kind": ""
-                    },
-                    {
                       "text": "+16,0% de velocidade de ataque",
                       "kind": "tempered"
                     },
@@ -26155,6 +26670,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -26163,61 +26679,76 @@ const catalog = [
           {
             "id": "seal",
             "side": "",
-            "rarity": "legendary",
+            "rarity": "magic",
             "group": "Talismãs",
             "image": "assets/maxroll/3708723295.webp",
             "origin": "",
             "source": "",
             "slot": "Selo",
-            "base": "Selo Horádrico Lendário",
-            "name": "Selo Horádrico Lendário",
+            "base": "Selo Horádrico Mágico",
+            "name": "Selo Horádrico Lendário da Salvaguarda",
             "tip": {
-              "name": "Selo Horádrico Lendário",
-              "type": "Selo Horádrico Lendário",
+              "name": "Selo Horádrico Lendário da Salvaguarda",
+              "type": "Selo Horádrico Mágico",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
+                  "text": "Libera {5} espaços de amuleto",
+                  "kind": "implicit"
+                },
+                {
                   "text": "Massacre:\n+{15,0} de redução de dano recebido de elites.",
-                  "kind": "aspect"
+                  "kind": "horadric"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
               "en": {
                 "slot": "Seal",
-                "base": "Legendary Horadric Seal",
-                "name": "Legendary Horadric Seal",
+                "base": "Magic Horadric Seal",
+                "name": "Legendary Horadric Seal of Safeguarding",
                 "tip": {
-                  "name": "Legendary Horadric Seal",
-                  "type": "Legendary Horadric Seal",
+                  "name": "Legendary Horadric Seal of Safeguarding",
+                  "type": "Magic Horadric Seal",
                   "power": "900 Item Power",
                   "affixes": [
                     {
+                      "text": "Unlocks {5} Charm Slots",
+                      "kind": "implicit"
+                    },
+                    {
                       "text": "Slaughter:\n+{15.0} Damage Reduction from Elites",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
               "pt": {
                 "slot": "Selo",
-                "base": "Selo Horádrico Lendário",
-                "name": "Selo Horádrico Lendário",
+                "base": "Selo Horádrico Mágico",
+                "name": "Selo Horádrico Lendário da Salvaguarda",
                 "tip": {
-                  "name": "Selo Horádrico Lendário",
-                  "type": "Selo Horádrico Lendário",
+                  "name": "Selo Horádrico Lendário da Salvaguarda",
+                  "type": "Selo Horádrico Mágico",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
+                      "text": "Libera {5} espaços de amuleto",
+                      "kind": "implicit"
+                    },
+                    {
                       "text": "Massacre:\n+{15,0} de redução de dano recebido de elites.",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -26240,6 +26771,19 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [],
               "sockets": [],
+              "set": {
+                "name": "Massacre",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "+{#} de redução de dano \n x{#} de dano."
+                  },
+                  {
+                    "req": 3,
+                    "text": "+{#} de redução de dano de elites\n x{#} de dano a elites"
+                  }
+                ]
+              },
               "flavor": "\"A vida é, quase sempre, apenas carne dominada pelo instinto. Um corpo patético, apenas Mlor. Ao meu ver, é mais efetivo se desassociar dele.\" – Zoltun Kell"
             },
             "i18n": {
@@ -26253,6 +26797,19 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Slaughter",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "+{#} Damage Reduction \n x{#} Damage"
+                      },
+                      {
+                        "req": 3,
+                        "text": "+{#} Damage Reduction from Elites\n x{#} Damage to Elites"
+                      }
+                    ]
+                  },
                   "flavor": "\"Life can be most often characterized as meat ruled by instinct. Dumb flesh, Mlor alone. Disassembly is the most efficient, I find.\" -Zoltun Kulle"
                 }
               },
@@ -26266,6 +26823,19 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Massacre",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "+{#} de redução de dano \n x{#} de dano."
+                      },
+                      {
+                        "req": 3,
+                        "text": "+{#} de redução de dano de elites\n x{#} de dano a elites"
+                      }
+                    ]
+                  },
                   "flavor": "\"A vida é, quase sempre, apenas carne dominada pelo instinto. Um corpo patético, apenas Mlor. Ao meu ver, é mais efetivo se desassociar dele.\" – Zoltun Kell"
                 }
               }
@@ -26288,6 +26858,19 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [],
               "sockets": [],
+              "set": {
+                "name": "Massacre",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "+{#} de redução de dano \n x{#} de dano."
+                  },
+                  {
+                    "req": 3,
+                    "text": "+{#} de redução de dano de elites\n x{#} de dano a elites"
+                  }
+                ]
+              },
               "flavor": "\"A vida é, quase sempre, apenas carne dominada pelo instinto. Um corpo patético, apenas Mlor. Ao meu ver, é mais efetivo se desassociar dele.\" – Zoltun Kell"
             },
             "i18n": {
@@ -26301,6 +26884,19 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Slaughter",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "+{#} Damage Reduction \n x{#} Damage"
+                      },
+                      {
+                        "req": 3,
+                        "text": "+{#} Damage Reduction from Elites\n x{#} Damage to Elites"
+                      }
+                    ]
+                  },
                   "flavor": "\"Life can be most often characterized as meat ruled by instinct. Dumb flesh, Mlor alone. Disassembly is the most efficient, I find.\" -Zoltun Kulle"
                 }
               },
@@ -26314,6 +26910,19 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Massacre",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "+{#} de redução de dano \n x{#} de dano."
+                      },
+                      {
+                        "req": 3,
+                        "text": "+{#} de redução de dano de elites\n x{#} de dano a elites"
+                      }
+                    ]
+                  },
                   "flavor": "\"A vida é, quase sempre, apenas carne dominada pelo instinto. Um corpo patético, apenas Mlor. Ao meu ver, é mais efetivo se desassociar dele.\" – Zoltun Kell"
                 }
               }
@@ -26336,6 +26945,19 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [],
               "sockets": [],
+              "set": {
+                "name": "Massacre",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "+{#} de redução de dano \n x{#} de dano."
+                  },
+                  {
+                    "req": 3,
+                    "text": "+{#} de redução de dano de elites\n x{#} de dano a elites"
+                  }
+                ]
+              },
               "flavor": "\"A vida é, quase sempre, apenas carne dominada pelo instinto. Um corpo patético, apenas Mlor. Ao meu ver, é mais efetivo se desassociar dele.\" – Zoltun Kell"
             },
             "i18n": {
@@ -26349,6 +26971,19 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Slaughter",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "+{#} Damage Reduction \n x{#} Damage"
+                      },
+                      {
+                        "req": 3,
+                        "text": "+{#} Damage Reduction from Elites\n x{#} Damage to Elites"
+                      }
+                    ]
+                  },
                   "flavor": "\"Life can be most often characterized as meat ruled by instinct. Dumb flesh, Mlor alone. Disassembly is the most efficient, I find.\" -Zoltun Kulle"
                 }
               },
@@ -26362,6 +26997,19 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Massacre",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "+{#} de redução de dano \n x{#} de dano."
+                      },
+                      {
+                        "req": 3,
+                        "text": "+{#} de redução de dano de elites\n x{#} de dano a elites"
+                      }
+                    ]
+                  },
                   "flavor": "\"A vida é, quase sempre, apenas carne dominada pelo instinto. Um corpo patético, apenas Mlor. Ao meu ver, é mais efetivo se desassociar dele.\" – Zoltun Kell"
                 }
               }
@@ -26384,6 +27032,23 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [],
               "sockets": [],
+              "set": {
+                "name": "Rito do Incógnito",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                  },
+                  {
+                    "req": 3,
+                    "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                  }
+                ]
+              },
               "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
             },
             "i18n": {
@@ -26397,6 +27062,23 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Rite of the Nameless",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Casting a __Sigil__ Skill begins a Ritual for {60} seconds that grants 100% damage which intensifies up to 200% as the Ritual nears its end. Completing __Sigils__ progresses the Ritual by {6} seconds and when the timer ends your next __Sigil__ Skill unleashes the Power Within, making your __Occult__ Skills free to cast for {6} seconds."
+                      },
+                      {
+                        "req": 3,
+                        "text": "The Ritual grants {20%} Damage Reduction that intensifies with the Ritual up to {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Casting a __Sigil__ Skill now creates all Base __Sigil__ Skills at once. You deal 200% increased damage to enemies in Base __Sigil__ Skills, doubled while the Power Within is unleashed."
+                      }
+                    ]
+                  },
                   "flavor": "\"You believe you Horadrim are the hope of humanity? No. You are feckless, self-absorbed traitors—unwilling to sully your hands with what is truly necessary.\" -The Nameless"
                 }
               },
@@ -26410,6 +27092,23 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Rito do Incógnito",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                      },
+                      {
+                        "req": 3,
+                        "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                      }
+                    ]
+                  },
                   "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
                 }
               }
@@ -26432,6 +27131,23 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [],
               "sockets": [],
+              "set": {
+                "name": "Rito do Incógnito",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                  },
+                  {
+                    "req": 3,
+                    "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                  }
+                ]
+              },
               "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
             },
             "i18n": {
@@ -26445,6 +27161,23 @@ const catalog = [
                   "power": "900 Item Power",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Rite of the Nameless",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Casting a __Sigil__ Skill begins a Ritual for {60} seconds that grants 100% damage which intensifies up to 200% as the Ritual nears its end. Completing __Sigils__ progresses the Ritual by {6} seconds and when the timer ends your next __Sigil__ Skill unleashes the Power Within, making your __Occult__ Skills free to cast for {6} seconds."
+                      },
+                      {
+                        "req": 3,
+                        "text": "The Ritual grants {20%} Damage Reduction that intensifies with the Ritual up to {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Casting a __Sigil__ Skill now creates all Base __Sigil__ Skills at once. You deal 200% increased damage to enemies in Base __Sigil__ Skills, doubled while the Power Within is unleashed."
+                      }
+                    ]
+                  },
                   "flavor": "\"You believe you Horadrim are the hope of humanity? No. You are feckless, self-absorbed traitors—unwilling to sully your hands with what is truly necessary.\" -The Nameless"
                 }
               },
@@ -26458,82 +27191,24 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [],
                   "sockets": [],
+                  "set": {
+                    "name": "Rito do Incógnito",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                      },
+                      {
+                        "req": 3,
+                        "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                      }
+                    ]
+                  },
                   "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
-                }
-              }
-            }
-          },
-          {
-            "id": "charm6",
-            "side": "",
-            "rarity": "set",
-            "group": "Talismãs",
-            "image": "assets/maxroll/2496812525.webp",
-            "origin": "",
-            "source": "",
-            "slot": "Berloque 6",
-            "base": "Amuleto de Conjunto",
-            "name": "Berá da Sombra de Harash",
-            "tip": {
-              "name": "Berá da Sombra de Harash",
-              "type": "Amuleto de Conjunto",
-              "power": "900 de Poder do Item",
-              "affixes": [
-                {
-                  "text": "+3 para habilidades de __Abyss__",
-                  "kind": ""
-                },
-                {
-                  "text": "+2.800 de resistência a Fogo",
-                  "kind": ""
-                }
-              ],
-              "sockets": [],
-              "flavor": "\"Foi minha ira que atraiu os demônios para o nosso mundo. Agora só resta o medo. As sombras consomem minha mente quando a noite cai. Preciso confrontá-las. Comandá-las!\" – Jere Harash"
-            },
-            "i18n": {
-              "en": {
-                "slot": "Charm 6",
-                "base": "Set Charm",
-                "name": "Berú of Harash's Shadow",
-                "tip": {
-                  "name": "Berú of Harash's Shadow",
-                  "type": "Set Charm",
-                  "power": "900 Item Power",
-                  "affixes": [
-                    {
-                      "text": "+3 to __Abyss__ Skills",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+2,800 Fire Resistance",
-                      "kind": ""
-                    }
-                  ],
-                  "sockets": [],
-                  "flavor": "\"It was my rage which first called demons to our world. Now I have only fear. Shadows tear at my mind by night. I must confront them. Command them!\" -Jere Harash"
-                }
-              },
-              "pt": {
-                "slot": "Berloque 6",
-                "base": "Amuleto de Conjunto",
-                "name": "Berá da Sombra de Harash",
-                "tip": {
-                  "name": "Berá da Sombra de Harash",
-                  "type": "Amuleto de Conjunto",
-                  "power": "900 de Poder do Item",
-                  "affixes": [
-                    {
-                      "text": "+3 para habilidades de __Abyss__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+2.800 de resistência a Fogo",
-                      "kind": ""
-                    }
-                  ],
-                  "sockets": [],
-                  "flavor": "\"Foi minha ira que atraiu os demônios para o nosso mundo. Agora só resta o medo. As sombras consomem minha mente quando a noite cai. Preciso confrontá-las. Comandá-las!\" – Jere Harash"
                 }
               }
             }
@@ -26617,7 +27292,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                  "text": "Ganha {2%} de chance de acerto crítico por {5} s, até {10%}.",
                   "kind": "aspect"
                 }
               ],
@@ -26635,7 +27310,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Gain {s1}% Critical Strike Chance for {5} seconds, up to {10%}.",
+                      "text": "Gain {2%} Critical Strike Chance for {5} seconds, up to {10%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -26653,7 +27328,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                      "text": "Ganha {2%} de chance de acerto crítico por {5} s, até {10%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -26741,7 +27416,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Receba {10%} de velocidade de movimento por {s1} s, até um máximo de {50%}.",
+                  "text": "Receba {10%} de velocidade de movimento por {5} s, até um máximo de {50%}.",
                   "kind": "aspect"
                 }
               ],
@@ -26759,7 +27434,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Gain {10%} Movement Speed for {s1} seconds, up to {50%}.",
+                      "text": "Gain {10%} Movement Speed for {5} seconds, up to {50%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -26777,7 +27452,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Receba {10%} de velocidade de movimento por {s1} s, até um máximo de {50%}.",
+                      "text": "Receba {10%} de velocidade de movimento por {5} s, até um máximo de {50%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -26929,7 +27604,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Atravessa as sombras do Inferno para emergir no local selecionado, ganhando {4} acúmulos de Forma de Sombra assim como 50%[x] a mais de velocidade de movimento que reduz ao longo de {#} s.",
+                  "text": "Atravessa as sombras do Inferno para emergir no local selecionado, ganhando {4} acúmulos de Forma de Sombra assim como 50% a mais de velocidade de movimento que reduz ao longo de {#} s.",
                   "kind": "skill"
                 }
               ],
@@ -26946,7 +27621,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Step through the shadows of Hell to emerge at the target location, gaining {4} stacks of Shadowform as well as 50%[x] increased Movement Speed which decays over {#} seconds.",
+                      "text": "Step through the shadows of Hell to emerge at the target location, gaining {4} stacks of Shadowform as well as 50% increased Movement Speed which decays over {#} seconds.",
                       "kind": "skill"
                     }
                   ],
@@ -26963,7 +27638,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Atravessa as sombras do Inferno para emergir no local selecionado, ganhando {4} acúmulos de Forma de Sombra assim como 50%[x] a mais de velocidade de movimento que reduz ao longo de {#} s.",
+                      "text": "Atravessa as sombras do Inferno para emergir no local selecionado, ganhando {4} acúmulos de Forma de Sombra assim como 50% a mais de velocidade de movimento que reduz ao longo de {#} s.",
                       "kind": "skill"
                     }
                   ],
@@ -27679,11 +28354,11 @@ const catalog = [
             "name": "Capota de Suplício Maléfico",
             "tip": {
               "name": "Capota de Suplício Maléfico",
-              "type": "Elmo Único",
+              "type": "Elmo Único Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Abyss__",
+                  "text": "+4 para habilidades de __Abismo__",
                   "kind": ""
                 },
                 {
@@ -27699,25 +28374,12 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+4 para __Condenação__",
-                  "kind": ""
-                },
-                {
-                  "text": "Maldição condena inimigos, mantendo a Maldição e causando 175% do dano de __Condenação__ a cada segundo até eles morrerem. __Condenação__ causa 175% a mais de dano.",
+                  "text": "Maldição condena inimigos, mantendo a Maldição e causando 200% do dano de __Condenação__ a cada segundo até eles morrerem. __Condenação__ causa 175% a mais de dano.",
                   "kind": "aspect"
                 },
                 {
-                  "text": "10,0% de redução de recarga",
-                  "kind": ""
-                },
-                {
-                  "text": "+5 de regeneração de",
-                  "kind": ""
-                },
-                {
                   "text": "+2.250 da vida máxima",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [
@@ -27727,19 +28389,25 @@ const catalog = [
                     "assets/maxroll/2231096139.webp"
                   ],
                   "name": "IgniOhm",
-                  "title": "",
+                  "cost": "(25/600)",
+                  "title": "Bombardeira Chamado às Armas",
                   "lines": [
                     {
-                      "text": "Igni: Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
+                      "text": "Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
                       "tone": "legendary"
                     },
                     {
-                      "text": "Ohm: Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {s1} s.",
+                      "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {6} s.",
                       "tone": "rare"
+                    },
+                    {
+                      "text": "(Excedente: Duração aumentada)",
+                      "tone": "muted"
                     }
                   ]
                 }
               ],
+              "set": null,
               "flavor": "\"Os condenados não caem de uma vez. Eles perduram, hesitam em propósito e então se desfazem. A respiração encurta. A vontade se corrói. A sorte os abandona. Quando a morte finalmente chega, está apenas atrasada.\" -Senhor da Guerra Bartuc"
             },
             "i18n": {
@@ -27749,7 +28417,7 @@ const catalog = [
                 "name": "Cowl of Malefic Torment",
                 "tip": {
                   "name": "Cowl of Malefic Torment",
-                  "type": "Unique Helm",
+                  "type": "Ancestral Unique Helm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -27769,25 +28437,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+4 to __Doom__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "Hex dooms enemies, maintaining the Hex and dealing 175% of __Doom's__ damage every second until they die. __Doom__ deals 175% increased damage.",
+                      "text": "Hex dooms enemies, maintaining the Hex and dealing 200% of __Doom's__ damage every second until they die. __Doom__ deals 175% increased damage.",
                       "kind": "aspect"
                     },
                     {
-                      "text": "10.0% Cooldown Reduction",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+5 Regeneration",
-                      "kind": ""
-                    },
-                    {
                       "text": "+2,250 Maximum Life",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -27797,19 +28452,25 @@ const catalog = [
                         "assets/maxroll/2231096139.webp"
                       ],
                       "name": "IgniOhm",
-                      "title": "",
+                      "cost": "(25/600)",
+                      "title": "Bomber Call to Arms",
                       "lines": [
                         {
-                          "text": "Igni: Stores Offering every {0.3} seconds. Cast a Non-__Basic__ Skill to gain the stored Offering. (Up to 500 Offering).",
+                          "text": "Stores Offering every {0.3} seconds. Cast a Non-__Basic__ Skill to gain the stored Offering. (Up to 500 Offering).",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Ohm: Invoke the Barbarian's __War Cry__ Skill, increasing your damage dealt by {7.5%} for {s1} seconds.",
+                          "text": "Invoke the Barbarian's __War Cry__ Skill, increasing your damage dealt by {7.5%} for {6} seconds.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Overflow: Increased Duration)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": "\"The doomed do not fall at once. They linger, falter in purpose, and then unravel. Breath shortens. Will erodes. Fortune abandons them. When death finally comes, 'tis merely overdue.\" -Warlord Bartuc"
                 }
               },
@@ -27819,11 +28480,11 @@ const catalog = [
                 "name": "Capota de Suplício Maléfico",
                 "tip": {
                   "name": "Capota de Suplício Maléfico",
-                  "type": "Elmo Único",
+                  "type": "Elmo Único Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Abyss__",
+                      "text": "+4 para habilidades de __Abismo__",
                       "kind": ""
                     },
                     {
@@ -27839,25 +28500,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+4 para __Condenação__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "Maldição condena inimigos, mantendo a Maldição e causando 175% do dano de __Condenação__ a cada segundo até eles morrerem. __Condenação__ causa 175% a mais de dano.",
+                      "text": "Maldição condena inimigos, mantendo a Maldição e causando 200% do dano de __Condenação__ a cada segundo até eles morrerem. __Condenação__ causa 175% a mais de dano.",
                       "kind": "aspect"
                     },
                     {
-                      "text": "10,0% de redução de recarga",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+5 de regeneração de",
-                      "kind": ""
-                    },
-                    {
                       "text": "+2.250 da vida máxima",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -27867,19 +28515,25 @@ const catalog = [
                         "assets/maxroll/2231096139.webp"
                       ],
                       "name": "IgniOhm",
-                      "title": "",
+                      "cost": "(25/600)",
+                      "title": "Bombardeira Chamado às Armas",
                       "lines": [
                         {
-                          "text": "Igni: Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
+                          "text": "Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Ohm: Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {s1} s.",
+                          "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {6} s.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Excedente: Duração aumentada)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": "\"Os condenados não caem de uma vez. Eles perduram, hesitam em propósito e então se desfazem. A respiração encurta. A vontade se corrói. A sorte os abandona. Quando a morte finalmente chega, está apenas atrasada.\" -Senhor da Guerra Bartuc"
                 }
               }
@@ -27898,7 +28552,7 @@ const catalog = [
             "name": "Nefasta",
             "tip": {
               "name": "Malha Rúnica Nefasta",
-              "type": "Peitoral Lendário",
+              "type": "Peitoral Lendário Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -27918,21 +28572,8 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+3 para habilidades de __Defensive__",
-                  "kind": ""
-                },
-                {
-                  "text": "+3.500 de resistência a Sombra",
-                  "kind": ""
-                },
-                {
-                  "text": "+500 de resistência a todos os elementos",
-                  "kind": ""
-                },
-                {
                   "text": "+2.250 da vida máxima",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "Enquanto você estiver na Forma de Sombra, todo o dano direto recebido será convertido em dano sombrio e terá 40% de chance de roubar implacável de seu atacante. Enquanto você tiver furtividade, projéteis pequenos atravessarão você sem causar dano.",
@@ -27946,19 +28587,25 @@ const catalog = [
                     "assets/maxroll/2231096072.webp"
                   ],
                   "name": "CirGar",
-                  "title": "",
+                  "cost": "(300/25)",
+                  "title": "Letárgica Precisão",
                   "lines": [
                     {
-                      "text": "Cir: Lance {5} habilidades, depois fique exausto por {3} s.",
+                      "text": "Lance {5} habilidades, depois fique exausto por {3} s.",
                       "tone": "legendary"
                     },
                     {
-                      "text": "Gar: Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                      "text": "Ganha {24%} de chance de acerto crítico por {5} s, até {10%}.",
                       "tone": "rare"
+                    },
+                    {
+                      "text": "(Excedente: Receba vários acúmulos)",
+                      "tone": "muted"
                     }
                   ]
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -27968,7 +28615,7 @@ const catalog = [
                 "name": "Nefarious",
                 "tip": {
                   "name": "Nefarious Runic Mail",
-                  "type": "Legendary Chest Armor",
+                  "type": "Ancestral Legendary Chest Armor",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -27988,21 +28635,8 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3 to __Defensive__ Skills",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+3,500 Shadow Resistance",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+500 Resistance to All Elements",
-                      "kind": ""
-                    },
-                    {
                       "text": "+2,250 Maximum Life",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "While you have Shadowform, all incoming Direct Damage is converted into Shadow Damage and has a 40% chance to steal Unstoppable from your attacker. While you have Stealth, Small Missiles pass through you harmlessly.",
@@ -28016,19 +28650,25 @@ const catalog = [
                         "assets/maxroll/2231096072.webp"
                       ],
                       "name": "CirGar",
-                      "title": "",
+                      "cost": "(300/25)",
+                      "title": "Lethargic Precision",
                       "lines": [
                         {
-                          "text": "Cir: Cast {5} Skills then become exhausted for {3} seconds.",
+                          "text": "Cast {5} Skills then become exhausted for {3} seconds.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Gar: Gain {s1}% Critical Strike Chance for {5} seconds, up to {10%}.",
+                          "text": "Gain {24%} Critical Strike Chance for {5} seconds, up to {10%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Overflow: Gain Multiple Stacks)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -28038,7 +28678,7 @@ const catalog = [
                 "name": "Nefasta",
                 "tip": {
                   "name": "Malha Rúnica Nefasta",
-                  "type": "Peitoral Lendário",
+                  "type": "Peitoral Lendário Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -28058,21 +28698,8 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3 para habilidades de __Defensive__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+3.500 de resistência a Sombra",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+500 de resistência a todos os elementos",
-                      "kind": ""
-                    },
-                    {
                       "text": "+2.250 da vida máxima",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Enquanto você estiver na Forma de Sombra, todo o dano direto recebido será convertido em dano sombrio e terá 40% de chance de roubar implacável de seu atacante. Enquanto você tiver furtividade, projéteis pequenos atravessarão você sem causar dano.",
@@ -28086,19 +28713,25 @@ const catalog = [
                         "assets/maxroll/2231096072.webp"
                       ],
                       "name": "CirGar",
-                      "title": "",
+                      "cost": "(300/25)",
+                      "title": "Letárgica Precisão",
                       "lines": [
                         {
-                          "text": "Cir: Lance {5} habilidades, depois fique exausto por {3} s.",
+                          "text": "Lance {5} habilidades, depois fique exausto por {3} s.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Gar: Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                          "text": "Ganha {24%} de chance de acerto crítico por {5} s, até {10%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Excedente: Receba vários acúmulos)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -28117,11 +28750,11 @@ const catalog = [
             "name": "Manoplas do Devorador de Medo",
             "tip": {
               "name": "Manoplas do Devorador de Medo",
-              "type": "Luvas Único",
+              "type": "Luvas Único Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "x87,5% de multiplicador de dano de acerto crítico",
+                  "text": "x88% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -28137,32 +28770,16 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x25% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
-                  "text": "+10,6% de chance de acerto crítico",
-                  "kind": ""
-                },
-                {
-                  "text": "+225 de Determinação",
-                  "kind": ""
-                },
-                {
-                  "text": "+2.750 da vida máxima",
-                  "kind": ""
-                },
-                {
                   "text": "Causar dano a inimigos com uma habilidade não __básica__ os marca por {3} s. Quando uma habilidade __básica__ acertar um inimigo marcado pela primeira vez, o dano da habilidade __básica__ é ecoado em todos os inimigos marcados, causando 125% a mais de dano.",
                   "kind": "aspect"
                 },
                 {
                   "text": "+75% de dano de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": "Criadas a partir dos fragmentos da carapaça de Duriel. Usar estas luvas ou ser vítima delas provoca uma sensação agoniante equivalente a cortar as mãos em mil cacos de vidro."
             },
             "i18n": {
@@ -28172,11 +28789,11 @@ const catalog = [
                 "name": "Paingorger's Gauntlets",
                 "tip": {
                   "name": "Paingorger's Gauntlets",
-                  "type": "Unique Gloves",
+                  "type": "Ancestral Unique Gloves",
                   "power": "900 Item Power",
                   "affixes": [
                     {
-                      "text": "x87.5% Critical Strike Damage Multiplier",
+                      "text": "x88% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -28192,32 +28809,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x25% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+10.6% Critical Strike Chance",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+225 Willpower",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+2,750 Maximum Life",
-                      "kind": ""
-                    },
-                    {
                       "text": "Damaging enemies with a Non-__Basic__ Skill cast marks them for {3} seconds. When a __Basic__ Skill first hits a marked enemy, the __Basic__ Skill's damage is echoed to all marked enemies, dealing 125% increased damage.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+75% Critical Strike Damage",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "Crafted from fragments of Duriel's carapace, wearing these gloves, or being struck by them, causes an agonizing sensation akin to pushing one's hands through a thousand shards of glass."
                 }
               },
@@ -28227,11 +28828,11 @@ const catalog = [
                 "name": "Manoplas do Devorador de Medo",
                 "tip": {
                   "name": "Manoplas do Devorador de Medo",
-                  "type": "Luvas Único",
+                  "type": "Luvas Único Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "x87,5% de multiplicador de dano de acerto crítico",
+                      "text": "x88% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -28247,32 +28848,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x25% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+10,6% de chance de acerto crítico",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+225 de Determinação",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+2.750 da vida máxima",
-                      "kind": ""
-                    },
-                    {
                       "text": "Causar dano a inimigos com uma habilidade não __básica__ os marca por {3} s. Quando uma habilidade __básica__ acertar um inimigo marcado pela primeira vez, o dano da habilidade __básica__ é ecoado em todos os inimigos marcados, causando 125% a mais de dano.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+75% de dano de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "Criadas a partir dos fragmentos da carapaça de Duriel. Usar estas luvas ou ser vítima delas provoca uma sensação agoniante equivalente a cortar as mãos em mil cacos de vidro."
                 }
               }
@@ -28291,7 +28876,7 @@ const catalog = [
             "name": "Força do Paraíso",
             "tip": {
               "name": "Perneiras Rúnicas da Força do Paraíso",
-              "type": "Calças Lendário",
+              "type": "Calças Lendário Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -28311,21 +28896,8 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+3 para habilidades de __Basic__",
-                  "kind": ""
-                },
-                {
-                  "text": "+3.500 de resistência a Sombra",
-                  "kind": ""
-                },
-                {
-                  "text": "+500 de resistência a todos os elementos",
-                  "kind": ""
-                },
-                {
                   "text": "+2.250 da vida máxima",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "Ao empunhar uma arma de duas mãos, ganha 30% de redução de dano.",
@@ -28350,6 +28922,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -28359,7 +28932,7 @@ const catalog = [
                 "name": "Heavenly Strength",
                 "tip": {
                   "name": "Runic Leggings of Heavenly Strength",
-                  "type": "Legendary Pants",
+                  "type": "Ancestral Legendary Pants",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -28379,21 +28952,8 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3 to __Basic__ Skills",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+3,500 Shadow Resistance",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+500 Resistance to All Elements",
-                      "kind": ""
-                    },
-                    {
                       "text": "+2,250 Maximum Life",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "While wielding a Two-Handed Weapon, gain 30% Damage Reduction.",
@@ -28418,6 +28978,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -28427,7 +28988,7 @@ const catalog = [
                 "name": "Força do Paraíso",
                 "tip": {
                   "name": "Perneiras Rúnicas da Força do Paraíso",
-                  "type": "Calças Lendário",
+                  "type": "Calças Lendário Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -28447,21 +29008,8 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3 para habilidades de __Basic__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+3.500 de resistência a Sombra",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+500 de resistência a todos os elementos",
-                      "kind": ""
-                    },
-                    {
                       "text": "+2.250 da vida máxima",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Ao empunhar uma arma de duas mãos, ganha 30% de redução de dano.",
@@ -28486,6 +29034,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -28504,11 +29053,11 @@ const catalog = [
             "name": "Maré",
             "tip": {
               "name": "Sapatos Rúnicos da Maré",
-              "type": "Botas Lendário",
+              "type": "Botas Lendário Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Occult__",
+                  "text": "+4 para habilidades de __Ocultismo__",
                   "kind": ""
                 },
                 {
@@ -28524,28 +29073,16 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+30% de velocidade de movimento",
-                  "kind": ""
+                  "text": "12,0% de redução de recarga de __Mobilidade__",
+                  "kind": "tempered"
                 },
                 {
-                  "text": "+3.500 de resistência a Sombra",
-                  "kind": ""
-                },
-                {
-                  "text": "+500 de resistência a todos os elementos",
-                  "kind": ""
-                },
-                {
-                  "text": "12,0% de redução de recarga de ____",
-                  "kind": "tempered",
-                  "greater": true
-                },
-                {
-                  "text": "Seu Golpe Brutal máximo aumenta em #.",
+                  "text": "Seu Golpe Brutal máximo aumenta em 3.",
                   "kind": "aspect"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -28555,7 +29092,7 @@ const catalog = [
                 "name": "Tidal",
                 "tip": {
                   "name": "Tidal Runic Cleats",
-                  "type": "Legendary Boots",
+                  "type": "Ancestral Legendary Boots",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -28575,28 +29112,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+30% Movement Speed",
-                      "kind": ""
+                      "text": "12.0% __Mobility__ Cooldown Reduction",
+                      "kind": "tempered"
                     },
                     {
-                      "text": "+3,500 Shadow Resistance",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+500 Resistance to All Elements",
-                      "kind": ""
-                    },
-                    {
-                      "text": "12.0% ____ Cooldown Reduction",
-                      "kind": "tempered",
-                      "greater": true
-                    },
-                    {
-                      "text": "Your Maximum Overpower is increased by #.",
+                      "text": "Your Maximum Overpower is increased by 3.",
                       "kind": "aspect"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -28606,11 +29131,11 @@ const catalog = [
                 "name": "Maré",
                 "tip": {
                   "name": "Sapatos Rúnicos da Maré",
-                  "type": "Botas Lendário",
+                  "type": "Botas Lendário Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Occult__",
+                      "text": "+4 para habilidades de __Ocultismo__",
                       "kind": ""
                     },
                     {
@@ -28626,28 +29151,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+30% de velocidade de movimento",
-                      "kind": ""
+                      "text": "12,0% de redução de recarga de __Mobilidade__",
+                      "kind": "tempered"
                     },
                     {
-                      "text": "+3.500 de resistência a Sombra",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+500 de resistência a todos os elementos",
-                      "kind": ""
-                    },
-                    {
-                      "text": "12,0% de redução de recarga de ____",
-                      "kind": "tempered",
-                      "greater": true
-                    },
-                    {
-                      "text": "Seu Golpe Brutal máximo aumenta em #.",
+                      "text": "Seu Golpe Brutal máximo aumenta em 3.",
                       "kind": "aspect"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -28666,15 +29179,15 @@ const catalog = [
             "name": "Pedra Hemática",
             "tip": {
               "name": "Pedra Hemática",
-              "type": "Amuleto Único",
+              "type": "Amuleto Único Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Occult__",
+                  "text": "+4 para habilidades de __Ocultismo__",
                   "kind": ""
                 },
                 {
-                  "text": "x62,5% de multiplicador de dano de acerto crítico",
+                  "text": "x63% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -28686,33 +29199,12 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+3 para todas as habilidades",
-                  "kind": ""
-                },
-                {
-                  "text": "+3 para habilidades de __Abyss__",
-                  "kind": ""
-                },
-                {
-                  "text": "x25% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
-                  "text": "+12,5% de velocidade de ataque",
-                  "kind": ""
-                },
-                {
-                  "text": "+10,6% de chance de acerto crítico",
-                  "kind": ""
-                },
-                {
                   "text": "Os bônus de __Comando de Valloch__ e de __Estilhaço de Ritualista__ e seus __Fragmentos__ têm 154% a mais de potência. Suas habilidades de __Ocultismo__ causam 60% a mais de dano.",
                   "kind": "aspect"
                 },
                 {
                   "text": "+2.250 da vida máxima",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [
@@ -28725,6 +29217,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": "O bruxo encarou a pedra de sangue até seus olhos serem abrasados por um conhecimento terrível. Ele sentiu uma corrente infernal despertar em suas veias: uma praga de visões, malícia e comando sobre o oculto."
             },
             "i18n": {
@@ -28734,7 +29227,7 @@ const catalog = [
                 "name": "The Hemat Stone",
                 "tip": {
                   "name": "The Hemat Stone",
-                  "type": "Unique Amulet",
+                  "type": "Ancestral Unique Amulet",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -28742,7 +29235,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62.5% Critical Strike Damage Multiplier",
+                      "text": "x63% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -28754,33 +29247,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3 to All Skills",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+3 to __Abyss__ Skills",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x25% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+12.5% Attack Speed",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+10.6% Critical Strike Chance",
-                      "kind": ""
-                    },
-                    {
                       "text": "Bonuses from __Command Valloch__ and the __Ritualist Shard__ and its __Fragments__ have 154% increased Potency. Your __Occult__ Skills deal 60% increased damage.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+2,250 Maximum Life",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -28793,6 +29265,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "The warlock stared into the blood-stone until his eyes were scorched with dread knowledge. He felt an infernal current awaken in his veins—a plague of visions, malice, and command over the occult."
                 }
               },
@@ -28802,15 +29275,15 @@ const catalog = [
                 "name": "Pedra Hemática",
                 "tip": {
                   "name": "Pedra Hemática",
-                  "type": "Amuleto Único",
+                  "type": "Amuleto Único Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Occult__",
+                      "text": "+4 para habilidades de __Ocultismo__",
                       "kind": ""
                     },
                     {
-                      "text": "x62,5% de multiplicador de dano de acerto crítico",
+                      "text": "x63% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -28822,33 +29295,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3 para todas as habilidades",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+3 para habilidades de __Abyss__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x25% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+12,5% de velocidade de ataque",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+10,6% de chance de acerto crítico",
-                      "kind": ""
-                    },
-                    {
                       "text": "Os bônus de __Comando de Valloch__ e de __Estilhaço de Ritualista__ e seus __Fragmentos__ têm 154% a mais de potência. Suas habilidades de __Ocultismo__ causam 60% a mais de dano.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+2.250 da vida máxima",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -28861,6 +29313,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "O bruxo encarou a pedra de sangue até seus olhos serem abrasados por um conhecimento terrível. Ele sentiu uma corrente infernal despertar em suas veias: uma praga de visões, malícia e comando sobre o oculto."
                 }
               }
@@ -28879,7 +29332,7 @@ const catalog = [
             "name": "Calamidade",
             "tip": {
               "name": "Argola da Vigília Anímica da Calamidade",
-              "type": "Anel Lendário",
+              "type": "Anel Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -28887,33 +29340,20 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x43,8% de multiplicador de dano de acerto crítico",
+                  "text": "x44% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
-                  "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                  "text": "x18% de multiplicador de dano de vulnerabilidade",
                   "kind": ""
                 },
                 {
-                  "text": "x12,5% de multiplicador de dano do tipo Sombra",
-                  "kind": ""
-                },
-                {
-                  "text": "+1.813 da vida máxima",
-                  "kind": ""
-                },
-                {
-                  "text": "+151 de Determinação",
-                  "kind": ""
-                },
-                {
-                  "text": "+6,3% de chance de acerto crítico",
+                  "text": "x13% de multiplicador de dano do tipo Sombra",
                   "kind": ""
                 },
                 {
                   "text": "9,0% de redução de recarga",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "+1 na contagem do conjunto Sombra de Harash.",
@@ -28934,6 +29374,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -28943,7 +29384,7 @@ const catalog = [
                 "name": "Calamity",
                 "tip": {
                   "name": "Soulwatch Hoop of Calamity",
-                  "type": "Legendary Ring",
+                  "type": "Ancestral Horadric Legendary Ring",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -28951,33 +29392,20 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x43.8% Critical Strike Damage Multiplier",
+                      "text": "x44% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
-                      "text": "x17.5% Vulnerable Damage Multiplier",
+                      "text": "x18% Vulnerable Damage Multiplier",
                       "kind": ""
                     },
                     {
-                      "text": "x12.5% Shadow Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+1,813 Maximum Life",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+151 Willpower",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+6.3% Critical Strike Chance",
+                      "text": "x13% Shadow Damage Multiplier",
                       "kind": ""
                     },
                     {
                       "text": "9.0% Cooldown Reduction",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 Set count to Shadow of Harash.",
@@ -28998,6 +29426,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -29007,7 +29436,7 @@ const catalog = [
                 "name": "Calamidade",
                 "tip": {
                   "name": "Argola da Vigília Anímica da Calamidade",
-                  "type": "Anel Lendário",
+                  "type": "Anel Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -29015,33 +29444,20 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x43,8% de multiplicador de dano de acerto crítico",
+                      "text": "x44% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
-                      "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                      "text": "x18% de multiplicador de dano de vulnerabilidade",
                       "kind": ""
                     },
                     {
-                      "text": "x12,5% de multiplicador de dano do tipo Sombra",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+1.813 da vida máxima",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+151 de Determinação",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+6,3% de chance de acerto crítico",
+                      "text": "x13% de multiplicador de dano do tipo Sombra",
                       "kind": ""
                     },
                     {
                       "text": "9,0% de redução de recarga",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 na contagem do conjunto Sombra de Harash.",
@@ -29062,6 +29478,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -29080,7 +29497,7 @@ const catalog = [
             "name": "Nascer da Lua",
             "tip": {
               "name": "Argola da Vigília Anímica do Nascer da Lua",
-              "type": "Anel Lendário",
+              "type": "Anel Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -29088,33 +29505,20 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x43,8% de multiplicador de dano de acerto crítico",
+                  "text": "x44% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
-                  "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                  "text": "x18% de multiplicador de dano de vulnerabilidade",
                   "kind": ""
                 },
                 {
-                  "text": "x12,5% de multiplicador de dano do tipo Sombra",
-                  "kind": ""
-                },
-                {
-                  "text": "+1.813 da vida máxima",
-                  "kind": ""
-                },
-                {
-                  "text": "+151 de Determinação",
-                  "kind": ""
-                },
-                {
-                  "text": "+6,3% de chance de acerto crítico",
+                  "text": "x13% de multiplicador de dano do tipo Sombra",
                   "kind": ""
                 },
                 {
                   "text": "9,0% de redução de recarga",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "+1 na contagem do conjunto Sombra de Harash.",
@@ -29135,6 +29539,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -29144,7 +29549,7 @@ const catalog = [
                 "name": "Moonrise",
                 "tip": {
                   "name": "Soulwatch Hoop of the Moonrise",
-                  "type": "Legendary Ring",
+                  "type": "Ancestral Horadric Legendary Ring",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -29152,33 +29557,20 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x43.8% Critical Strike Damage Multiplier",
+                      "text": "x44% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
-                      "text": "x17.5% Vulnerable Damage Multiplier",
+                      "text": "x18% Vulnerable Damage Multiplier",
                       "kind": ""
                     },
                     {
-                      "text": "x12.5% Shadow Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+1,813 Maximum Life",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+151 Willpower",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+6.3% Critical Strike Chance",
+                      "text": "x13% Shadow Damage Multiplier",
                       "kind": ""
                     },
                     {
                       "text": "9.0% Cooldown Reduction",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 Set count to Shadow of Harash.",
@@ -29199,6 +29591,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -29208,7 +29601,7 @@ const catalog = [
                 "name": "Nascer da Lua",
                 "tip": {
                   "name": "Argola da Vigília Anímica do Nascer da Lua",
-                  "type": "Anel Lendário",
+                  "type": "Anel Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -29216,33 +29609,20 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x43,8% de multiplicador de dano de acerto crítico",
+                      "text": "x44% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
-                      "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                      "text": "x18% de multiplicador de dano de vulnerabilidade",
                       "kind": ""
                     },
                     {
-                      "text": "x12,5% de multiplicador de dano do tipo Sombra",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+1.813 da vida máxima",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+151 de Determinação",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+6,3% de chance de acerto crítico",
+                      "text": "x13% de multiplicador de dano do tipo Sombra",
                       "kind": ""
                     },
                     {
                       "text": "9,0% de redução de recarga",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 na contagem do conjunto Sombra de Harash.",
@@ -29263,6 +29643,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -29281,7 +29662,7 @@ const catalog = [
             "name": "Avassalador",
             "tip": {
               "name": "Parashu Avassalador",
-              "type": "Machado de Duas Mãos Lendário",
+              "type": "Machado de Duas Mãos Lendário Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -29289,7 +29670,7 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x62,5% de multiplicador de dano de acerto crítico",
+                  "text": "x63% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -29301,17 +29682,8 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x25% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
-                  "text": "x25% de multiplicador de dano do tipo Sombra",
-                  "kind": ""
-                },
-                {
                   "text": "+24,0% de velocidade de ataque",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "Habilidades de __Ocultismo__ causam 14,00% a mais de dano contra inimigos de elite para cada acúmulo de Golpe Brutal que você possui. Esse bônus é dobrado se o inimigo estiver amaldiçoado.",
@@ -29336,6 +29708,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -29345,7 +29718,7 @@ const catalog = [
                 "name": "Overwhelming",
                 "tip": {
                   "name": "Overwhelming Parashu",
-                  "type": "Legendary Two-Handed Axe",
+                  "type": "Ancestral Legendary Two-Handed Axe",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -29353,7 +29726,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62.5% Critical Strike Damage Multiplier",
+                      "text": "x63% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -29365,17 +29738,8 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x25% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x25% Shadow Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
                       "text": "+24.0% Attack Speed",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "__Occult__ Skills deal 14.00% increased damage against Elite enemies per stack of Overpower you have. This bonus is doubled if the enemy is Hexed.",
@@ -29400,6 +29764,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -29409,7 +29774,7 @@ const catalog = [
                 "name": "Avassalador",
                 "tip": {
                   "name": "Parashu Avassalador",
-                  "type": "Machado de Duas Mãos Lendário",
+                  "type": "Machado de Duas Mãos Lendário Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -29417,7 +29782,7 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x62,5% de multiplicador de dano de acerto crítico",
+                      "text": "x63% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -29429,17 +29794,8 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x25% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x25% de multiplicador de dano do tipo Sombra",
-                      "kind": ""
-                    },
-                    {
                       "text": "+24,0% de velocidade de ataque",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Habilidades de __Ocultismo__ causam 14,00% a mais de dano contra inimigos de elite para cada acúmulo de Golpe Brutal que você possui. Esse bônus é dobrado se o inimigo estiver amaldiçoado.",
@@ -29464,6 +29820,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -29479,19 +29836,23 @@ const catalog = [
             "source": "",
             "slot": "Selo",
             "base": "Selo Horádrico Lendário",
-            "name": "Selo Horádrico Lendário",
+            "name": "Empyrian Serpent",
             "tip": {
-              "name": "Selo Horádrico Lendário",
-              "type": "Selo Horádrico Lendário",
+              "name": "Empyrian Serpent",
+              "type": "Selo Horádrico Lendário Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
+                {
+                  "text": "Libera {6} espaços de amuleto",
+                  "kind": "implicit"
+                },
                 {
                   "text": "25,0% de dano de acerto crítico",
                   "kind": ""
                 },
                 {
                   "text": "Sombra de Harash:\n+{#} de dano de habilidades __Abissais__.",
-                  "kind": "aspect"
+                  "kind": "horadric"
                 },
                 {
                   "text": "+{1} espaço de amuleto.",
@@ -29499,25 +29860,30 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
               "en": {
                 "slot": "Seal",
                 "base": "Legendary Horadric Seal",
-                "name": "Legendary Horadric Seal",
+                "name": "Empyrian Serpent",
                 "tip": {
-                  "name": "Legendary Horadric Seal",
-                  "type": "Legendary Horadric Seal",
+                  "name": "Empyrian Serpent",
+                  "type": "Ancestral Legendary Horadric Seal",
                   "power": "900 Item Power",
                   "affixes": [
+                    {
+                      "text": "Unlocks {6} Charm Slots",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "25.0% Critical Strike Damage",
                       "kind": ""
                     },
                     {
                       "text": "Shadow of Harash:\n+{#} __Abyss__ Skill Damage",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     },
                     {
                       "text": "+{1} Charm Slot",
@@ -29525,25 +29891,30 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
               "pt": {
                 "slot": "Selo",
                 "base": "Selo Horádrico Lendário",
-                "name": "Selo Horádrico Lendário",
+                "name": "Empyrian Serpent",
                 "tip": {
-                  "name": "Selo Horádrico Lendário",
-                  "type": "Selo Horádrico Lendário",
+                  "name": "Empyrian Serpent",
+                  "type": "Selo Horádrico Lendário Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
+                    {
+                      "text": "Libera {6} espaços de amuleto",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "25,0% de dano de acerto crítico",
                       "kind": ""
                     },
                     {
                       "text": "Sombra de Harash:\n+{#} de dano de habilidades __Abissais__.",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     },
                     {
                       "text": "+{1} espaço de amuleto.",
@@ -29551,6 +29922,7 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -29573,7 +29945,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+3 para habilidades de __Abyss__",
+                  "text": "+3 para habilidades de __Abismo__",
                   "kind": ""
                 },
                 {
@@ -29582,6 +29954,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Rito do Incógnito",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                  },
+                  {
+                    "req": 3,
+                    "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                  }
+                ]
+              },
               "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
             },
             "i18n": {
@@ -29604,6 +29993,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Rite of the Nameless",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Casting a __Sigil__ Skill begins a Ritual for {60} seconds that grants 100% damage which intensifies up to 200% as the Ritual nears its end. Completing __Sigils__ progresses the Ritual by {6} seconds and when the timer ends your next __Sigil__ Skill unleashes the Power Within, making your __Occult__ Skills free to cast for {6} seconds."
+                      },
+                      {
+                        "req": 3,
+                        "text": "The Ritual grants {20%} Damage Reduction that intensifies with the Ritual up to {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Casting a __Sigil__ Skill now creates all Base __Sigil__ Skills at once. You deal 200% increased damage to enemies in Base __Sigil__ Skills, doubled while the Power Within is unleashed."
+                      }
+                    ]
+                  },
                   "flavor": "\"You believe you Horadrim are the hope of humanity? No. You are feckless, self-absorbed traitors—unwilling to sully your hands with what is truly necessary.\" -The Nameless"
                 }
               },
@@ -29617,7 +30023,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+3 para habilidades de __Abyss__",
+                      "text": "+3 para habilidades de __Abismo__",
                       "kind": ""
                     },
                     {
@@ -29626,6 +30032,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Rito do Incógnito",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                      },
+                      {
+                        "req": 3,
+                        "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                      }
+                    ]
+                  },
                   "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
                 }
               }
@@ -29648,7 +30071,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+3 para habilidades de __Abyss__",
+                  "text": "+3 para habilidades de __Abismo__",
                   "kind": ""
                 },
                 {
@@ -29657,6 +30080,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Rito do Incógnito",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                  },
+                  {
+                    "req": 3,
+                    "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                  }
+                ]
+              },
               "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
             },
             "i18n": {
@@ -29679,6 +30119,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Rite of the Nameless",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Casting a __Sigil__ Skill begins a Ritual for {60} seconds that grants 100% damage which intensifies up to 200% as the Ritual nears its end. Completing __Sigils__ progresses the Ritual by {6} seconds and when the timer ends your next __Sigil__ Skill unleashes the Power Within, making your __Occult__ Skills free to cast for {6} seconds."
+                      },
+                      {
+                        "req": 3,
+                        "text": "The Ritual grants {20%} Damage Reduction that intensifies with the Ritual up to {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Casting a __Sigil__ Skill now creates all Base __Sigil__ Skills at once. You deal 200% increased damage to enemies in Base __Sigil__ Skills, doubled while the Power Within is unleashed."
+                      }
+                    ]
+                  },
                   "flavor": "\"You believe you Horadrim are the hope of humanity? No. You are feckless, self-absorbed traitors—unwilling to sully your hands with what is truly necessary.\" -The Nameless"
                 }
               },
@@ -29692,7 +30149,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+3 para habilidades de __Abyss__",
+                      "text": "+3 para habilidades de __Abismo__",
                       "kind": ""
                     },
                     {
@@ -29701,6 +30158,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Rito do Incógnito",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                      },
+                      {
+                        "req": 3,
+                        "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                      }
+                    ]
+                  },
                   "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
                 }
               }
@@ -29723,7 +30197,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+3 para habilidades de __Abyss__",
+                  "text": "+3 para habilidades de __Abismo__",
                   "kind": ""
                 },
                 {
@@ -29732,6 +30206,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Sombra de Harash",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Inimigos dentro de áreas de Forma de Sombra são dominados por até {#} s, impedindo-os de agir e fazendo-os se mover para onde você mirar com habilidades de __Relançamento__."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Forma de Sombra reduz o dano recebido em {25%} e deixa rastros de sombra de __Sigilo de Subversão__ atrás de você enquanto se move."
+                  },
+                  {
+                    "req": 5,
+                    "text": "O dano da sua habilidade __Abissal__ aumenta em 350% enquanto você tiver a Forma de Sombra, mas cada lançamento consome {1} acúmulo. Inimigos dominados e chefes com vertigem recebem 100% de dano adicional."
+                  }
+                ]
+              },
               "flavor": "\"Foi minha ira que atraiu os demônios para o nosso mundo. Agora só resta o medo. As sombras consomem minha mente quando a noite cai. Preciso confrontá-las. Comandá-las!\" – Jere Harash"
             },
             "i18n": {
@@ -29754,6 +30245,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Shadow of Harash",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Enemies within Shadowform areas are Dominated for up to {#} seconds, preventing them from acting and causing them to move where you target with __Recast__ Skills."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Shadowform reduces damage taken by {25%} and leaves __Sigil of Subversion__ shadow trails behind you while moving."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Your __Abyss__ Skill damage is increased by 350% while you have Shadowform but each cast consumes {1} stack. Dominated enemies and Staggered Bosses take an additional 100% damage."
+                      }
+                    ]
+                  },
                   "flavor": "\"It was my rage which first called demons to our world. Now I have only fear. Shadows tear at my mind by night. I must confront them. Command them!\" -Jere Harash"
                 }
               },
@@ -29767,7 +30275,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+3 para habilidades de __Abyss__",
+                      "text": "+3 para habilidades de __Abismo__",
                       "kind": ""
                     },
                     {
@@ -29776,6 +30284,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Sombra de Harash",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Inimigos dentro de áreas de Forma de Sombra são dominados por até {#} s, impedindo-os de agir e fazendo-os se mover para onde você mirar com habilidades de __Relançamento__."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Forma de Sombra reduz o dano recebido em {25%} e deixa rastros de sombra de __Sigilo de Subversão__ atrás de você enquanto se move."
+                      },
+                      {
+                        "req": 5,
+                        "text": "O dano da sua habilidade __Abissal__ aumenta em 350% enquanto você tiver a Forma de Sombra, mas cada lançamento consome {1} acúmulo. Inimigos dominados e chefes com vertigem recebem 100% de dano adicional."
+                      }
+                    ]
+                  },
                   "flavor": "\"Foi minha ira que atraiu os demônios para o nosso mundo. Agora só resta o medo. As sombras consomem minha mente quando a noite cai. Preciso confrontá-las. Comandá-las!\" – Jere Harash"
                 }
               }
@@ -29798,7 +30323,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+3 para habilidades de __Abyss__",
+                  "text": "+3 para habilidades de __Abismo__",
                   "kind": ""
                 },
                 {
@@ -29807,6 +30332,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Sombra de Harash",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Inimigos dentro de áreas de Forma de Sombra são dominados por até {#} s, impedindo-os de agir e fazendo-os se mover para onde você mirar com habilidades de __Relançamento__."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Forma de Sombra reduz o dano recebido em {25%} e deixa rastros de sombra de __Sigilo de Subversão__ atrás de você enquanto se move."
+                  },
+                  {
+                    "req": 5,
+                    "text": "O dano da sua habilidade __Abissal__ aumenta em 350% enquanto você tiver a Forma de Sombra, mas cada lançamento consome {1} acúmulo. Inimigos dominados e chefes com vertigem recebem 100% de dano adicional."
+                  }
+                ]
+              },
               "flavor": "\"Foi minha ira que atraiu os demônios para o nosso mundo. Agora só resta o medo. As sombras consomem minha mente quando a noite cai. Preciso confrontá-las. Comandá-las!\" – Jere Harash"
             },
             "i18n": {
@@ -29829,6 +30371,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Shadow of Harash",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Enemies within Shadowform areas are Dominated for up to {#} seconds, preventing them from acting and causing them to move where you target with __Recast__ Skills."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Shadowform reduces damage taken by {25%} and leaves __Sigil of Subversion__ shadow trails behind you while moving."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Your __Abyss__ Skill damage is increased by 350% while you have Shadowform but each cast consumes {1} stack. Dominated enemies and Staggered Bosses take an additional 100% damage."
+                      }
+                    ]
+                  },
                   "flavor": "\"It was my rage which first called demons to our world. Now I have only fear. Shadows tear at my mind by night. I must confront them. Command them!\" -Jere Harash"
                 }
               },
@@ -29842,7 +30401,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+3 para habilidades de __Abyss__",
+                      "text": "+3 para habilidades de __Abismo__",
                       "kind": ""
                     },
                     {
@@ -29851,6 +30410,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Sombra de Harash",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Inimigos dentro de áreas de Forma de Sombra são dominados por até {#} s, impedindo-os de agir e fazendo-os se mover para onde você mirar com habilidades de __Relançamento__."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Forma de Sombra reduz o dano recebido em {25%} e deixa rastros de sombra de __Sigilo de Subversão__ atrás de você enquanto se move."
+                      },
+                      {
+                        "req": 5,
+                        "text": "O dano da sua habilidade __Abissal__ aumenta em 350% enquanto você tiver a Forma de Sombra, mas cada lançamento consome {1} acúmulo. Inimigos dominados e chefes com vertigem recebem 100% de dano adicional."
+                      }
+                    ]
+                  },
                   "flavor": "\"Foi minha ira que atraiu os demônios para o nosso mundo. Agora só resta o medo. As sombras consomem minha mente quando a noite cai. Preciso confrontá-las. Comandá-las!\" – Jere Harash"
                 }
               }
@@ -29873,7 +30449,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+3 para habilidades de __Abyss__",
+                  "text": "+3 para habilidades de __Abismo__",
                   "kind": ""
                 },
                 {
@@ -29882,6 +30458,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Rito do Incógnito",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                  },
+                  {
+                    "req": 3,
+                    "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                  }
+                ]
+              },
               "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
             },
             "i18n": {
@@ -29904,6 +30497,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Rite of the Nameless",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Casting a __Sigil__ Skill begins a Ritual for {60} seconds that grants 100% damage which intensifies up to 200% as the Ritual nears its end. Completing __Sigils__ progresses the Ritual by {6} seconds and when the timer ends your next __Sigil__ Skill unleashes the Power Within, making your __Occult__ Skills free to cast for {6} seconds."
+                      },
+                      {
+                        "req": 3,
+                        "text": "The Ritual grants {20%} Damage Reduction that intensifies with the Ritual up to {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Casting a __Sigil__ Skill now creates all Base __Sigil__ Skills at once. You deal 200% increased damage to enemies in Base __Sigil__ Skills, doubled while the Power Within is unleashed."
+                      }
+                    ]
+                  },
                   "flavor": "\"You believe you Horadrim are the hope of humanity? No. You are feckless, self-absorbed traitors—unwilling to sully your hands with what is truly necessary.\" -The Nameless"
                 }
               },
@@ -29917,7 +30527,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+3 para habilidades de __Abyss__",
+                      "text": "+3 para habilidades de __Abismo__",
                       "kind": ""
                     },
                     {
@@ -29926,6 +30536,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Rito do Incógnito",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                      },
+                      {
+                        "req": 3,
+                        "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                      }
+                    ]
+                  },
                   "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
                 }
               }
@@ -29948,7 +30575,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+3 para habilidades de __Abyss__",
+                  "text": "+3 para habilidades de __Abismo__",
                   "kind": ""
                 },
                 {
@@ -29957,6 +30584,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Sombra de Harash",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Inimigos dentro de áreas de Forma de Sombra são dominados por até {#} s, impedindo-os de agir e fazendo-os se mover para onde você mirar com habilidades de __Relançamento__."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Forma de Sombra reduz o dano recebido em {25%} e deixa rastros de sombra de __Sigilo de Subversão__ atrás de você enquanto se move."
+                  },
+                  {
+                    "req": 5,
+                    "text": "O dano da sua habilidade __Abissal__ aumenta em 350% enquanto você tiver a Forma de Sombra, mas cada lançamento consome {1} acúmulo. Inimigos dominados e chefes com vertigem recebem 100% de dano adicional."
+                  }
+                ]
+              },
               "flavor": "\"Foi minha ira que atraiu os demônios para o nosso mundo. Agora só resta o medo. As sombras consomem minha mente quando a noite cai. Preciso confrontá-las. Comandá-las!\" – Jere Harash"
             },
             "i18n": {
@@ -29979,6 +30623,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Shadow of Harash",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Enemies within Shadowform areas are Dominated for up to {#} seconds, preventing them from acting and causing them to move where you target with __Recast__ Skills."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Shadowform reduces damage taken by {25%} and leaves __Sigil of Subversion__ shadow trails behind you while moving."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Your __Abyss__ Skill damage is increased by 350% while you have Shadowform but each cast consumes {1} stack. Dominated enemies and Staggered Bosses take an additional 100% damage."
+                      }
+                    ]
+                  },
                   "flavor": "\"It was my rage which first called demons to our world. Now I have only fear. Shadows tear at my mind by night. I must confront them. Command them!\" -Jere Harash"
                 }
               },
@@ -29992,7 +30653,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+3 para habilidades de __Abyss__",
+                      "text": "+3 para habilidades de __Abismo__",
                       "kind": ""
                     },
                     {
@@ -30001,6 +30662,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Sombra de Harash",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Inimigos dentro de áreas de Forma de Sombra são dominados por até {#} s, impedindo-os de agir e fazendo-os se mover para onde você mirar com habilidades de __Relançamento__."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Forma de Sombra reduz o dano recebido em {25%} e deixa rastros de sombra de __Sigilo de Subversão__ atrás de você enquanto se move."
+                      },
+                      {
+                        "req": 5,
+                        "text": "O dano da sua habilidade __Abissal__ aumenta em 350% enquanto você tiver a Forma de Sombra, mas cada lançamento consome {1} acúmulo. Inimigos dominados e chefes com vertigem recebem 100% de dano adicional."
+                      }
+                    ]
+                  },
                   "flavor": "\"Foi minha ira que atraiu os demônios para o nosso mundo. Agora só resta o medo. As sombras consomem minha mente quando a noite cai. Preciso confrontá-las. Comandá-las!\" – Jere Harash"
                 }
               }
@@ -30085,7 +30763,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {s1} s.",
+                  "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {6} s.",
                   "kind": "aspect"
                 }
               ],
@@ -30103,7 +30781,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Invoke the Barbarian's __War Cry__ Skill, increasing your damage dealt by {7.5%} for {s1} seconds.",
+                      "text": "Invoke the Barbarian's __War Cry__ Skill, increasing your damage dealt by {7.5%} for {6} seconds.",
                       "kind": "aspect"
                     }
                   ],
@@ -30121,7 +30799,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {s1} s.",
+                      "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {6} s.",
                       "kind": "aspect"
                     }
                   ],
@@ -30209,7 +30887,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                  "text": "Ganha {2%} de chance de acerto crítico por {5} s, até {10%}.",
                   "kind": "aspect"
                 }
               ],
@@ -30227,7 +30905,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Gain {s1}% Critical Strike Chance for {5} seconds, up to {10%}.",
+                      "text": "Gain {2%} Critical Strike Chance for {5} seconds, up to {10%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -30245,7 +30923,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                      "text": "Ganha {2%} de chance de acerto crítico por {5} s, até {10%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -30397,7 +31075,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Atravessa as sombras do Inferno para emergir no local selecionado, ganhando {4} acúmulos de Forma de Sombra assim como 50%[x] a mais de velocidade de movimento que reduz ao longo de {#} s.",
+                  "text": "Atravessa as sombras do Inferno para emergir no local selecionado, ganhando {4} acúmulos de Forma de Sombra assim como 50% a mais de velocidade de movimento que reduz ao longo de {#} s.",
                   "kind": "skill"
                 }
               ],
@@ -30414,7 +31092,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Step through the shadows of Hell to emerge at the target location, gaining {4} stacks of Shadowform as well as 50%[x] increased Movement Speed which decays over {#} seconds.",
+                      "text": "Step through the shadows of Hell to emerge at the target location, gaining {4} stacks of Shadowform as well as 50% increased Movement Speed which decays over {#} seconds.",
                       "kind": "skill"
                     }
                   ],
@@ -30431,7 +31109,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Atravessa as sombras do Inferno para emergir no local selecionado, ganhando {4} acúmulos de Forma de Sombra assim como 50%[x] a mais de velocidade de movimento que reduz ao longo de {#} s.",
+                      "text": "Atravessa as sombras do Inferno para emergir no local selecionado, ganhando {4} acúmulos de Forma de Sombra assim como 50% a mais de velocidade de movimento que reduz ao longo de {#} s.",
                       "kind": "skill"
                     }
                   ],
@@ -31155,11 +31833,11 @@ const catalog = [
             "name": "Capota de Suplício Maléfico",
             "tip": {
               "name": "Capota de Suplício Maléfico",
-              "type": "Elmo Único Mítico",
+              "type": "Elmo Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Abyss__",
+                  "text": "+4 para habilidades de __Abismo__",
                   "kind": ""
                 },
                 {
@@ -31176,25 +31854,12 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+4 para __Condenação__",
-                  "kind": ""
-                },
-                {
-                  "text": "Maldição condena inimigos, mantendo a Maldição e causando 228% do dano de __Condenação__ a cada segundo até eles morrerem. __Condenação__ causa 228% a mais de dano.",
+                  "text": "Maldição condena inimigos, mantendo a Maldição e causando 260% do dano de __Condenação__ a cada segundo até eles morrerem. __Condenação__ causa 228% a mais de dano.",
                   "kind": "aspect"
                 },
                 {
-                  "text": "10,0% de redução de recarga",
-                  "kind": ""
-                },
-                {
-                  "text": "+5 de regeneração de",
-                  "kind": ""
-                },
-                {
                   "text": "+2.250 da vida máxima",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [
@@ -31204,19 +31869,25 @@ const catalog = [
                     "assets/maxroll/2231096139.webp"
                   ],
                   "name": "IgniOhm",
-                  "title": "",
+                  "cost": "(25/600)",
+                  "title": "Bombardeira Chamado às Armas",
                   "lines": [
                     {
-                      "text": "Igni: Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
+                      "text": "Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
                       "tone": "legendary"
                     },
                     {
-                      "text": "Ohm: Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {s1} s.",
+                      "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {6} s.",
                       "tone": "rare"
+                    },
+                    {
+                      "text": "(Excedente: Duração aumentada)",
+                      "tone": "muted"
                     }
                   ]
                 }
               ],
+              "set": null,
               "flavor": "\"Os condenados não caem de uma vez. Eles perduram, hesitam em propósito e então se desfazem. A respiração encurta. A vontade se corrói. A sorte os abandona. Quando a morte finalmente chega, está apenas atrasada.\" -Senhor da Guerra Bartuc"
             },
             "i18n": {
@@ -31226,7 +31897,7 @@ const catalog = [
                 "name": "Cowl of Malefic Torment",
                 "tip": {
                   "name": "Cowl of Malefic Torment",
-                  "type": "Mythic Unique Helm",
+                  "type": "Ancestral Mythic Unique Helm",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -31247,25 +31918,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+4 to __Doom__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "Hex dooms enemies, maintaining the Hex and dealing 228% of __Doom's__ damage every second until they die. __Doom__ deals 228% increased damage.",
+                      "text": "Hex dooms enemies, maintaining the Hex and dealing 260% of __Doom's__ damage every second until they die. __Doom__ deals 228% increased damage.",
                       "kind": "aspect"
                     },
                     {
-                      "text": "10.0% Cooldown Reduction",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+5 Regeneration",
-                      "kind": ""
-                    },
-                    {
                       "text": "+2,250 Maximum Life",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -31275,19 +31933,25 @@ const catalog = [
                         "assets/maxroll/2231096139.webp"
                       ],
                       "name": "IgniOhm",
-                      "title": "",
+                      "cost": "(25/600)",
+                      "title": "Bomber Call to Arms",
                       "lines": [
                         {
-                          "text": "Igni: Stores Offering every {0.3} seconds. Cast a Non-__Basic__ Skill to gain the stored Offering. (Up to 500 Offering).",
+                          "text": "Stores Offering every {0.3} seconds. Cast a Non-__Basic__ Skill to gain the stored Offering. (Up to 500 Offering).",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Ohm: Invoke the Barbarian's __War Cry__ Skill, increasing your damage dealt by {7.5%} for {s1} seconds.",
+                          "text": "Invoke the Barbarian's __War Cry__ Skill, increasing your damage dealt by {7.5%} for {6} seconds.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Overflow: Increased Duration)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": "\"The doomed do not fall at once. They linger, falter in purpose, and then unravel. Breath shortens. Will erodes. Fortune abandons them. When death finally comes, 'tis merely overdue.\" -Warlord Bartuc"
                 }
               },
@@ -31297,11 +31961,11 @@ const catalog = [
                 "name": "Capota de Suplício Maléfico",
                 "tip": {
                   "name": "Capota de Suplício Maléfico",
-                  "type": "Elmo Único Mítico",
+                  "type": "Elmo Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Abyss__",
+                      "text": "+4 para habilidades de __Abismo__",
                       "kind": ""
                     },
                     {
@@ -31318,25 +31982,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+4 para __Condenação__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "Maldição condena inimigos, mantendo a Maldição e causando 228% do dano de __Condenação__ a cada segundo até eles morrerem. __Condenação__ causa 228% a mais de dano.",
+                      "text": "Maldição condena inimigos, mantendo a Maldição e causando 260% do dano de __Condenação__ a cada segundo até eles morrerem. __Condenação__ causa 228% a mais de dano.",
                       "kind": "aspect"
                     },
                     {
-                      "text": "10,0% de redução de recarga",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+5 de regeneração de",
-                      "kind": ""
-                    },
-                    {
                       "text": "+2.250 da vida máxima",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -31346,19 +31997,25 @@ const catalog = [
                         "assets/maxroll/2231096139.webp"
                       ],
                       "name": "IgniOhm",
-                      "title": "",
+                      "cost": "(25/600)",
+                      "title": "Bombardeira Chamado às Armas",
                       "lines": [
                         {
-                          "text": "Igni: Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
+                          "text": "Armazena oferenda a cada {0,3} s. Lança uma habilidade não __básica__ para receber a oferenda armazenada. (Até 500 de oferenda).",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Ohm: Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {s1} s.",
+                          "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {6} s.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Excedente: Duração aumentada)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": "\"Os condenados não caem de uma vez. Eles perduram, hesitam em propósito e então se desfazem. A respiração encurta. A vontade se corrói. A sorte os abandona. Quando a morte finalmente chega, está apenas atrasada.\" -Senhor da Guerra Bartuc"
                 }
               }
@@ -31377,7 +32034,7 @@ const catalog = [
             "name": "Nefasta",
             "tip": {
               "name": "Malha Rúnica Nefasta",
-              "type": "Peitoral Lendário",
+              "type": "Peitoral Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -31398,21 +32055,8 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+3 para habilidades de __Defensive__",
-                  "kind": ""
-                },
-                {
-                  "text": "+3.500 de resistência a Sombra",
-                  "kind": ""
-                },
-                {
-                  "text": "+500 de resistência a todos os elementos",
-                  "kind": ""
-                },
-                {
                   "text": "+2.250 da vida máxima",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "Sombra de Harash:\n+{15%} de redução de dano na __Forma de Sombra__.",
@@ -31430,19 +32074,25 @@ const catalog = [
                     "assets/maxroll/2231096072.webp"
                   ],
                   "name": "CirGar",
-                  "title": "",
+                  "cost": "(300/25)",
+                  "title": "Letárgica Precisão",
                   "lines": [
                     {
-                      "text": "Cir: Lance {5} habilidades, depois fique exausto por {3} s.",
+                      "text": "Lance {5} habilidades, depois fique exausto por {3} s.",
                       "tone": "legendary"
                     },
                     {
-                      "text": "Gar: Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                      "text": "Ganha {24%} de chance de acerto crítico por {5} s, até {10%}.",
                       "tone": "rare"
+                    },
+                    {
+                      "text": "(Excedente: Receba vários acúmulos)",
+                      "tone": "muted"
                     }
                   ]
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -31452,7 +32102,7 @@ const catalog = [
                 "name": "Nefarious",
                 "tip": {
                   "name": "Nefarious Runic Mail",
-                  "type": "Legendary Chest Armor",
+                  "type": "Ancestral Horadric Legendary Chest Armor",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -31473,21 +32123,8 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3 to __Defensive__ Skills",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+3,500 Shadow Resistance",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+500 Resistance to All Elements",
-                      "kind": ""
-                    },
-                    {
                       "text": "+2,250 Maximum Life",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Shadow of Harash:\n+{15%} Damage Reduction while in __Shadowform__",
@@ -31505,19 +32142,25 @@ const catalog = [
                         "assets/maxroll/2231096072.webp"
                       ],
                       "name": "CirGar",
-                      "title": "",
+                      "cost": "(300/25)",
+                      "title": "Lethargic Precision",
                       "lines": [
                         {
-                          "text": "Cir: Cast {5} Skills then become exhausted for {3} seconds.",
+                          "text": "Cast {5} Skills then become exhausted for {3} seconds.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Gar: Gain {s1}% Critical Strike Chance for {5} seconds, up to {10%}.",
+                          "text": "Gain {24%} Critical Strike Chance for {5} seconds, up to {10%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Overflow: Gain Multiple Stacks)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -31527,7 +32170,7 @@ const catalog = [
                 "name": "Nefasta",
                 "tip": {
                   "name": "Malha Rúnica Nefasta",
-                  "type": "Peitoral Lendário",
+                  "type": "Peitoral Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -31548,21 +32191,8 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3 para habilidades de __Defensive__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+3.500 de resistência a Sombra",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+500 de resistência a todos os elementos",
-                      "kind": ""
-                    },
-                    {
                       "text": "+2.250 da vida máxima",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Sombra de Harash:\n+{15%} de redução de dano na __Forma de Sombra__.",
@@ -31580,19 +32210,25 @@ const catalog = [
                         "assets/maxroll/2231096072.webp"
                       ],
                       "name": "CirGar",
-                      "title": "",
+                      "cost": "(300/25)",
+                      "title": "Letárgica Precisão",
                       "lines": [
                         {
-                          "text": "Cir: Lance {5} habilidades, depois fique exausto por {3} s.",
+                          "text": "Lance {5} habilidades, depois fique exausto por {3} s.",
                           "tone": "legendary"
                         },
                         {
-                          "text": "Gar: Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                          "text": "Ganha {24%} de chance de acerto crítico por {5} s, até {10%}.",
                           "tone": "rare"
+                        },
+                        {
+                          "text": "(Excedente: Receba vários acúmulos)",
+                          "tone": "muted"
                         }
                       ]
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -31611,7 +32247,7 @@ const catalog = [
             "name": "Manoplas do Devorador de Medo",
             "tip": {
               "name": "Manoplas do Devorador de Medo",
-              "type": "Luvas Único Mítico",
+              "type": "Luvas Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -31632,32 +32268,16 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x25% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
-                  "text": "+10,6% de chance de acerto crítico",
-                  "kind": ""
-                },
-                {
-                  "text": "+225 de Determinação",
-                  "kind": ""
-                },
-                {
-                  "text": "+2.750 da vida máxima",
-                  "kind": ""
-                },
-                {
                   "text": "Causar dano a inimigos com uma habilidade não __básica__ os marca por {3} s. Quando uma habilidade __básica__ acertar um inimigo marcado pela primeira vez, o dano da habilidade __básica__ é ecoado em todos os inimigos marcados, causando 163% a mais de dano.",
                   "kind": "aspect"
                 },
                 {
                   "text": "+75% de dano de acerto crítico",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": "Criadas a partir dos fragmentos da carapaça de Duriel. Usar estas luvas ou ser vítima delas provoca uma sensação agoniante equivalente a cortar as mãos em mil cacos de vidro."
             },
             "i18n": {
@@ -31667,7 +32287,7 @@ const catalog = [
                 "name": "Paingorger's Gauntlets",
                 "tip": {
                   "name": "Paingorger's Gauntlets",
-                  "type": "Mythic Unique Gloves",
+                  "type": "Ancestral Mythic Unique Gloves",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -31688,32 +32308,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x25% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+10.6% Critical Strike Chance",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+225 Willpower",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+2,750 Maximum Life",
-                      "kind": ""
-                    },
-                    {
                       "text": "Damaging enemies with a Non-__Basic__ Skill cast marks them for {3} seconds. When a __Basic__ Skill first hits a marked enemy, the __Basic__ Skill's damage is echoed to all marked enemies, dealing 163% increased damage.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+75% Critical Strike Damage",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "Crafted from fragments of Duriel's carapace, wearing these gloves, or being struck by them, causes an agonizing sensation akin to pushing one's hands through a thousand shards of glass."
                 }
               },
@@ -31723,7 +32327,7 @@ const catalog = [
                 "name": "Manoplas do Devorador de Medo",
                 "tip": {
                   "name": "Manoplas do Devorador de Medo",
-                  "type": "Luvas Único Mítico",
+                  "type": "Luvas Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -31744,32 +32348,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x25% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+10,6% de chance de acerto crítico",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+225 de Determinação",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+2.750 da vida máxima",
-                      "kind": ""
-                    },
-                    {
                       "text": "Causar dano a inimigos com uma habilidade não __básica__ os marca por {3} s. Quando uma habilidade __básica__ acertar um inimigo marcado pela primeira vez, o dano da habilidade __básica__ é ecoado em todos os inimigos marcados, causando 163% a mais de dano.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+75% de dano de acerto crítico",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "Criadas a partir dos fragmentos da carapaça de Duriel. Usar estas luvas ou ser vítima delas provoca uma sensação agoniante equivalente a cortar as mãos em mil cacos de vidro."
                 }
               }
@@ -31788,7 +32376,7 @@ const catalog = [
             "name": "Protetor de Carne Morlu",
             "tip": {
               "name": "Protetor de Carne Morlu",
-              "type": "Calças Único Mítico",
+              "type": "Calças Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -31805,33 +32393,16 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+3 para habilidades de __Defensive__",
+                  "text": "+3 para habilidades de __Defesa__",
                   "kind": ""
                 },
                 {
-                  "text": "+4 para __Condenação__",
-                  "kind": ""
-                },
-                {
-                  "text": "+3 para habilidades de __Basic__",
-                  "kind": ""
-                },
-                {
-                  "text": "+3.500 de resistência a Sombra",
-                  "kind": ""
-                },
-                {
-                  "text": "+500 de resistência a todos os elementos",
-                  "kind": ""
-                },
-                {
-                  "text": "Você não pode recuperar mais de 520% da sua vida máxima, mas suas habilidades de __Defesa__ causam 520% a mais de dano.",
+                  "text": "Você não pode recuperar mais de 98% da sua vida máxima, mas suas habilidades de __Defesa__ causam 520% a mais de dano.",
                   "kind": "aspect"
                 },
                 {
                   "text": "+2.250 da vida máxima",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 }
               ],
               "sockets": [
@@ -31852,6 +32423,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": "\"Os morlu são incrivelmente resilientes. 'Histórias da Guerra do Pecado' os descrevem lutando apesar de ferimentos graves.\" -Livro de Adria"
             },
             "i18n": {
@@ -31861,7 +32433,7 @@ const catalog = [
                 "name": "Morlu Fleshward",
                 "tip": {
                   "name": "Morlu Fleshward",
-                  "type": "Mythic Unique Pants",
+                  "type": "Ancestral Mythic Unique Pants",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -31882,29 +32454,12 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+4 to __Doom__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+3 to __Basic__ Skills",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+3,500 Shadow Resistance",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+500 Resistance to All Elements",
-                      "kind": ""
-                    },
-                    {
-                      "text": "You cannot recover above 520% of your Maximum Life but your __Defensive__ Skills deal 520% increased damage.",
+                      "text": "You cannot recover above 98% of your Maximum Life but your __Defensive__ Skills deal 520% increased damage.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+2,250 Maximum Life",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -31925,6 +32480,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "\"The morlu are incredibly resilient. Stories from the Sin War describe them fighting despite heavy wounds.\" -Book of Adria"
                 }
               },
@@ -31934,7 +32490,7 @@ const catalog = [
                 "name": "Protetor de Carne Morlu",
                 "tip": {
                   "name": "Protetor de Carne Morlu",
-                  "type": "Calças Único Mítico",
+                  "type": "Calças Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -31951,33 +32507,16 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3 para habilidades de __Defensive__",
+                      "text": "+3 para habilidades de __Defesa__",
                       "kind": ""
                     },
                     {
-                      "text": "+4 para __Condenação__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+3 para habilidades de __Basic__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+3.500 de resistência a Sombra",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+500 de resistência a todos os elementos",
-                      "kind": ""
-                    },
-                    {
-                      "text": "Você não pode recuperar mais de 520% da sua vida máxima, mas suas habilidades de __Defesa__ causam 520% a mais de dano.",
+                      "text": "Você não pode recuperar mais de 98% da sua vida máxima, mas suas habilidades de __Defesa__ causam 520% a mais de dano.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+2.250 da vida máxima",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     }
                   ],
                   "sockets": [
@@ -31998,6 +32537,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "\"Os morlu são incrivelmente resilientes. 'Histórias da Guerra do Pecado' os descrevem lutando apesar de ferimentos graves.\" -Livro de Adria"
                 }
               }
@@ -32016,11 +32556,11 @@ const catalog = [
             "name": "Vínculo Maldito",
             "tip": {
               "name": "Sapatos Rúnicos do Vínculo Maldito",
-              "type": "Botas Lendário",
+              "type": "Botas Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Occult__",
+                  "text": "+4 para habilidades de __Ocultismo__",
                   "kind": ""
                 },
                 {
@@ -32037,32 +32577,20 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+30% de velocidade de movimento",
-                  "kind": ""
-                },
-                {
-                  "text": "+3.500 de resistência a Sombra",
-                  "kind": ""
-                },
-                {
-                  "text": "+500 de resistência a todos os elementos",
-                  "kind": ""
-                },
-                {
-                  "text": "12,0% de redução de recarga de ____",
-                  "kind": "tempered",
-                  "greater": true
+                  "text": "12,0% de redução de recarga de __Mobilidade__",
+                  "kind": "tempered"
                 },
                 {
                   "text": "Sombra de Harash:\n+{15%} de redução de dano na __Forma de Sombra__.",
                   "kind": "horadric"
                 },
                 {
-                  "text": "Inimigos amaldiçoados são desacelerados em 70% por {3} s quando ficam vulneráveis ou se tornam vulneráveis por {3} s quando você tenta aplicar lentidão. Você causa 15%[x] a mais de dano a inimigos vulneráveis.",
+                  "text": "Inimigos amaldiçoados são desacelerados em 70% por {3} s quando ficam vulneráveis ou se tornam vulneráveis por {3} s quando você tenta aplicar lentidão. Você causa 15% a mais de dano a inimigos vulneráveis.",
                   "kind": "aspect"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -32072,7 +32600,7 @@ const catalog = [
                 "name": "Bane-Link",
                 "tip": {
                   "name": "Bane-Link Runic Cleats",
-                  "type": "Legendary Boots",
+                  "type": "Ancestral Horadric Legendary Boots",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -32093,32 +32621,20 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+30% Movement Speed",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+3,500 Shadow Resistance",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+500 Resistance to All Elements",
-                      "kind": ""
-                    },
-                    {
-                      "text": "12.0% ____ Cooldown Reduction",
-                      "kind": "tempered",
-                      "greater": true
+                      "text": "12.0% __Mobility__ Cooldown Reduction",
+                      "kind": "tempered"
                     },
                     {
                       "text": "Shadow of Harash:\n+{15%} Damage Reduction while in __Shadowform__",
                       "kind": "horadric"
                     },
                     {
-                      "text": "Hexed enemies are Slowed by 70% for {3} seconds when you make them Vulnerable or become Vulnerable for {3} seconds when you attempt to Slow them. You deal 15%[x] increased damage to Vulnerable enemies.",
+                      "text": "Hexed enemies are Slowed by 70% for {3} seconds when you make them Vulnerable or become Vulnerable for {3} seconds when you attempt to Slow them. You deal 15% increased damage to Vulnerable enemies.",
                       "kind": "aspect"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -32128,11 +32644,11 @@ const catalog = [
                 "name": "Vínculo Maldito",
                 "tip": {
                   "name": "Sapatos Rúnicos do Vínculo Maldito",
-                  "type": "Botas Lendário",
+                  "type": "Botas Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Occult__",
+                      "text": "+4 para habilidades de __Ocultismo__",
                       "kind": ""
                     },
                     {
@@ -32149,32 +32665,20 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+30% de velocidade de movimento",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+3.500 de resistência a Sombra",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+500 de resistência a todos os elementos",
-                      "kind": ""
-                    },
-                    {
-                      "text": "12,0% de redução de recarga de ____",
-                      "kind": "tempered",
-                      "greater": true
+                      "text": "12,0% de redução de recarga de __Mobilidade__",
+                      "kind": "tempered"
                     },
                     {
                       "text": "Sombra de Harash:\n+{15%} de redução de dano na __Forma de Sombra__.",
                       "kind": "horadric"
                     },
                     {
-                      "text": "Inimigos amaldiçoados são desacelerados em 70% por {3} s quando ficam vulneráveis ou se tornam vulneráveis por {3} s quando você tenta aplicar lentidão. Você causa 15%[x] a mais de dano a inimigos vulneráveis.",
+                      "text": "Inimigos amaldiçoados são desacelerados em 70% por {3} s quando ficam vulneráveis ou se tornam vulneráveis por {3} s quando você tenta aplicar lentidão. Você causa 15% a mais de dano a inimigos vulneráveis.",
                       "kind": "aspect"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -32193,11 +32697,11 @@ const catalog = [
             "name": "Pedra Hemática",
             "tip": {
               "name": "Pedra Hemática",
-              "type": "Amuleto Único Mítico",
+              "type": "Amuleto Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+4 para habilidades de __Occult__",
+                  "text": "+4 para habilidades de __Ocultismo__",
                   "kind": ""
                 },
                 {
@@ -32214,36 +32718,15 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "+3 para todas as habilidades",
-                  "kind": ""
-                },
-                {
-                  "text": "+3 para habilidades de __Abyss__",
-                  "kind": ""
-                },
-                {
-                  "text": "x25% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
-                  "text": "+12,5% de velocidade de ataque",
-                  "kind": ""
-                },
-                {
-                  "text": "+10,6% de chance de acerto crítico",
-                  "kind": ""
-                },
-                {
                   "text": "Os bônus de __Comando de Valloch__ e de __Estilhaço de Ritualista__ e seus __Fragmentos__ têm 200% a mais de potência. Suas habilidades de __Ocultismo__ causam 78% a mais de dano.",
                   "kind": "aspect"
                 },
                 {
                   "text": "+2.250 da vida máxima",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
-                  "text": "Seu Golpe Brutal máximo aumenta em #.",
+                  "text": "Seu Golpe Brutal máximo aumenta em 4.",
                   "kind": "aspect"
                 }
               ],
@@ -32257,6 +32740,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": "O bruxo encarou a pedra de sangue até seus olhos serem abrasados por um conhecimento terrível. Ele sentiu uma corrente infernal despertar em suas veias: uma praga de visões, malícia e comando sobre o oculto."
             },
             "i18n": {
@@ -32266,7 +32750,7 @@ const catalog = [
                 "name": "The Hemat Stone",
                 "tip": {
                   "name": "The Hemat Stone",
-                  "type": "Mythic Unique Amulet",
+                  "type": "Ancestral Mythic Unique Amulet",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -32287,36 +32771,15 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3 to All Skills",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+3 to __Abyss__ Skills",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x25% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+12.5% Attack Speed",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+10.6% Critical Strike Chance",
-                      "kind": ""
-                    },
-                    {
                       "text": "Bonuses from __Command Valloch__ and the __Ritualist Shard__ and its __Fragments__ have 200% increased Potency. Your __Occult__ Skills deal 78% increased damage.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+2,250 Maximum Life",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
-                      "text": "Your Maximum Overpower is increased by #.",
+                      "text": "Your Maximum Overpower is increased by 4.",
                       "kind": "aspect"
                     }
                   ],
@@ -32330,6 +32793,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "The warlock stared into the blood-stone until his eyes were scorched with dread knowledge. He felt an infernal current awaken in his veins—a plague of visions, malice, and command over the occult."
                 }
               },
@@ -32339,11 +32803,11 @@ const catalog = [
                 "name": "Pedra Hemática",
                 "tip": {
                   "name": "Pedra Hemática",
-                  "type": "Amuleto Único Mítico",
+                  "type": "Amuleto Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+4 para habilidades de __Occult__",
+                      "text": "+4 para habilidades de __Ocultismo__",
                       "kind": ""
                     },
                     {
@@ -32360,36 +32824,15 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "+3 para todas as habilidades",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+3 para habilidades de __Abyss__",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x25% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+12,5% de velocidade de ataque",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+10,6% de chance de acerto crítico",
-                      "kind": ""
-                    },
-                    {
                       "text": "Os bônus de __Comando de Valloch__ e de __Estilhaço de Ritualista__ e seus __Fragmentos__ têm 200% a mais de potência. Suas habilidades de __Ocultismo__ causam 78% a mais de dano.",
                       "kind": "aspect"
                     },
                     {
                       "text": "+2.250 da vida máxima",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
-                      "text": "Seu Golpe Brutal máximo aumenta em #.",
+                      "text": "Seu Golpe Brutal máximo aumenta em 4.",
                       "kind": "aspect"
                     }
                   ],
@@ -32403,6 +32846,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": "O bruxo encarou a pedra de sangue até seus olhos serem abrasados por um conhecimento terrível. Ele sentiu uma corrente infernal despertar em suas veias: uma praga de visões, malícia e comando sobre o oculto."
                 }
               }
@@ -32421,7 +32865,7 @@ const catalog = [
             "name": "Calamidade",
             "tip": {
               "name": "Argola da Vigília Anímica da Calamidade",
-              "type": "Anel Lendário",
+              "type": "Anel Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -32434,29 +32878,16 @@ const catalog = [
                   "greater": true
                 },
                 {
-                  "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                  "text": "x18% de multiplicador de dano de vulnerabilidade",
                   "kind": ""
                 },
                 {
-                  "text": "x12,5% de multiplicador de dano do tipo Sombra",
-                  "kind": ""
-                },
-                {
-                  "text": "+1.813 da vida máxima",
-                  "kind": ""
-                },
-                {
-                  "text": "+151 de Determinação",
-                  "kind": ""
-                },
-                {
-                  "text": "+6,3% de chance de acerto crítico",
+                  "text": "x13% de multiplicador de dano do tipo Sombra",
                   "kind": ""
                 },
                 {
                   "text": "9,0% de redução de recarga",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "+1 na contagem do conjunto Sombra de Harash.",
@@ -32477,6 +32908,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -32486,7 +32918,7 @@ const catalog = [
                 "name": "Calamity",
                 "tip": {
                   "name": "Soulwatch Hoop of Calamity",
-                  "type": "Legendary Ring",
+                  "type": "Ancestral Horadric Legendary Ring",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -32499,29 +32931,16 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x17.5% Vulnerable Damage Multiplier",
+                      "text": "x18% Vulnerable Damage Multiplier",
                       "kind": ""
                     },
                     {
-                      "text": "x12.5% Shadow Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+1,813 Maximum Life",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+151 Willpower",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+6.3% Critical Strike Chance",
+                      "text": "x13% Shadow Damage Multiplier",
                       "kind": ""
                     },
                     {
                       "text": "9.0% Cooldown Reduction",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 Set count to Shadow of Harash.",
@@ -32542,6 +32961,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -32551,7 +32971,7 @@ const catalog = [
                 "name": "Calamidade",
                 "tip": {
                   "name": "Argola da Vigília Anímica da Calamidade",
-                  "type": "Anel Lendário",
+                  "type": "Anel Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -32564,29 +32984,16 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                      "text": "x18% de multiplicador de dano de vulnerabilidade",
                       "kind": ""
                     },
                     {
-                      "text": "x12,5% de multiplicador de dano do tipo Sombra",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+1.813 da vida máxima",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+151 de Determinação",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+6,3% de chance de acerto crítico",
+                      "text": "x13% de multiplicador de dano do tipo Sombra",
                       "kind": ""
                     },
                     {
                       "text": "9,0% de redução de recarga",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 na contagem do conjunto Sombra de Harash.",
@@ -32607,6 +33014,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -32625,7 +33033,7 @@ const catalog = [
             "name": "Nascer da Lua",
             "tip": {
               "name": "Argola da Vigília Anímica do Nascer da Lua",
-              "type": "Anel Lendário",
+              "type": "Anel Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -32638,29 +33046,16 @@ const catalog = [
                   "greater": true
                 },
                 {
-                  "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                  "text": "x18% de multiplicador de dano de vulnerabilidade",
                   "kind": ""
                 },
                 {
-                  "text": "x12,5% de multiplicador de dano do tipo Sombra",
-                  "kind": ""
-                },
-                {
-                  "text": "+1.813 da vida máxima",
-                  "kind": ""
-                },
-                {
-                  "text": "+151 de Determinação",
-                  "kind": ""
-                },
-                {
-                  "text": "+6,3% de chance de acerto crítico",
+                  "text": "x13% de multiplicador de dano do tipo Sombra",
                   "kind": ""
                 },
                 {
                   "text": "9,0% de redução de recarga",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "+1 na contagem do conjunto Sombra de Harash.",
@@ -32681,6 +33076,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -32690,7 +33086,7 @@ const catalog = [
                 "name": "Moonrise",
                 "tip": {
                   "name": "Soulwatch Hoop of the Moonrise",
-                  "type": "Legendary Ring",
+                  "type": "Ancestral Horadric Legendary Ring",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -32703,29 +33099,16 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x17.5% Vulnerable Damage Multiplier",
+                      "text": "x18% Vulnerable Damage Multiplier",
                       "kind": ""
                     },
                     {
-                      "text": "x12.5% Shadow Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+1,813 Maximum Life",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+151 Willpower",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+6.3% Critical Strike Chance",
+                      "text": "x13% Shadow Damage Multiplier",
                       "kind": ""
                     },
                     {
                       "text": "9.0% Cooldown Reduction",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 Set count to Shadow of Harash.",
@@ -32746,6 +33129,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -32755,7 +33139,7 @@ const catalog = [
                 "name": "Nascer da Lua",
                 "tip": {
                   "name": "Argola da Vigília Anímica do Nascer da Lua",
-                  "type": "Anel Lendário",
+                  "type": "Anel Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -32768,29 +33152,16 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x17,5% de multiplicador de dano de vulnerabilidade",
+                      "text": "x18% de multiplicador de dano de vulnerabilidade",
                       "kind": ""
                     },
                     {
-                      "text": "x12,5% de multiplicador de dano do tipo Sombra",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+1.813 da vida máxima",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+151 de Determinação",
-                      "kind": ""
-                    },
-                    {
-                      "text": "+6,3% de chance de acerto crítico",
+                      "text": "x13% de multiplicador de dano do tipo Sombra",
                       "kind": ""
                     },
                     {
                       "text": "9,0% de redução de recarga",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "+1 na contagem do conjunto Sombra de Harash.",
@@ -32811,6 +33182,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -32829,7 +33201,7 @@ const catalog = [
             "name": "Avassalador",
             "tip": {
               "name": "Parashu Avassalador",
-              "type": "Machado de Duas Mãos Lendário",
+              "type": "Machado de Duas Mãos Lendário Horádrico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
                 {
@@ -32838,7 +33210,7 @@ const catalog = [
                   "greater": true
                 },
                 {
-                  "text": "x62,5% de multiplicador de dano de acerto crítico",
+                  "text": "x63% de multiplicador de dano de acerto crítico",
                   "kind": ""
                 },
                 {
@@ -32850,17 +33222,8 @@ const catalog = [
                   "kind": ""
                 },
                 {
-                  "text": "x25% de multiplicador de todo o dano",
-                  "kind": ""
-                },
-                {
-                  "text": "x25% de multiplicador de dano do tipo Sombra",
-                  "kind": ""
-                },
-                {
                   "text": "+24,0% de velocidade de ataque",
-                  "kind": "tempered",
-                  "greater": true
+                  "kind": "tempered"
                 },
                 {
                   "text": "Sombra de Harash:\n+{#} de dano sombrio.",
@@ -32889,6 +33252,7 @@ const catalog = [
                   "lines": []
                 }
               ],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -32898,7 +33262,7 @@ const catalog = [
                 "name": "Overwhelming",
                 "tip": {
                   "name": "Overwhelming Parashu",
-                  "type": "Legendary Two-Handed Axe",
+                  "type": "Ancestral Horadric Legendary Two-Handed Axe",
                   "power": "900 Item Power",
                   "affixes": [
                     {
@@ -32907,7 +33271,7 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x62.5% Critical Strike Damage Multiplier",
+                      "text": "x63% Critical Strike Damage Multiplier",
                       "kind": ""
                     },
                     {
@@ -32919,17 +33283,8 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x25% All Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x25% Shadow Damage Multiplier",
-                      "kind": ""
-                    },
-                    {
                       "text": "+24.0% Attack Speed",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Shadow of Harash:\n+{#} Shadow Damage",
@@ -32958,6 +33313,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -32967,7 +33323,7 @@ const catalog = [
                 "name": "Avassalador",
                 "tip": {
                   "name": "Parashu Avassalador",
-                  "type": "Machado de Duas Mãos Lendário",
+                  "type": "Machado de Duas Mãos Lendário Horádrico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
@@ -32976,7 +33332,7 @@ const catalog = [
                       "greater": true
                     },
                     {
-                      "text": "x62,5% de multiplicador de dano de acerto crítico",
+                      "text": "x63% de multiplicador de dano de acerto crítico",
                       "kind": ""
                     },
                     {
@@ -32988,17 +33344,8 @@ const catalog = [
                       "kind": ""
                     },
                     {
-                      "text": "x25% de multiplicador de todo o dano",
-                      "kind": ""
-                    },
-                    {
-                      "text": "x25% de multiplicador de dano do tipo Sombra",
-                      "kind": ""
-                    },
-                    {
                       "text": "+24,0% de velocidade de ataque",
-                      "kind": "tempered",
-                      "greater": true
+                      "kind": "tempered"
                     },
                     {
                       "text": "Sombra de Harash:\n+{#} de dano sombrio.",
@@ -33027,6 +33374,7 @@ const catalog = [
                       "lines": []
                     }
                   ],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -33045,9 +33393,13 @@ const catalog = [
             "name": "Selo da Mente de Diamante",
             "tip": {
               "name": "Selo da Mente de Diamante",
-              "type": "Selo Horádrico Único Mítico",
+              "type": "Selo Horádrico Único Mítico Ancestral",
               "power": "900 de Poder do Item",
               "affixes": [
+                {
+                  "text": "Libera {6} espaços de amuleto",
+                  "kind": "implicit"
+                },
                 {
                   "text": "Reduz o número de __amuletos__ necessários para os bônus de conjunto em {1} (até o mínimo de 2).",
                   "kind": "aspect"
@@ -33058,14 +33410,15 @@ const catalog = [
                 },
                 {
                   "text": "Sombra de Harash:\n+{#} de dano de habilidades __Abissais__.",
-                  "kind": "aspect"
+                  "kind": "horadric"
                 },
                 {
                   "text": "Sombra de Harash:\n+{10%} de dano na __Forma de Sombra__.",
-                  "kind": "aspect"
+                  "kind": "horadric"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": "\"Em cada faceta, precisão. Em cada giro da pedra, uma sinfonia de luz refratada. O quão milagrosas são suas propriedades? Quão empolgantes as possibilidades?\" – Zoltun Kell"
             },
             "i18n": {
@@ -33075,9 +33428,13 @@ const catalog = [
                 "name": "Seal of the Diamond Mind",
                 "tip": {
                   "name": "Seal of the Diamond Mind",
-                  "type": "Mythic Unique Horadric Seal",
+                  "type": "Ancestral Mythic Unique Horadric Seal",
                   "power": "900 Item Power",
                   "affixes": [
+                    {
+                      "text": "Unlocks {6} Charm Slots",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "Reduces the number of __Charms__ needed for Set bonuses by {1} (to a minimum of 2).",
                       "kind": "aspect"
@@ -33088,14 +33445,15 @@ const catalog = [
                     },
                     {
                       "text": "Shadow of Harash:\n+{#} __Abyss__ Skill Damage",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     },
                     {
                       "text": "Shadow of Harash:\n+{10%} Damage while in __Shadowform__",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"Every facet, precise. Each turn of the stone, a symphony of refracted light. How miraculous the properties? How thrilling the possibilities?\" -Zoltun Kulle"
                 }
               },
@@ -33105,9 +33463,13 @@ const catalog = [
                 "name": "Selo da Mente de Diamante",
                 "tip": {
                   "name": "Selo da Mente de Diamante",
-                  "type": "Selo Horádrico Único Mítico",
+                  "type": "Selo Horádrico Único Mítico Ancestral",
                   "power": "900 de Poder do Item",
                   "affixes": [
+                    {
+                      "text": "Libera {6} espaços de amuleto",
+                      "kind": "implicit"
+                    },
                     {
                       "text": "Reduz o número de __amuletos__ necessários para os bônus de conjunto em {1} (até o mínimo de 2).",
                       "kind": "aspect"
@@ -33118,14 +33480,15 @@ const catalog = [
                     },
                     {
                       "text": "Sombra de Harash:\n+{#} de dano de habilidades __Abissais__.",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     },
                     {
                       "text": "Sombra de Harash:\n+{10%} de dano na __Forma de Sombra__.",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": "\"Em cada faceta, precisão. Em cada giro da pedra, uma sinfonia de luz refratada. O quão milagrosas são suas propriedades? Quão empolgantes as possibilidades?\" – Zoltun Kell"
                 }
               }
@@ -33165,10 +33528,11 @@ const catalog = [
                 },
                 {
                   "text": "+1 na contagem do conjunto Sombra de Harash. É possível equipar {1} amuleto Único adicional.",
-                  "kind": "aspect"
+                  "kind": "horadric"
                 }
               ],
               "sockets": [],
+              "set": null,
               "flavor": ""
             },
             "i18n": {
@@ -33199,10 +33563,11 @@ const catalog = [
                     },
                     {
                       "text": "+1 Set count to Shadow of Harash. You may equip {1} additional Unique Charm.",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               },
@@ -33233,10 +33598,11 @@ const catalog = [
                     },
                     {
                       "text": "+1 na contagem do conjunto Sombra de Harash. É possível equipar {1} amuleto Único adicional.",
-                      "kind": "aspect"
+                      "kind": "horadric"
                     }
                   ],
                   "sockets": [],
+                  "set": null,
                   "flavor": ""
                 }
               }
@@ -33259,7 +33625,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+3 para habilidades de __Abyss__",
+                  "text": "+3 para habilidades de __Abismo__",
                   "kind": ""
                 },
                 {
@@ -33268,6 +33634,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Rito do Incógnito",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                  },
+                  {
+                    "req": 3,
+                    "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                  }
+                ]
+              },
               "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
             },
             "i18n": {
@@ -33290,6 +33673,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Rite of the Nameless",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Casting a __Sigil__ Skill begins a Ritual for {60} seconds that grants 100% damage which intensifies up to 200% as the Ritual nears its end. Completing __Sigils__ progresses the Ritual by {6} seconds and when the timer ends your next __Sigil__ Skill unleashes the Power Within, making your __Occult__ Skills free to cast for {6} seconds."
+                      },
+                      {
+                        "req": 3,
+                        "text": "The Ritual grants {20%} Damage Reduction that intensifies with the Ritual up to {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Casting a __Sigil__ Skill now creates all Base __Sigil__ Skills at once. You deal 200% increased damage to enemies in Base __Sigil__ Skills, doubled while the Power Within is unleashed."
+                      }
+                    ]
+                  },
                   "flavor": "\"You believe you Horadrim are the hope of humanity? No. You are feckless, self-absorbed traitors—unwilling to sully your hands with what is truly necessary.\" -The Nameless"
                 }
               },
@@ -33303,7 +33703,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+3 para habilidades de __Abyss__",
+                      "text": "+3 para habilidades de __Abismo__",
                       "kind": ""
                     },
                     {
@@ -33312,6 +33712,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Rito do Incógnito",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                      },
+                      {
+                        "req": 3,
+                        "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                      }
+                    ]
+                  },
                   "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
                 }
               }
@@ -33334,7 +33751,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+3 para habilidades de __Abyss__",
+                  "text": "+3 para habilidades de __Abismo__",
                   "kind": ""
                 },
                 {
@@ -33343,6 +33760,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Rito do Incógnito",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                  },
+                  {
+                    "req": 3,
+                    "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                  }
+                ]
+              },
               "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
             },
             "i18n": {
@@ -33365,6 +33799,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Rite of the Nameless",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Casting a __Sigil__ Skill begins a Ritual for {60} seconds that grants 100% damage which intensifies up to 200% as the Ritual nears its end. Completing __Sigils__ progresses the Ritual by {6} seconds and when the timer ends your next __Sigil__ Skill unleashes the Power Within, making your __Occult__ Skills free to cast for {6} seconds."
+                      },
+                      {
+                        "req": 3,
+                        "text": "The Ritual grants {20%} Damage Reduction that intensifies with the Ritual up to {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Casting a __Sigil__ Skill now creates all Base __Sigil__ Skills at once. You deal 200% increased damage to enemies in Base __Sigil__ Skills, doubled while the Power Within is unleashed."
+                      }
+                    ]
+                  },
                   "flavor": "\"You believe you Horadrim are the hope of humanity? No. You are feckless, self-absorbed traitors—unwilling to sully your hands with what is truly necessary.\" -The Nameless"
                 }
               },
@@ -33378,7 +33829,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+3 para habilidades de __Abyss__",
+                      "text": "+3 para habilidades de __Abismo__",
                       "kind": ""
                     },
                     {
@@ -33387,6 +33838,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Rito do Incógnito",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                      },
+                      {
+                        "req": 3,
+                        "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                      }
+                    ]
+                  },
                   "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
                 }
               }
@@ -33409,7 +33877,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+3 para habilidades de __Abyss__",
+                  "text": "+3 para habilidades de __Abismo__",
                   "kind": ""
                 },
                 {
@@ -33418,6 +33886,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Rito do Incógnito",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                  },
+                  {
+                    "req": 3,
+                    "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                  }
+                ]
+              },
               "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
             },
             "i18n": {
@@ -33440,6 +33925,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Rite of the Nameless",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Casting a __Sigil__ Skill begins a Ritual for {60} seconds that grants 100% damage which intensifies up to 200% as the Ritual nears its end. Completing __Sigils__ progresses the Ritual by {6} seconds and when the timer ends your next __Sigil__ Skill unleashes the Power Within, making your __Occult__ Skills free to cast for {6} seconds."
+                      },
+                      {
+                        "req": 3,
+                        "text": "The Ritual grants {20%} Damage Reduction that intensifies with the Ritual up to {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Casting a __Sigil__ Skill now creates all Base __Sigil__ Skills at once. You deal 200% increased damage to enemies in Base __Sigil__ Skills, doubled while the Power Within is unleashed."
+                      }
+                    ]
+                  },
                   "flavor": "\"You believe you Horadrim are the hope of humanity? No. You are feckless, self-absorbed traitors—unwilling to sully your hands with what is truly necessary.\" -The Nameless"
                 }
               },
@@ -33453,7 +33955,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+3 para habilidades de __Abyss__",
+                      "text": "+3 para habilidades de __Abismo__",
                       "kind": ""
                     },
                     {
@@ -33462,6 +33964,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Rito do Incógnito",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                      },
+                      {
+                        "req": 3,
+                        "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                      }
+                    ]
+                  },
                   "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
                 }
               }
@@ -33484,7 +34003,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+3 para habilidades de __Abyss__",
+                  "text": "+3 para habilidades de __Abismo__",
                   "kind": ""
                 },
                 {
@@ -33493,6 +34012,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Rito do Incógnito",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                  },
+                  {
+                    "req": 3,
+                    "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                  },
+                  {
+                    "req": 5,
+                    "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                  }
+                ]
+              },
               "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
             },
             "i18n": {
@@ -33515,6 +34051,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Rite of the Nameless",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Casting a __Sigil__ Skill begins a Ritual for {60} seconds that grants 100% damage which intensifies up to 200% as the Ritual nears its end. Completing __Sigils__ progresses the Ritual by {6} seconds and when the timer ends your next __Sigil__ Skill unleashes the Power Within, making your __Occult__ Skills free to cast for {6} seconds."
+                      },
+                      {
+                        "req": 3,
+                        "text": "The Ritual grants {20%} Damage Reduction that intensifies with the Ritual up to {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Casting a __Sigil__ Skill now creates all Base __Sigil__ Skills at once. You deal 200% increased damage to enemies in Base __Sigil__ Skills, doubled while the Power Within is unleashed."
+                      }
+                    ]
+                  },
                   "flavor": "\"You believe you Horadrim are the hope of humanity? No. You are feckless, self-absorbed traitors—unwilling to sully your hands with what is truly necessary.\" -The Nameless"
                 }
               },
@@ -33528,7 +34081,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+3 para habilidades de __Abyss__",
+                      "text": "+3 para habilidades de __Abismo__",
                       "kind": ""
                     },
                     {
@@ -33537,6 +34090,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Rito do Incógnito",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Lançar uma habilidade de __Sigilo__ inicia um ritual por {60} s que concede 100% de dano, que se intensifica até 200% à medida que o ritual se aproxima do fim. Concluir __Sigilos__ avança o ritual em {6} s e, quando o tempo acaba, sua próxima habilidade de __Sigilo__ libera Poder Interior, fazendo com que suas habilidades de __Ocultismo__ não tenham custo de lançamento por {6} s."
+                      },
+                      {
+                        "req": 3,
+                        "text": "O ritual concede {20%} de redução de dano que se intensifica com o ritual até {40%}."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Lançar uma habilidade de __Sigilo__ agora cria todas as habilidades básicas de __Sigilo__ de uma só vez. Você causa 200% a mais de dano a inimigos dentro das habilidades básicas de __Sigilo__, dobrado enquanto Poder Interior estiver liberado."
+                      }
+                    ]
+                  },
                   "flavor": "\"Vocês, Horadrim, acreditam ser a esperança da humanidade? Não, vocês são traidores egoístas e irresponsáveis, que se recusam a sujar as mãos com o que é realmente necessário.\" – O Incógnito"
                 }
               }
@@ -33559,7 +34129,7 @@ const catalog = [
               "power": "900 de Poder do Item",
               "affixes": [
                 {
-                  "text": "+3 para habilidades de __Abyss__",
+                  "text": "+3 para habilidades de __Abismo__",
                   "kind": ""
                 },
                 {
@@ -33568,6 +34138,23 @@ const catalog = [
                 }
               ],
               "sockets": [],
+              "set": {
+                "name": "Sombra de Harash",
+                "bonuses": [
+                  {
+                    "req": 2,
+                    "text": "Inimigos dentro de áreas de Forma de Sombra são dominados por até {#} s, impedindo-os de agir e fazendo-os se mover para onde você mirar com habilidades de __Relançamento__."
+                  },
+                  {
+                    "req": 3,
+                    "text": "Forma de Sombra reduz o dano recebido em {25%} e deixa rastros de sombra de __Sigilo de Subversão__ atrás de você enquanto se move."
+                  },
+                  {
+                    "req": 5,
+                    "text": "O dano da sua habilidade __Abissal__ aumenta em 350% enquanto você tiver a Forma de Sombra, mas cada lançamento consome {1} acúmulo. Inimigos dominados e chefes com vertigem recebem 100% de dano adicional."
+                  }
+                ]
+              },
               "flavor": "\"Foi minha ira que atraiu os demônios para o nosso mundo. Agora só resta o medo. As sombras consomem minha mente quando a noite cai. Preciso confrontá-las. Comandá-las!\" – Jere Harash"
             },
             "i18n": {
@@ -33590,6 +34177,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Shadow of Harash",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Enemies within Shadowform areas are Dominated for up to {#} seconds, preventing them from acting and causing them to move where you target with __Recast__ Skills."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Shadowform reduces damage taken by {25%} and leaves __Sigil of Subversion__ shadow trails behind you while moving."
+                      },
+                      {
+                        "req": 5,
+                        "text": "Your __Abyss__ Skill damage is increased by 350% while you have Shadowform but each cast consumes {1} stack. Dominated enemies and Staggered Bosses take an additional 100% damage."
+                      }
+                    ]
+                  },
                   "flavor": "\"It was my rage which first called demons to our world. Now I have only fear. Shadows tear at my mind by night. I must confront them. Command them!\" -Jere Harash"
                 }
               },
@@ -33603,7 +34207,7 @@ const catalog = [
                   "power": "900 de Poder do Item",
                   "affixes": [
                     {
-                      "text": "+3 para habilidades de __Abyss__",
+                      "text": "+3 para habilidades de __Abismo__",
                       "kind": ""
                     },
                     {
@@ -33612,6 +34216,23 @@ const catalog = [
                     }
                   ],
                   "sockets": [],
+                  "set": {
+                    "name": "Sombra de Harash",
+                    "bonuses": [
+                      {
+                        "req": 2,
+                        "text": "Inimigos dentro de áreas de Forma de Sombra são dominados por até {#} s, impedindo-os de agir e fazendo-os se mover para onde você mirar com habilidades de __Relançamento__."
+                      },
+                      {
+                        "req": 3,
+                        "text": "Forma de Sombra reduz o dano recebido em {25%} e deixa rastros de sombra de __Sigilo de Subversão__ atrás de você enquanto se move."
+                      },
+                      {
+                        "req": 5,
+                        "text": "O dano da sua habilidade __Abissal__ aumenta em 350% enquanto você tiver a Forma de Sombra, mas cada lançamento consome {1} acúmulo. Inimigos dominados e chefes com vertigem recebem 100% de dano adicional."
+                      }
+                    ]
+                  },
                   "flavor": "\"Foi minha ira que atraiu os demônios para o nosso mundo. Agora só resta o medo. As sombras consomem minha mente quando a noite cai. Preciso confrontá-las. Comandá-las!\" – Jere Harash"
                 }
               }
@@ -33696,7 +34317,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {s1} s.",
+                  "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {6} s.",
                   "kind": "aspect"
                 }
               ],
@@ -33714,7 +34335,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Invoke the Barbarian's __War Cry__ Skill, increasing your damage dealt by {7.5%} for {s1} seconds.",
+                      "text": "Invoke the Barbarian's __War Cry__ Skill, increasing your damage dealt by {7.5%} for {6} seconds.",
                       "kind": "aspect"
                     }
                   ],
@@ -33732,7 +34353,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {s1} s.",
+                      "text": "Invoca a habilidade __Grito de Guerra__ de Bárbaro, aumentando o dano que você causa em {7,5%} por {6} s.",
                       "kind": "aspect"
                     }
                   ],
@@ -33820,7 +34441,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                  "text": "Ganha {2%} de chance de acerto crítico por {5} s, até {10%}.",
                   "kind": "aspect"
                 }
               ],
@@ -33838,7 +34459,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Gain {s1}% Critical Strike Chance for {5} seconds, up to {10%}.",
+                      "text": "Gain {2%} Critical Strike Chance for {5} seconds, up to {10%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -33856,7 +34477,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Ganha {s1}% de chance de acerto crítico por {5} s, até {10%}.",
+                      "text": "Ganha {2%} de chance de acerto crítico por {5} s, até {10%}.",
                       "kind": "aspect"
                     }
                   ],
@@ -34008,7 +34629,7 @@ const catalog = [
               "power": "",
               "affixes": [
                 {
-                  "text": "Atravessa as sombras do Inferno para emergir no local selecionado, ganhando {4} acúmulos de Forma de Sombra assim como 50%[x] a mais de velocidade de movimento que reduz ao longo de {#} s.",
+                  "text": "Atravessa as sombras do Inferno para emergir no local selecionado, ganhando {4} acúmulos de Forma de Sombra assim como 50% a mais de velocidade de movimento que reduz ao longo de {#} s.",
                   "kind": "skill"
                 }
               ],
@@ -34025,7 +34646,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Step through the shadows of Hell to emerge at the target location, gaining {4} stacks of Shadowform as well as 50%[x] increased Movement Speed which decays over {#} seconds.",
+                      "text": "Step through the shadows of Hell to emerge at the target location, gaining {4} stacks of Shadowform as well as 50% increased Movement Speed which decays over {#} seconds.",
                       "kind": "skill"
                     }
                   ],
@@ -34042,7 +34663,7 @@ const catalog = [
                   "power": "",
                   "affixes": [
                     {
-                      "text": "Atravessa as sombras do Inferno para emergir no local selecionado, ganhando {4} acúmulos de Forma de Sombra assim como 50%[x] a mais de velocidade de movimento que reduz ao longo de {#} s.",
+                      "text": "Atravessa as sombras do Inferno para emergir no local selecionado, ganhando {4} acúmulos de Forma de Sombra assim como 50% a mais de velocidade de movimento que reduz ao longo de {#} s.",
                       "kind": "skill"
                     }
                   ],

@@ -58,10 +58,15 @@ const SLOTS = {
   24: ['charm4', '', 'Berloque 4', 'Charm 4'], 25: ['charm5', '', 'Berloque 5', 'Charm 5'], 26: ['charm6', '', 'Berloque 6', 'Charm 6']
 };
 const ORDER = [4, 5, 13, 14, 15, 8, 6, 18, 16, 17, 9, 11, 12, 7, 10, 20, 21, 22, 23, 24, 25, 26];
-const RARITY = { en: { common: 'Common', rare: 'Rare', legendary: 'Legendary', unique: 'Unique', set: 'Set', mythic: 'Mythic Unique' },
-  pt: { common: 'Comum', rare: 'Raro', legendary: 'Lendário', unique: 'Único', set: 'de Conjunto', mythic: 'Único Mítico' } };
+const RARITY = { en: { common: 'Common', magic: 'Magic', rare: 'Rare', legendary: 'Legendary', unique: 'Unique', set: 'Set', mythic: 'Mythic Unique' },
+  pt: { common: 'Comum', magic: 'Mágico', rare: 'Raro', legendary: 'Lendário', unique: 'Único', set: 'de Conjunto', mythic: 'Único Mítico' } };
 // Raridade do item no planner: o campo "mythic" marca únicos elevados a Mítico; magicType 4 já é Mítico (selo, tocha…).
-const rarityOf = (it, def) => it.mythic || def.magicType === 4 ? 'mythic' : ['common', 'legendary', 'unique', 'set'][def.magicType] || 'legendary';
+const rarityOf = (it, def) => {
+  if (it.mythic || def.magicType === 4 || def.forcedQuality >= 5) return 'mythic';
+  // Selo lendário genérico: o jogo mostra Mágico/Raro conforme o número de afixos.
+  if (def.type === 'HoradricSeal' && def.magicType === 1) { const n = (it.explicits || []).length; if (n <= 1) return 'magic'; if (n === 2) return 'rare'; }
+  return ['common', 'legendary', 'unique', 'set'][def.magicType] || 'legendary';
+};
 const TWO_HANDED = /2H|Polearm|Staff|Bow|Crossbow|Glaive|Quarterstaff/;
 // Nome do espaço da arma pelo tipo do item (o mesmo número de espaço muda de classe para classe).
 function weaponSlot(slotNo, type) {
@@ -88,6 +93,8 @@ async function importBuild(entry, D, T) {
   const data = planner.data;
   const affixById = {}; for (const [k, v] of Object.entries(D.affixes)) affixById[v.id] = k;
   const classIdx = Object.entries(D.classes).find(([, c]) => c.name === planner.class)?.[0] ?? 0;
+  // Parâmetros de categoria (paramType 33) são o hash djb33 do nome da tag em minúsculas.
+  const tagByHash = {}; for (const k of Object.keys(D.skillTags || {})) { let h = 0; for (const c of k.toLowerCase()) h = (h * 33 + c.charCodeAt(0)) >>> 0; tagByHash[h] = k; }
   const skillKeyById = {}; for (const [k, s] of Object.entries(D.skills)) if (s?.id) skillKeyById[s.id] = k;
   const buildId = entry.id || planner.name.toLowerCase().replace(/[^\w]+/g, '-');
 
@@ -104,7 +111,12 @@ async function importBuild(entry, D, T) {
     const X = T[L], key = affixById[a.nid]; if (!key) return null;
     const def = D.affixes[key], txt = X.affixes[key] || {};
     let text;
-    if (txt.desc) text = gameText(txt.desc, a.values || [], L);
+    if (txt.desc) {
+      // Affix_Value_N está na posição do atributo com esse nome (os valores podem vir repetidos por atributo).
+      const vals = [...(a.values || [])], attrs = def.attributes || [];
+      attrs.forEach((at, k) => { const m = /^Affix_Value_(\d)$/.exec(D.attributes[at.id]?.name || ''); if (m && a.values?.[k] !== undefined) vals[+m[1] - 1] = a.values[k]; });
+      text = gameText(txt.desc, vals, L);
+    }
     else text = (def.attributes || []).map((at, k) => {
       const name = D.attributes[at.id]?.name;
       const desc = X.attributeDescriptions[name] || X.attributeDescriptions[name + '#'];
@@ -116,15 +128,41 @@ async function importBuild(entry, D, T) {
         if (pt === 7) p = RESOURCE[L][at.param] || '';
         else if (pt === 5) p = clean(X.skills[skillKeyById[at.param]]?.name || '');
         else if (pt === 0) p = DAMAGE[L][at.param] || '';
-        else if (pt === 33) p = (key.split('Category_')[1] || '').replace(/([a-z])([A-Z])/g, '$1 $2');
+        else if (pt === 33) p = clean(X.skillTags?.[tagByHash[at.param >>> 0]]?.name || '');
         return gameText(desc.replace(/\{value1\}/g, p).replace(/\{value2\}/g, '{value}'), [v], L);
       }
       return gameText(desc, [v], L);
     }).filter(Boolean).join(', ');
     if (!text) return null;
-    const line = { text, kind: kind || (txt.desc ? 'aspect' : '') };
-    if (a.greater) line.greater = true;
+    const line = { text, kind: kind || (/\{c_set\}/.test(txt.desc || '') ? 'horadric' : txt.desc ? 'aspect' : '') };
+    if (a.greater && kind !== 'tempered') line.greater = true;
     return line;
+  }
+  // Palavra rúnica: runa de condição + runa de efeito. A oferenda gerada/consumida escala o valor {s1}:
+  // efeito × max(1, cond/efeito); condição × max(1, efeito/cond). Ex.: MoniGar (100/25) → Gar 2 × 4 = 8%.
+  function runeword(runes, sock, L) {
+    const X = T[L], info = s => ({ s, d: D.items[s]?.rune || {}, t: X.items[s] || {} });
+    const cond = runes.map(info).find(r => /Condition/.test(D.items[r.s]?.type)), eff = runes.map(info).find(r => /Effect/.test(D.items[r.s]?.type));
+    const ratio = cond && eff && eff.d.value ? cond.d.value / eff.d.value : 1;
+    const s1 = r => { let v = (r.d.dynamicValue || 0) * (r === eff ? Math.max(1, ratio) : Math.max(1, 1 / ratio)); if (r.d.maxValue) v = Math.min(v, r.d.maxValue); return +v.toFixed(1); };
+    const text = r => gameText(String(r.t.rune?.desc || '').replace(/\{\/c\]/g, '{/c}').replace(/\{s1\}/g, s1(r)), [], L);
+    const lines = [cond, eff].filter(Boolean).map((r, k) => ({ text: text(r), tone: k ? 'rare' : 'legendary' }));
+    if (eff?.t.rune?.overflow) lines.push({ text: '(' + (L === 'pt' ? 'Excedente' : 'Overflow') + ': ' + clean(eff.t.rune.overflow) + ')', tone: 'muted' });
+    return { runes: runes.map(s => sock[s]), name: runes.map(s => clean(X.items[s]?.name)).join(''),
+      cost: cond && eff ? '(' + cond.d.value + '/' + eff.d.value + ')' : '', title: [clean(cond?.t.rune?.prefix), clean(eff?.t.rune?.suffix)].filter(Boolean).join(' '), lines };
+  }
+  // Espaços de amuleto do selo: base do item + afixos "+1 espaço".
+  function sealSlots(it, def) {
+    let n = (def.attributes || []).find(x => D.attributes[x.id]?.name === 'Talisman_Charm_Slot_Count_Base')?.value || 0;
+    if (!n) return 0;
+    for (const a of it.explicits || []) for (const at of D.affixes[affixById[a.nid]]?.attributes || []) if (/Talisman_Charm_Slot_Count(?!_Base)/.test(D.attributes[at.id]?.name || '')) n += a.values?.[0] ?? at.value ?? 1;
+    return n;
+  }
+  // Bônus do conjunto (amuletos de conjunto).
+  function setInfo(def, L) {
+    const set = def.set && D.itemSets[def.set]; if (!set) return null;
+    const X = T[L];
+    return { name: clean(X.itemSets?.[def.set]?.name || def.set), bonuses: set.bonuses.map(b => ({ req: b.required, text: gameText(X.affixes[b.affix]?.desc || '', [], L) })).filter(b => b.text) };
   }
   async function item(slotNo, it) {
     const def = D.items[it.id] || {};
@@ -138,32 +176,49 @@ async function importBuild(entry, D, T) {
     const i18n = {};
     for (const L of ['en', 'pt']) {
       const X = T[L], txt = X.items[it.id] || {}, typeName = clean(X.itemTypes[def.type]?.name || def.type || '');
-      const rlabel = RARITY[L][rarity];
+      // Linha de tipo como no jogo: [Ancestral] [Horádrico] Raridade Tipo.
+      const anc = it.upgrade > 0 || (def.type === 'HoradricSeal' && rarity !== 'magic' && rarity !== 'rare' && it.power >= 800);
+      const tags = L === 'pt' ? [it.horadric ? 'Horádrico' : '', anc ? 'Ancestral' : ''] : [anc ? 'Ancestral' : '', it.horadric ? 'Horadric' : ''];
+      const rlabel = [L === 'pt' ? '' : tags.filter(Boolean).join(' '), RARITY[L][rarity], L === 'pt' ? tags.filter(Boolean).join(' ') : ''].filter(Boolean).join(' ');
       // Aspectos dão nome ao item como prefixo ("Battle-Mad …") ou sufixo ("… of Anger Management").
       const g = genderOf(txt.name);
-      const prefix = clean(pickGender(aspectKeys.map(k => X.affixes[k]?.prefix).find(Boolean), g));
-      const suffix = clean(pickGender(aspectKeys.map(k => X.affixes[k]?.suffix).find(Boolean), g));
+      const prefix = clean(pickGender(X.affixes[aspectKeys[0]]?.prefix, g));
+      const suffix = prefix ? '' : clean(pickGender(X.affixes[aspectKeys[0]]?.suffix, g));
       const aspectLabel = (prefix || suffix || '').replace(/^(of (the )?|d[aeo]s? )/i, '');
       const affixes = [];
-      for (const a of it.explicits || []) { const l = affixLine(a, '', L); if (l) affixes.push(l); }
+      // Implícitos do item base (ex.: Indestrutível).
+      for (const k of def.implicits || []) { const nid = D.affixes[k]?.id; const l = nid && affixLine({ nid, values: [] }, 'implicit', L); if (l) affixes.push(l); }
+      // O jogo mostra só os 4 primeiros afixos comuns (2 nos amuletos de talismã); o perfil guarda antigos no fim.
+      let regular = 0; const maxRegular = /Charm/.test(def.type) && def.magicType === 3 ? 2 : 4;
+      for (const a of it.explicits || []) {
+        const k = affixById[a.nid], isPower = !!T.en.affixes[k]?.desc, cube = /^X2_Transfiguration/.test(k || '');
+        if (!isPower && !cube && ++regular > maxRegular) continue;
+        const l = affixLine(a, cube ? 'cube' : '', L); if (l) affixes.push(l);
+      }
+      const charmSlots = sealSlots(it, def);
+      if (charmSlots) affixes.unshift({ text: L === 'pt' ? 'Libera {' + charmSlots + '} espaços de amuleto' : 'Unlocks {' + charmSlots + '} Charm Slots', kind: 'implicit' });
       for (const a of it.tempered || []) { const l = affixLine(a, 'tempered', L); if (l) affixes.push(l); }
       if (it.horadric) { const l = affixLine(it.horadric, 'horadric', L); if (l) affixes.push(l); }
       for (const a of it.aspects || []) { const l = affixLine(a, 'aspect', L); if (l) affixes.push(l); }
       const sockets = [];
       const runes = (it.sockets || []).filter(s => s && /^Rune_/.test(s));
-      if (runes.length) sockets.push({
-        runes: runes.map(s => sock[s]), name: runes.map(s => clean(X.items[s]?.name)).join(''), title: '',
-        lines: runes.map((s, k) => ({ text: clean(X.items[s]?.name) + ': ' + gameText(X.items[s]?.rune?.desc || '', [], L), tone: k ? 'rare' : 'legendary' }))
-      });
+      if (runes.length) sockets.push(runeword(runes, sock, L));
       for (const g of (it.sockets || []).filter(s => s && !/^Rune_/.test(s))) sockets.push({ runes: [sock[g]], name: clean(X.items[g]?.name || g), title: '', lines: [] });
       const base = clean(txt.name);
+      // Selos: o lendário usa o nome aleatório do planner; mágico/raro é nomeado pelos afixos (prefixo + base + sufixo).
+      let sealName = '';
+      if (def.type === 'HoradricSeal' && rarity !== 'mythic') {
+        if (rarity === 'legendary') sealName = it.name || '';
+        else { const ks = (it.explicits || []).map(a => affixById[a.nid]); const pre = clean(pickGender(ks.map(k => X.affixes[k]?.prefix).find(Boolean), genderOf(txt.name))), suf = clean(pickGender(ks.map(k => X.affixes[k]?.suffix).find(Boolean), genderOf(txt.name)));
+          sealName = (L === 'pt' ? [base, pre, suf] : [pre, base, suf]).filter(Boolean).join(' '); }
+      }
       i18n[L] = {
         slot: wslot ? wslot[L === 'pt' ? 0 : 1] : (L === 'pt' ? slotPt : slotEn),
-        base: L === 'pt' ? [typeName, rlabel].join(' ') : [rlabel, typeName].join(' '),
-        name: unique ? base : (aspectLabel || base),
-        tip: { name: unique ? base : (L === 'pt' ? [base, prefix, suffix] : [prefix, base, suffix]).filter(Boolean).join(' '),
+        base: L === 'pt' ? [typeName, RARITY[L][rarity]].join(' ') : [RARITY[L][rarity], typeName].join(' '),
+        name: unique ? base : sealName || (aspectLabel || base),
+        tip: { name: unique ? base : sealName || (L === 'pt' ? [base, prefix, suffix] : [prefix, base, suffix]).filter(Boolean).join(' '),
           type: L === 'pt' ? typeName + ' ' + rlabel : rlabel + ' ' + typeName, power: it.power ? WORD[L].power(it.power) : '',
-          affixes, sockets, flavor: clean(txt.flavor) }
+          affixes, sockets, set: setInfo(def, L), flavor: clean(txt.flavor) }
       };
     }
     return { id, side, rarity, group: slotNo >= 20 ? 'Talismãs' : 'Equipamentos', image, origin: '', source: '', ...i18n.pt, i18n };
@@ -173,7 +228,7 @@ async function importBuild(entry, D, T) {
     for (const L of ['en', 'pt']) {
       const X = T[L], name = clean(X.items[s]?.name || s);
       i18n[L] = { slot: WORD[L].rune, base: WORD[L].rune, name, origin: WORD[L].socketed(SLOTS[slotNo]?.[L === 'pt' ? 2 : 3] || slotNo),
-        tip: { name, type: clean(X.itemTypes[D.items[s]?.type]?.name || WORD[L].rune), power: '', affixes: [{ text: gameText(X.items[s]?.rune?.desc || '', [], L), kind: 'aspect' }], sockets: [] } };
+        tip: { name, type: clean(X.itemTypes[D.items[s]?.type]?.name || WORD[L].rune), power: '', affixes: [{ text: gameText(String(X.items[s]?.rune?.desc || '').replace(/\{\/c\]/g, '{/c}').replace(/\{s1\}/g, D.items[s]?.rune?.dynamicValue ?? '#'), [], L), kind: 'aspect' }], sockets: [] } };
     }
     return { id: 'rune-' + s, side: '', rarity: ['common', 'magic', 'rare', 'legendary'][D.items[s]?.rune?.rarity] || 'rare', group: 'Runas', image: await icon(D.items[s]?.image), source: url, ...i18n.pt, i18n };
   }
@@ -194,7 +249,13 @@ async function importBuild(entry, D, T) {
   for (const p of data.profiles) {
     if (p.hidden) continue;
     const items = [];
-    for (const slotNo of ORDER) { const it = data.items[p.items?.[slotNo]]; if (it) items.push(await item(slotNo, it)); }
+    // O selo define quantos espaços de amuleto estão liberados (21…20+N).
+    const seal = data.items[p.items?.[20]];
+    const slotsOpen = seal ? sealSlots(seal, D.items[seal.id] || {}) || 6 : 6;
+    for (const slotNo of ORDER) {
+      if (slotNo > 20 + slotsOpen) continue;
+      const it = data.items[p.items?.[slotNo]]; if (it) items.push(await item(slotNo, it));
+    }
     const seen = new Set();
     for (const slotNo of ORDER) {
       const it = data.items[p.items?.[slotNo]]; if (!it) continue;

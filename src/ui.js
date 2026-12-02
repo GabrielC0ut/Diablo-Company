@@ -202,12 +202,12 @@ const runeSrc=r=>r.includes('/')?r:'assets/'+r+'.webp';
 function tipHtml(i){
  const t=i.tip;
  if(!t)return '<h4>'+esc(i.slot)+'</h4><p class="tip-type">'+esc(i.base)+'</p><hr><p class="tip-aspect">'+(i.group==='Equipamentos'?esc(/^aspecto/i.test(i.name)?i.name:'Aspecto: '+i.name):esc(i.name))+'</p><p class="tip-muted">Atributos ainda não cadastrados para esta peça.</p>';
- const mark={horadric:'<i class="mk cube">◈</i>',skill:'<i class="mk dot">·</i>',tempered:'<i class="mk anvil"><svg viewBox="0 0 24 14"><path d="M0 2h18l6-2v3l-5 3v3h-4l2 5H7l2-5H5C2 9 0 6 0 2z"/></svg></i>',aspect:'<i class="mk star">★</i>'};
+ const mark={cube:'<i class="mk cube">◈</i>',implicit:'<i class="mk dot">◇</i>',horadric:'<i class="mk cube">◈</i>',skill:'<i class="mk dot">·</i>',tempered:'<i class="mk anvil"><svg viewBox="0 0 24 14"><path d="M0 2h18l6-2v3l-5 3v3h-4l2 5H7l2-5H5C2 9 0 6 0 2z"/></svg></i>',aspect:'<i class="mk star">★</i>'};
  return '<h4>'+esc(t.name)+'</h4><p class="tip-type">'+esc(t.type)+'</p>'+(t.power?'<p class="tip-power">'+esc(t.power)+'</p>':'')+'<hr>'+
   (t.base?'<p class="tip-base">'+esc(t.base)+'</p>':'')+
   '<ul>'+(t.affixes||[]).map(a=>'<li class="'+(a.kind||'')+(a.greater?' greater':'')+'">'+(a.greater&&!a.kind?'<i class="mk gr">✦</i>':mark[a.kind]||'<i class="mk dot">◆</i>')+'<span>'+fmt(a.text)+(a.range?' <span class="rng">'+esc(a.range)+'</span>':'')+'</span></li>').join('')+'</ul>'+
   (t.sockets||[]).map(s=>'<div class="sock"><span class="runes">'+s.runes.map(r=>'<img src="'+esc(runeSrc(r))+'" alt="">').join('')+'</span><div><p class="sockhead"><b>'+esc(s.name)+'</b> <span class="rng">'+esc(s.cost||'')+'</span>'+(s.title?' - <b>'+esc(s.title)+'</b>':'')+'</p>'+
-   (s.lines||[]).map(l=>'<p class="tone-'+esc(l.tone||'')+'">'+fmt(l.text)+'</p>').join('')+'</div></div>').join('')+(t.flavor?'<p class="flavor">'+esc(t.flavor)+'</p>':'');
+   (s.lines||[]).map(l=>'<p class="tone-'+esc(l.tone||'')+'">'+fmt(l.text)+'</p>').join('')+'</div></div>').join('')+(t.set?'<div class="tipset"><b>'+esc(t.set.name)+'</b>'+t.set.bonuses.map(x=>'<p><span>('+x.req+')</span> '+fmt(x.text)+'</p>').join('')+'</div>':'')+(t.flavor?'<p class="flavor">'+esc(t.flavor)+'</p>':'');
 }
 function placeTip(target){
  const z=parseFloat(root.style.zoom)||1, r=target.getBoundingClientRect();

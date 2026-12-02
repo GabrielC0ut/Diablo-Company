@@ -292,3 +292,8 @@ dialog input{display:block;margin:8px 0;width:260px}
 .tip.r-mythic h4,.tip.r-mythic .tip-type{color:var(--r-mythic)}
 .tip.r-set{border-color:#3f8f3a}.tip.r-set h4,.tip.r-set .tip-type{color:var(--r-set)}
 .tip.r-rare h4,.tip.r-rare .tip-type{color:var(--r-rare)}.tip.r-magic h4,.tip.r-magic .tip-type{color:var(--r-magic)}
+.tip li.cube span{color:#c9a6ef}
+.tip li.implicit span{color:#e9e3d8}
+.tipset{margin-top:10px;padding-top:8px;border-top:1px solid #3a4a33}
+.tipset b{color:var(--r-set);font-weight:400;display:block;margin-bottom:4px}
+.tipset p{margin:2px 0;color:#9fd79b;font-size:14px}.tipset span{color:#6f8f6a}
