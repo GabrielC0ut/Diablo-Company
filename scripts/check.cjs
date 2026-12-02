@@ -9,6 +9,10 @@ for (const directory of ['src', 'scripts']) {
     }
   }
 }
+// O preload expõe window.desktop: declarar um global com o mesmo nome quebra o app no Electron (tela preta).
+for (const name of fs.readdirSync('src').filter(n => n.endsWith('.js'))) {
+  if (/^(?:const|let|var)\s[^;]*\bdesktop\s*=/m.test(fs.readFileSync(path.join('src', name), 'utf8'))) throw new Error(name + ' declara o global "desktop", que conflita com o preload.');
+}
 const manifest = require('../package.json');
 const lock = require('../package-lock.json');
 if (manifest.version !== lock.version || manifest.version !== lock.packages[''].version) {

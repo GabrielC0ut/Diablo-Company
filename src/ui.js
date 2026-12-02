@@ -1,4 +1,4 @@
-const root=document.querySelector('#app'), desktop=window.desktop;
+const root=document.querySelector('#app'), desk=window.desktop;
 const compact=new URLSearchParams(location.search).get('mode')==='compact';
 const stateKey='sanctuary.progress.v1';
 let data={}, page='Visão geral', selected='', pendingOnly=false, unlocked=false, status='', search='';
@@ -6,7 +6,7 @@ const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;
 const el=id=>document.getElementById(id);
 function save(){
   try{
-    if(desktop){if(!desktop.write(data))throw Error();}
+    if(desk){if(!desk.write(data))throw Error();}
     else localStorage.setItem(stateKey,JSON.stringify(data));
   }catch{el('alert').textContent='Falha ao salvar o progresso. Verifique o espaço disponível.';}
 }
@@ -54,7 +54,7 @@ function sidebar(){
   (status?button('update',esc(status),'sidelink muted'):'')+'</footer></aside>';
 }
 function titlebar(build){
- const controls=desktop?'':'<span class="winctl" aria-hidden="true"><i>&#8211;</i><i>&#9744;</i><i>&#10005;</i></span>';
+ const controls=desk?'':'<span class="winctl" aria-hidden="true"><i>&#8211;</i><i>&#9744;</i><i>&#10005;</i></span>';
  return '<header class="titlebar"><nav class="crumb">'+button('page',ico('home'),'crumbhome','Catálogo',' aria-label="Catálogo de builds"')+'<span class="sep">›</span>'+
   button('page','Minhas builds','crumblink','Catálogo')+'<span class="sep">/</span><b>'+esc(build.hero)+'</b></nav>'+controls+'</header>';
 }
@@ -148,9 +148,9 @@ root.onclick=e=>{
  if(a==='pin'){progress.pin=progress.pin===v?'':v;save();}
  if(a==='build'){data.build=v;data.variant='';selected='';page='Visão geral';save();}
  if(a==='new'){const dialog=document.createElement('dialog');dialog.innerHTML='<form><label>Nome do personagem <input required maxlength="50"></label><button class="action">Criar</button><button type="button" class="action">Cancelar</button></form>';document.body.append(dialog);dialog.querySelector('[type=button]').onclick=()=>dialog.close();dialog.onclose=()=>dialog.remove();dialog.querySelector('form').onsubmit=ev=>{ev.preventDefault();const name=dialog.querySelector('input').value.trim();if(!name)return;if(!data.profiles.includes(name))data.profiles.push(name);data.profile=name;selected='';save();dialog.close();show();};dialog.showModal();return;}
- if(a==='url'){if(desktop)desktop.url(v);else window.open(v,'_blank','noopener');return;}
- if(a==='update'){if(status==='Reiniciar para atualizar')desktop?.restart();return;}
- if(a==='compact'||a==='overview'){if(desktop)desktop.mode(a);else location.search=a==='compact'?'?mode=compact':'';return;}
+ if(a==='url'){if(desk)desk.url(v);else window.open(v,'_blank','noopener');return;}
+ if(a==='update'){if(status==='Reiniciar para atualizar')desk?.restart();return;}
+ if(a==='compact'||a==='overview'){if(desk)desk.mode(a);else location.search=a==='compact'?'?mode=compact':'';return;}
  show();
 };
 root.oninput=e=>{if(e.target.id==='search'){search=e.target.value;results();}};
@@ -163,13 +163,13 @@ root.onchange=e=>{
  show();
 };
 root.onsubmit=async e=>{if(e.target.id!=='prefs')return;e.preventDefault();const f=new FormData(e.target),keys=[f.get('overview').trim(),f.get('interactive').trim()],opacity=Number(f.get('opacity'));
- if(desktop && !await desktop.prefs(keys,opacity)){el('alert').textContent='Atalho inválido ou em uso. Escolha outra combinação.';return;}
+ if(desk && !await desk.prefs(keys,opacity)){el('alert').textContent='Atalho inválido ou em uso. Escolha outra combinação.';return;}
  el('alert').textContent='';data.keys=keys;data.opacity=opacity;save();show();};
 (async()=>{
- try{data=desktop?await desktop.read():JSON.parse(localStorage.getItem(stateKey)||'{}');}
+ try{data=desk?await desk.read():JSON.parse(localStorage.getItem(stateKey)||'{}');}
  catch{el('alert').textContent='Falha ao abrir o progresso salvo. Reinicie o aplicativo.';return;}
  setLang(data.lang||'pt');
- if(desktop){status=await desktop.status();desktop.onStatus(v=>{status=v;show();});desktop.sync(v=>{data=v;if((data.lang||'pt')!==LANG)setLang(data.lang);show();});desktop.interaction(v=>{unlocked=v;show();});}
+ if(desk){status=await desk.status();desk.onStatus(v=>{status=v;show();});desk.sync(v=>{data=v;if((data.lang||'pt')!==LANG)setLang(data.lang);show();});desk.interaction(v=>{unlocked=v;show();});}
  show();
 })();
 
