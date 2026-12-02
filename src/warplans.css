@@ -1,0 +1,95 @@
+/* Planos de guerra. Nós, molduras e linhas seguem o planner Maxroll (regras .d4t-TreeGraph .d4t-node-war*,
+   .d4t-node-root, .d4t-node-joint e .d4t-line de embed.css): sprite assets/skilltree/frames.webp (450 × 1750) e
+   assets/warplans/line.webp (40 × 120, 3 estados). Cabeçalho, abas, cartões e controles reaproveitam src/paragon.css (pg*). */
+.page-Planos-de-guerra{overflow:hidden!important}
+.page-Planos-de-guerra .guide{display:flex;flex-direction:column;flex:1;min-height:0}
+
+/* abas das árvores (ícones do planner) */
+.wptrees{display:flex;gap:6px;margin:0 0 12px}
+.wptt{position:relative;width:52px;height:52px;display:grid;place-items:center;border:1px solid #2f2a22;border-radius:5px;
+ background:linear-gradient(180deg,#191714,#100f0d);box-shadow:inset 0 0 12px #000a}
+.wptt .ic{width:34px;height:34px;background:center/contain no-repeat;filter:brightness(.8)}
+.wptt small{position:absolute;right:3px;bottom:1px;font:600 11px "Segoe UI",sans-serif;color:#9b917f}
+.wptt:hover{border-color:var(--bronze)}
+.wptt:hover .ic,.wptt.on .ic{filter:none}
+.wptt.on{border-color:#a8742f;background:linear-gradient(180deg,#3a2713,#1d150d);box-shadow:inset 0 0 0 1px #5a3d1a,0 2px 0 var(--gold)}
+.wptt.on small{color:var(--gold2)}
+.wptt.ok:after{content:'✓';position:absolute;left:3px;top:1px;font-size:11px;color:var(--ok)}
+
+/* vista */
+.wpview{position:relative;overflow:hidden;min-height:0;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;
+ background:radial-gradient(ellipse at 50% 45%,#171513 0,#0d0c0b 70%);border:1px solid #3b2f22;border-radius:4px;box-shadow:inset 0 0 60px #000}
+.wpview.dragging{cursor:grabbing}
+.wptitle{position:absolute;left:0;right:0;top:10px;z-index:5;margin:0;text-align:center;font:400 19px var(--caps);letter-spacing:.06em;color:var(--title);
+ text-shadow:0 1px 3px #000;pointer-events:none}
+.wpgraph{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
+
+/* nós (tamanhos e posições de sprite do planner) */
+.wpn{position:absolute;z-index:1;transform:translate(-50%,-50%);padding:0;border:0;background:url(../assets/skilltree/frames.webp) no-repeat;font-style:normal}
+.wpn .ic{position:absolute;background:center/contain no-repeat;filter:brightness(50%)}
+.wpn.on .ic{filter:none}
+.wpn.root{width:140px;height:140px;background-position:0 0}
+.wpn.root.on{background-position:-140px 0}
+.wpn.root .ic{inset:16px}
+.wpn.war{width:120px;height:120px;background-position:0 -1332px;cursor:pointer}
+.wpn.war.on{background-position:-240px -1332px}
+.wpn.war .ic{inset:32px}
+.wpn.choice{width:106px;height:106px;background-position:0 -1452px;cursor:pointer}
+.wpn.choice.on{background-position:-212px -1452px}
+/* O planner usa mask-image com frames.webp (-330px -1464px); em file:// a máscara é bloqueada por CORS,
+   então o losango medido nesse recorte do sprite vira clip-path. */
+.wpn.choice .ic{inset:12px;clip-path:polygon(51% 19%,83% 49%,51% 79%,19% 49%)}
+.wpn.joint{width:24px;height:24px;background-position:-132px -460px}
+.wpn.joint.on{background-position:-180px -460px}
+.wpn:is(.war,.choice):hover .ic,.wpn:is(.war,.choice):focus-visible .ic{filter:brightness(1.2)}
+.wpn:focus{outline:none}
+.wpn:focus-visible,.wpn.sel{filter:drop-shadow(0 0 6px #e9a54a) drop-shadow(0 0 3px #e9a54a)}
+.wpn .rank{position:absolute;left:0;top:0;font:400 20px var(--caps);color:#fff;padding:0 4px;background:linear-gradient(to right,transparent,#000,#000);text-align:right}
+.wpn .chk{position:absolute;right:14px;bottom:14px;width:26px;height:26px;border-radius:50%;background:#1f4d1a;border:2px solid var(--ok);box-shadow:0 0 6px #000}
+.wpn.choice .chk{right:4px;bottom:4px}
+.wpn .chk:after{content:'';position:absolute;left:8px;top:3px;width:6px;height:11px;border:solid #bff5b6;border-width:0 3px 3px 0;transform:rotate(45deg)}
+
+/* linhas */
+.wpl{position:absolute;height:40px;margin-top:-20px;transform-origin:0 50%;background:url(../assets/warplans/line.webp) 0 0;pointer-events:none}
+.wpl.on{background-position-y:-80px}
+
+/* tooltip, como o do jogo: ícone no topo, título, separador, texto */
+.wptip{position:absolute;z-index:30;width:330px;pointer-events:none;padding:44px 18px 12px;margin-top:34px;font:15px/1.45 var(--serif);color:#aaa294;
+ background:linear-gradient(180deg,#1d1a17f7,#0f0e0cf7);border:1px solid #57524a;box-shadow:0 0 0 1px #000,inset 0 0 0 3px #0008,inset 0 0 0 4px #3a352e,0 10px 30px #000c;border-radius:2px}
+.wptip[hidden]{display:none}
+.wptop{position:absolute;left:50%;top:-34px;width:68px;height:68px;margin-left:-34px;border-radius:50%;background:radial-gradient(#2a2520,#0d0c0b 70%);
+ box-shadow:0 0 0 2px #6f6658,0 0 0 4px #141210,0 0 0 5px #4a443b,0 4px 10px #000}
+.wptop i{position:absolute;inset:9px;background:center/contain no-repeat;border-radius:50%}
+.wptop.choice{border-radius:4px;transform:rotate(45deg) scale(.86)}
+.wptop.choice i{transform:rotate(-45deg);border-radius:0}
+.wpttitle{text-align:center;font:400 21px var(--caps);letter-spacing:.04em;color:#fff;margin:0 0 2px}
+.wptrank{text-align:center;font-size:13px;color:#aaa294}
+.wptrank b{color:#e9a54a;font-weight:400}
+.wptsep{height:1px;margin:8px 0 10px;background:linear-gradient(90deg,transparent,#8c8476,transparent)}
+.wptip p,.wpsel p{margin:0 0 8px}
+.wptdesc{color:#aaa294}
+.wpnum{font-weight:400;color:#e9a54a}
+.wpimp{font-weight:400;color:#e3e0d9}
+.wpttag{font-size:13px;padding:6px 8px;background:#0007;border-left:2px solid #6f6658;color:#9b9384}
+.wptstate{font:12px "Segoe UI",sans-serif;color:#8f8676;border-top:1px solid #3b2e20;padding-top:6px;margin-top:4px}
+.wptstate.on{color:#e9b765}
+
+/* painel lateral */
+.wpsel{position:relative;padding-top:12px}
+.wpsel .wptop{position:relative;left:auto;top:auto;margin:4px auto 10px}
+.wpsel .action{margin-top:6px;width:100%;text-align:center}
+.wplist{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.wplist li{display:flex;align-items:center;gap:6px}
+.wpitem{flex:1;display:flex;align-items:center;gap:9px;padding:4px 6px;border-radius:3px;min-width:0;text-align:left}
+.wpitem:hover,.wplist li.sel .wpitem{background:#221d16}
+.wpitem .ic{width:30px;height:30px;flex:none;background:#0d0c0b center/24px no-repeat;border:1px solid #7a0805;border-radius:50%}
+.wpitem span{display:flex;flex-direction:column;min-width:0}
+.wpitem em{font-style:normal;color:#efc480;font-family:var(--serif);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wpitem small{color:var(--muted);font-size:12px}
+.wplist li.done em{color:#9fd69a}
+.wpnotes h4{font:400 14px var(--caps);color:#efc480;margin:0 0 6px}
+.wpnotes p{margin:0 0 6px;color:#d7cfc1;line-height:1.45}
+.wpnotes ul{margin:0 0 6px;padding-left:18px;color:#d7cfc1}
+
+/* rótulo mais longo do menu lateral: cabe na largura da barra sem cortar a moldura ativa */
+.side nav .nav[data-value="Planos de guerra"]{gap:10px;padding-right:8px;letter-spacing:-.01em}

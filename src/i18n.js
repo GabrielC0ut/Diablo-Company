@@ -196,7 +196,13 @@ const UI_EN = {
 "Próximo objetivo": "Next goal",
 "Nenhum objetivo fixado. Fixe uma peça para acompanhá-la no overlay.": "No goal pinned. Pin a piece to track it in the overlay.",
 "Todas as peças estão equipadas.": "Every piece is equipped.",
-"Grupo concluído.": "Group complete."
+"Grupo concluído.": "Group complete.",
+"Planos de guerra ainda não importados para esta build.": "War plans not imported for this build yet.",
+"Escolha a atividade nos ícones acima. Passe o mouse num nó para ver o efeito. Clique para selecionar e marcar como feito. Duplo clique marca direto.": "Pick an activity from the icons above. Hover a node to see its effect. Click to select and mark it as done. Double-click marks directly.",
+"Nós escolhidos": "Chosen nodes",
+"Nenhum ponto nesta árvore.": "No points in this tree.",
+"Feitos": "Done",
+"Escolhido nesta variante": "Chosen in this variant"
 };
 const UI_EN_RULES = [
   [/^Baixando atualização (.*)…$/, "Downloading update $1…"],
@@ -221,5 +227,8 @@ const UI_EN_RULES = [
   [/^Raio (\d+)$/, "Radius $1"],
   [/^Requisito: (.+)$/, "Requires: $1"],
   [/^Rank (.+)$/, "Rank $1"],
-  [/^(.+) · ✓ Concluído$/, "$1 \u00b7 \u2713 Done"]
+  [/^(.+) · ✓ Concluído$/, "$1 \u00b7 \u2713 Done"],
+  [/^(.+) · ✓ Feito$/, "$1 \u00b7 \u2713 Done"],
+  [/^Marcar como feito (.+)$/, "Mark as done $1"],
+  [/^Desmarcar (.+)$/, "Unmark $1"]
 ];
