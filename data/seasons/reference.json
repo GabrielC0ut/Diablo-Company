@@ -16,12 +16,70 @@
               "id": "helm",
               "slot": "Elmo",
               "base": "Elmo Lendário",
-              "name": "Aspecto a confirmar",
+              "name": "Anger Management",
               "group": "Equipamentos",
               "side": "left",
-              "image": "assets/helm.svg",
-              "origin": "",
-              "source": ""
+              "image": "assets/helm.webp",
+              "origin": "Aspecto citado no guia Maxroll (S16). Veja a fonte para obter.",
+              "source": "https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide",
+              "tip": {
+                "name": "Runic Skullcap of Anger Management",
+                "type": "Legendary Helm",
+                "power": "850 Item Power",
+                "base": "1,275 Armor",
+                "affixes": [
+                  {
+                    "text": "+99 Strength",
+                    "range": "[83 - 99]"
+                  },
+                  {
+                    "text": "+1,225 Maximum Life",
+                    "range": "[1,016 - 1,225]"
+                  },
+                  {
+                    "text": "+4 Fury Regeneration",
+                    "range": "[3 - 4]"
+                  },
+                  {
+                    "text": "+326 Resistance to All Elements",
+                    "range": "[260 - 324]"
+                  },
+                  {
+                    "text": "+1,500 Maximum Life",
+                    "range": "[1,000 - 1,500]",
+                    "kind": "tempered"
+                  },
+                  {
+                    "text": "While above 50 Primary Resource, deal {20.0%}[x] [15.0 - 20.0]% increased damage and gain __Berserking__, but lose 3 Primary Resource Regeneration.",
+                    "kind": "aspect"
+                  }
+                ],
+                "sockets": [
+                  {
+                    "runes": [
+                      "cir",
+                      "qua"
+                    ],
+                    "name": "CirQua",
+                    "cost": "(300/50)",
+                    "title": "Lethargic Wind Walk",
+                    "lines": [
+                      {
+                        "text": "Cast 5 Skills then become exhausted for 3 seconds. (1 time)",
+                        "tone": "legendary"
+                      },
+                      {
+                        "text": "Gain 10% Movement Speed for 30 seconds, up to 50%.",
+                        "tone": "rare"
+                      },
+                      {
+                        "text": "(Overflow: Increased Duration)",
+                        "tone": "muted"
+                      }
+                    ]
+                  }
+                ]
+              }
             },
             {
               "id": "strength",
@@ -85,7 +143,7 @@
               "name": "Aspecto a confirmar",
               "group": "Equipamentos",
               "side": "right",
-              "image": "assets/amulet.svg",
+              "image": "assets/amulet.webp",
               "origin": "",
               "source": ""
             },

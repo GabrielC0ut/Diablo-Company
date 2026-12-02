@@ -176,3 +176,32 @@ root.addEventListener('keydown',e=>{
  if(!mods.length && !/^F(\d{1,2})$/.test(e.key))return;
  e.preventDefault();e.target.value=[...mods,e.key.toUpperCase()].join('+');
 });
+
+// ---------- Item tooltip (game-style, shown on hover) ----------
+const tipEl=document.createElement('div');tipEl.className='tip';tipEl.setAttribute('role','tooltip');document.body.append(tipEl);
+function fmt(text){return esc(text).replace(/\{([^}]+)\}/g,'<em>$1</em>').replace(/__([^_]+)__/g,'<u>$1</u>').replace(/(\[[^\]]+\])/g,'<span class="rng">$1</span>');}
+function tipHtml(i){
+ const t=i.tip;
+ if(!t)return '<h4>'+esc(i.slot)+'</h4><p class="tip-type">'+esc(i.base)+'</p><hr><p class="tip-aspect">'+(i.group==='Equipamentos'?esc(/^aspecto/i.test(i.name)?i.name:'Aspecto: '+i.name):esc(i.name))+'</p><p class="tip-muted">Atributos ainda não cadastrados para esta peça.</p>';
+ const mark={tempered:'<i class="mk anvil"><svg viewBox="0 0 24 14"><path d="M0 2h18l6-2v3l-5 3v3h-4l2 5H7l2-5H5C2 9 0 6 0 2z"/></svg></i>',aspect:'<i class="mk star">★</i>'};
+ return '<h4>'+esc(t.name)+'</h4><p class="tip-type">'+esc(t.type)+'</p>'+(t.power?'<p class="tip-power">'+esc(t.power)+'</p>':'')+'<hr>'+
+  (t.base?'<p class="tip-base">'+esc(t.base)+'</p>':'')+
+  '<ul>'+(t.affixes||[]).map(a=>'<li class="'+(a.kind||'')+'">'+(mark[a.kind]||'<i class="mk dot">◆</i>')+'<span>'+fmt(a.text)+(a.range?' <span class="rng">'+esc(a.range)+'</span>':'')+'</span></li>').join('')+'</ul>'+
+  (t.sockets||[]).map(s=>'<div class="sock"><span class="runes">'+s.runes.map(r=>'<img src="assets/'+esc(r)+'.webp" alt="">').join('')+'</span><div><p class="sockhead"><b>'+esc(s.name)+'</b> <span class="rng">'+esc(s.cost||'')+'</span> - <b>'+esc(s.title)+'</b></p>'+
+   (s.lines||[]).map(l=>'<p class="tone-'+esc(l.tone||'')+'">'+fmt(l.text)+'</p>').join('')+'</div></div>').join('');
+}
+function placeTip(target){
+ const z=parseFloat(root.style.zoom)||1, r=target.getBoundingClientRect();
+ tipEl.style.zoom=z;tipEl.classList.add('on');
+ const w=tipEl.offsetWidth*z,h=tipEl.offsetHeight*z;
+ let x=r.right+10; if(x+w>innerWidth-8)x=r.left-w-10; if(x<8)x=8;
+ let y=Math.min(Math.max(8,r.top-10),innerHeight-h-8);
+ tipEl.style.left=x/z+'px';tipEl.style.top=y/z+'px';
+}
+root.addEventListener('mouseover',e=>{
+ const b=e.target.closest('.slot,.tile,.frame.big');if(!b||compact)return;
+ const id=b.dataset.value||context().item.id, i=context().items.find(x=>x.id===id);if(!i)return;
+ tipEl.innerHTML=tipHtml(i);placeTip(b);
+});
+root.addEventListener('mouseout',e=>{const b=e.target.closest('.slot,.tile,.frame.big');if(b&&!b.contains(e.relatedTarget))tipEl.classList.remove('on');});
+root.addEventListener('click',()=>tipEl.classList.remove('on'),true);

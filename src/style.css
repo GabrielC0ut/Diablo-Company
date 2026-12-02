@@ -231,3 +231,31 @@ dialog input{display:block;margin:8px 0;width:260px}
 .skillbranch text{fill:#ddd1b9;text-anchor:middle;font:15px Georgia}
 .skillbranch text.level{font:11px Arial;fill:#b1a18c}
 .skillbranch g{cursor:pointer}
+
+/* ---------- Item tooltip ---------- */
+.tip{position:fixed;z-index:50;width:400px;padding:16px 18px 14px;display:none;pointer-events:none;color:#d9d3c7;font:16px/1.4 Georgia,"Times New Roman",serif;
+ background:linear-gradient(180deg,#2a1d14 0%,#1a120d 40%,#130e0b 100%);border:1px solid #6e5236;border-radius:3px;
+ box-shadow:0 0 0 1px #000,inset 0 0 0 1px #3b2a1c,0 10px 30px #000d}
+.tip.on{display:block}
+.tip h4{margin:0 0 6px;font:700 19px/1.2 var(--caps);letter-spacing:1.2px;text-transform:uppercase;color:#f08a1c}
+.tip-type{margin:0;color:#e0781c;font-size:17px}
+.tip-power{margin:2px 0 0;color:#cfc7b8}
+.tip hr{border:0;height:1px;margin:10px 0 12px;background:linear-gradient(90deg,#8d7a5f,#8d7a5f 70%,transparent)}
+.tip-base{margin:0 0 6px;font-size:18px;color:#f1ece3}
+.tip ul{list-style:none;margin:0;padding:0}
+.tip li{display:flex;align-items:flex-start;gap:10px;margin:3px 0}
+.tip .mk{flex:none;width:16px;text-align:center;font-style:normal;color:#bdb6aa;font-size:10px;line-height:22px}
+.tip .mk.star{color:#f08a1c;font-size:15px}
+.tip .mk.anvil svg{width:15px;height:10px;fill:#d8d1c4}
+.tip .rng{color:#8f877b}
+.tip li.aspect span{color:#e8801f}
+.tip li.aspect .rng{color:#a0896a}
+.tip em{font-style:normal;color:#9fa8ff}
+.tip u{color:#f3ede4;text-decoration-color:#d9d3c7}
+.tip-aspect{color:#e8801f;margin:0}.tip-muted{color:#8f877b;margin:6px 0 0;font-size:14px}
+.sock{margin-top:10px;display:flex;align-items:flex-start;gap:8px}
+.sock .runes{display:flex;flex-direction:column;gap:2px;flex:none;padding-top:1px}
+.sock .runes img{width:22px;height:22px}
+.sock p{margin:0}
+.sockhead{color:#d9d3c7}.sockhead b{color:#e9c06a;font-weight:400}
+.tone-legendary{color:#e8a22a}.tone-rare{color:#b46bf0}.tone-muted{color:#8f877b}
