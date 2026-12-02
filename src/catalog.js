@@ -9,7 +9,7 @@ const catalog = [
       "profile": "n42m2s0u",
       "updated": "2026-12-02 02:51:29",
       "season": "16",
-      "importedAt": "2026-12-02T16:05:16.340Z"
+      "importedAt": "2026-12-02T16:11:37.877Z"
     },
     "intro": [
       {
@@ -2847,6 +2847,10 @@ const catalog = [
                   "kind": "tempered"
                 },
                 {
+                  "text": "+1 Set count to Berserker's Crucible.",
+                  "kind": "horadric"
+                },
+                {
                   "text": "Your skills that create __Iron Shrapnel__, __Earthquakes__, or __Dust Devils__ deal 90.0% increased damage.",
                   "kind": "aspect"
                 }
@@ -2900,6 +2904,10 @@ const catalog = [
                   "kind": "tempered"
                 },
                 {
+                  "text": "+1 Set count to Secheron's Fury.",
+                  "kind": "horadric"
+                },
+                {
                   "text": "Skills deal up to 60% increased damage based on your available Primary Resource when cast, receiving the maximum benefit while you have full Primary Resource.",
                   "kind": "aspect"
                 }
@@ -2951,6 +2959,10 @@ const catalog = [
                 {
                   "text": "7.5% Cooldown Reduction",
                   "kind": "tempered"
+                },
+                {
+                  "text": "+1 Set count to Secheron's Fury.",
+                  "kind": "horadric"
                 },
                 {
                   "text": "Gain 60% increased damage to a set of damage types for {7} seconds alternating randomly between {2} sets: \nFire, Lightning, Holy, and Physical. \nCold, Poison, and Shadow.\nFate can favor you granting the same bonus more than once, stacking up to {6} times. At Maximum, it's your lucky day!",
@@ -5375,6 +5387,10 @@ const catalog = [
                   "greater": true
                 },
                 {
+                  "text": "+1 Set count to Berserker's Crucible.",
+                  "kind": "horadric"
+                },
+                {
                   "text": "While Fortified, you deal 97.5% increased damage.",
                   "kind": "aspect"
                 },
@@ -5438,6 +5454,10 @@ const catalog = [
                   "greater": true
                 },
                 {
+                  "text": "+1 Set count to Secheron's Fury.",
+                  "kind": "horadric"
+                },
+                {
                   "text": "Gain 60% increased damage to a set of damage types for {7} seconds alternating randomly between {2} sets: \nFire, Lightning, Holy, and Physical. \nCold, Poison, and Shadow.\nFate can favor you granting the same bonus more than once, stacking up to {6} times. At Maximum, it's your lucky day!",
                   "kind": "aspect"
                 }
@@ -5491,6 +5511,10 @@ const catalog = [
                   "text": "9.0% Cooldown Reduction",
                   "kind": "tempered",
                   "greater": true
+                },
+                {
+                  "text": "+1 Set count to Secheron's Fury.",
+                  "kind": "horadric"
                 },
                 {
                   "text": "Your Skills while wielding a __Bludgeoning__ weapon deal 60% increased damage if the enemy is Incapacitated or Vulnerable.",
@@ -5715,7 +5739,7 @@ const catalog = [
                   "kind": "aspect"
                 },
                 {
-                  "text": "Berserker's Crucible:\n+{#} Damage while __Berserking__",
+                  "text": "Berserker's Crucible:\n+{10%} Elite Damage",
                   "kind": "aspect"
                 },
                 {
@@ -5749,6 +5773,10 @@ const catalog = [
                 {
                   "text": "+4 to All Skills",
                   "kind": ""
+                },
+                {
+                  "text": "+1 Set count to Berserker's Crucible.",
+                  "kind": "aspect"
                 },
                 {
                   "text": "+20.0% All Stats",
@@ -8120,6 +8148,10 @@ const catalog = [
                   "greater": true
                 },
                 {
+                  "text": "+1 Set count to Berserker's Crucible.",
+                  "kind": "horadric"
+                },
+                {
                   "text": "While Fortified, you deal 97.5% increased damage.",
                   "kind": "aspect"
                 },
@@ -8187,6 +8219,10 @@ const catalog = [
                   "greater": true
                 },
                 {
+                  "text": "+1 Set count to Secheron's Fury.",
+                  "kind": "horadric"
+                },
+                {
                   "text": "Gain 60% increased damage to a set of damage types for {7} seconds alternating randomly between {2} sets: \nFire, Lightning, Holy, and Physical. \nCold, Poison, and Shadow.\nFate can favor you granting the same bonus more than once, stacking up to {6} times. At Maximum, it's your lucky day!",
                   "kind": "aspect"
                 }
@@ -8244,6 +8280,10 @@ const catalog = [
                   "text": "9.0% Cooldown Reduction",
                   "kind": "tempered",
                   "greater": true
+                },
+                {
+                  "text": "+1 Set count to Secheron's Fury.",
+                  "kind": "horadric"
                 },
                 {
                   "text": "Your Skills while wielding a __Bludgeoning__ weapon deal 60% increased damage if the enemy is Incapacitated or Vulnerable.",
@@ -8480,7 +8520,7 @@ const catalog = [
                   "kind": "aspect"
                 },
                 {
-                  "text": "Berserker's Crucible:\n+{#} Damage while __Berserking__",
+                  "text": "Berserker's Crucible:\n+{10%} Elite Damage",
                   "kind": "aspect"
                 },
                 {
@@ -8514,6 +8554,10 @@ const catalog = [
                 {
                   "text": "+4 to All Skills",
                   "kind": ""
+                },
+                {
+                  "text": "+1 Set count to Berserker's Crucible.",
+                  "kind": "aspect"
                 },
                 {
                   "text": "+20.0% All Stats",
@@ -10741,6 +10785,10 @@ const catalog = [
                   "greater": true
                 },
                 {
+                  "text": "+1 Set count to Berserker's Crucible.",
+                  "kind": "horadric"
+                },
+                {
                   "text": "While Fortified, you deal 97.5% increased damage.",
                   "kind": "aspect"
                 },
@@ -10808,6 +10856,10 @@ const catalog = [
                   "greater": true
                 },
                 {
+                  "text": "+1 Set count to Secheron's Fury.",
+                  "kind": "horadric"
+                },
+                {
                   "text": "Gain 60% increased damage to a set of damage types for {7} seconds alternating randomly between {2} sets: \nFire, Lightning, Holy, and Physical. \nCold, Poison, and Shadow.\nFate can favor you granting the same bonus more than once, stacking up to {6} times. At Maximum, it's your lucky day!",
                   "kind": "aspect"
                 }
@@ -10865,6 +10917,10 @@ const catalog = [
                   "text": "9.0% Cooldown Reduction",
                   "kind": "tempered",
                   "greater": true
+                },
+                {
+                  "text": "+1 Set count to Secheron's Fury.",
+                  "kind": "horadric"
                 },
                 {
                   "text": "Your Skills while wielding a __Bludgeoning__ weapon deal 60% increased damage if the enemy is Incapacitated or Vulnerable.",
@@ -11101,7 +11157,7 @@ const catalog = [
                   "kind": "aspect"
                 },
                 {
-                  "text": "Berserker's Crucible:\n+{#} Damage while __Berserking__",
+                  "text": "Berserker's Crucible:\n+{10%} Elite Damage",
                   "kind": "aspect"
                 },
                 {
@@ -11135,6 +11191,10 @@ const catalog = [
                 {
                   "text": "+4 to All Skills",
                   "kind": ""
+                },
+                {
+                  "text": "+1 Set count to Berserker's Crucible.",
+                  "kind": "aspect"
                 },
                 {
                   "text": "+20.0% All Stats",

@@ -109,8 +109,8 @@ const DAMAGE = ['Physical', 'Fire', 'Lightning', 'Cold', 'Poison', 'Shadow', 'Ho
   const blocks = ctx.state.loaderData['branch-posts']?.post?.gutenbergBlock || [];
   const planner = blocks.map(b => b.plannerProfile).find(Boolean);
   if (!planner) throw new Error('Bloco plannerProfile ausente.');
-  const D = await cached('data.min.json', CDN + '/game/data.min.json');
-  const E = await cached('data.enus.json', CDN + '/game/data.enus.json');
+  const D = await cached('data.min.json', CDN + '/game/data.min.json?' + Math.floor(Date.now() / 36e5));
+  const E = await cached('data.enus.json', CDN + '/game/data.enus.json?' + Math.floor(Date.now() / 36e5));
   const affixById = {}; for (const [k, v] of Object.entries(D.affixes)) affixById[v.id] = k;
   const classIdx = Object.entries(D.classes).find(([, c]) => (c.name || '') === planner.class)?.[0]
     ?? { Sorcerer: 0, Druid: 1, Barbarian: 2, Rogue: 3, Necromancer: 4, Spiritborn: 5, Paladin: 6 }[planner.class] ?? 0;
@@ -232,5 +232,11 @@ const DAMAGE = ['Physical', 'Fire', 'Lightning', 'Cold', 'Poison', 'Shadow', 'Ho
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, JSON.stringify(season, null, 2) + '\n');
   try { require('node:child_process').execFileSync(process.platform === 'win32' ? 'python' : 'python3', ['scripts/trim-icons.py', ICON_DIR], { stdio: 'ignore' }); } catch { console.warn('Python/Pillow ausente: ícones não foram recortados.'); }
+  // Árvore de habilidades e Paragon: gera src/skilltree-data.js e src/paragon-data.js a partir do mesmo perfil.
+  const profFile = path.join(CACHE, 'profile-' + buildId + '.json');
+  fs.writeFileSync(profFile, JSON.stringify(planner));
+  const run = (script, a) => { try { require('node:child_process').execFileSync(process.execPath, [script, ...a], { stdio: 'inherit' }); } catch { console.warn('Falha ao gerar dados de', script); } };
+  run('scripts/extract-skilltree.cjs', [profFile, path.join(CACHE, 'data.min.json'), path.join(CACHE, 'data.enus.json')]);
+  run('scripts/extract-paragon.cjs', ['--profile', profFile, '--data', path.join(CACHE, 'data.min.json'), '--enus', path.join(CACHE, 'data.enus.json'), '--guide', url || '']);
   console.log('Build salva em', out, '·', variants.map(v => v.name + ' (' + v.items.length + ')').join(', '));
 })().catch(e => { console.error(e.message); process.exit(1); });
