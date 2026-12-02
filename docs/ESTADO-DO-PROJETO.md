@@ -32,3 +32,11 @@ O repositório ainda será informado pelo usuário. O script de release usa GITH
 - Janela principal com barra de título própria (titleBarOverlay do Electron). Falta conferir no Windows.
 - Prompts das imagens que faltam em docs/PROMPTS-IMAGENS.md.
 - Ainda pendente: árvore de habilidades e Paragon no estilo Maxroll.
+
+## Paragon no estilo Maxroll (feat/paragon)
+- src/paragon.js + src/paragon.css + src/paragon-data.js (gerado por scripts/extract-paragon.cjs).
+- Cinco quadros ligados pelos portões, rotação real, glifos com nível, caminho alocado, raio do glifo, rota de leveling opcional.
+- Arrastar, zoom pela roda e botões, tooltip ao passar o mouse, painel lateral com marcação de nó e de quadro.
+- IDs de marcação: `s16/node/<BoardId>/<índice no quadro sem rotação>` e `s16/board/<nome do quadro>`.
+- Variante segue a do app (fallback Endgame) e pode ser trocada pelas abas da página.
+- Fontes e limites em docs/ASSETS.md.
