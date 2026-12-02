@@ -50,6 +50,9 @@ new MutationObserver(list => {
 }).observe(document.documentElement, { childList: true, subtree: true });
 
 const UI_EN = {
+"Atalho do overlay (mostra/esconde o app por cima do jogo)": "Overlay shortcut (shows/hides the app over the game)",
+"Atalho de interação (só no overlay compacto)": "Interaction shortcut (compact overlay only)",
+"Use o jogo em \"Tela cheia em janela\" (sem bordas) para o overlay aparecer por cima.": "Run the game in \"Windowed Fullscreen\" (borderless) so the overlay shows on top.",
 "Desempenho": "Performance",
 "Aceleração de vídeo (GPU)": "Hardware acceleration (GPU)",
 "Desligue se o jogo perder FPS com o app aberto. Vale depois de reiniciar o app. No modo overlay, a janela principal é descarregada para liberar memória.": "Turn off if the game loses FPS while the app is open. Applies after restarting the app. In overlay mode the main window is unloaded to free memory.",

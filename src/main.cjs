@@ -38,6 +38,21 @@ function showOverview() {
   overlay.hide();
   if (!main) openMain(); else { main.show(); main.focus(); }
 }
+// Ctrl+D: o app inteiro aparece por cima do jogo (jogo em "tela cheia em janela"), já interativo; de novo, some.
+let onTop = false, overlayOpacity = 0.95;
+function setOnTop(v) {
+  onTop = v; if (!main) return;
+  main.setAlwaysOnTop(v, 'screen-saver');
+  main.setOpacity(v ? overlayOpacity : 1);
+  main.setVisibleOnAllWorkspaces?.(v);
+}
+if (process.env.SANCTUARY_TEST) global.sanctuaryToggle = () => toggleOverlay();
+function toggleOverlay() {
+  if (overlay.isVisible()) overlay.hide();
+  if (!main) { openMain(); setOnTop(true); return; }
+  if (main.isVisible() && onTop) { setOnTop(false); main.hide(); return; }
+  setOnTop(true); main.show(); main.moveTop(); main.focus();
+}
 function showCompact() {
   const area=screen.getDisplayMatching(main ? main.getBounds() : (mainBounds || screen.getPrimaryDisplay().bounds)).workArea;
   overlay.setPosition(area.x+area.width-overlay.getBounds().width-18,area.y+56);
@@ -87,7 +102,7 @@ else {
     overlay.setAlwaysOnTop(true,'screen-saver');
     let currentKeys=[], hasShortcuts=false;
     function register(keys) {
-      const actions=[()=>overlay.isVisible()?showOverview():showCompact(),()=>{if(overlay.isVisible())lock(!interactive);}];
+      const actions=[toggleOverlay,()=>{if(overlay.isVisible())lock(!interactive);}];
       globalShortcut.unregisterAll();
       try {
         if(keys.length===2 && keys.every((k,n)=>typeof k==='string' && (k.includes('+') || /^F([1-9]|1[0-9]|2[0-4])$/i.test(k)) && globalShortcut.register(k,actions[n]))) {
@@ -100,11 +115,13 @@ else {
     const defaults=['Ctrl+D','Ctrl+Shift+F10'];
     if(!register(prefs.keys||defaults)) register(defaults);
     overlay.setOpacity(Math.max(.45,Math.min(1,(prefs.opacity||95)/100)));
+    overlayOpacity=Math.max(.45,Math.min(1,(prefs.opacity||95)/100));
     overlay.on('show',()=>{if(!hasShortcuts)lock(true);});
     ipcMain.handle('prefs',(_,keys,opacity)=>{
       const old=currentKeys;
       if(!register(keys)){register(old.length?old:defaults);return false;}
       overlay.setOpacity(Math.max(.45,Math.min(1,opacity/100)));
+      overlayOpacity=Math.max(.45,Math.min(1,opacity/100)); if(onTop&&main) main.setOpacity(overlayOpacity);
       return true;
     });
     if(app.isPackaged && fs.existsSync(path.join(process.resourcesPath,'app-update.yml'))) {

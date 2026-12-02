@@ -12,7 +12,7 @@ Projeto em desenvolvimento. Consulte [o estado do projeto](docs/ESTADO-DO-PROJET
 Guia visual de Diablo IV para Windows x64. Escolha uma build em Minhas builds e um personagem no menu lateral. Selecione uma peça, runa ou habilidade para ver seu objetivo. Marque a conclusão no painel direito. Fixe um objetivo ou deixe o painel compacto mostrar a primeira pendência.
 
 ## Instalar e jogar
-Execute o instalador NSIS. Use Diablo IV em tela cheia em janela. Ctrl+D alterna entre visão geral e overlay. Ctrl+Shift+F10 alterna interação e passagem de cliques. Em modo interativo, arraste o cabeçalho para mover o painel. O overlay abre no monitor do guia. Ajuste os atalhos e a opacidade em Configurações.
+Execute o instalador. Deixe o Diablo IV em **Tela cheia em janela** (sem bordas). No jogo, aperte **Ctrl+D**: o app inteiro aparece por cima do jogo, já interativo, com todas as telas (visão geral, árvore, Paragon, planos de guerra, guia…). Aperte **Ctrl+D** de novo para esconder e voltar ao jogo. Atalho e opacidade em Configurações. O overlay compacto (painel pequeno com o objetivo fixado) continua disponível pelo botão "Abrir overlay compacto"; nele, Ctrl+Shift+F10 alterna entre clicar no painel e clicar através dele.
 
 As marcações e o alvo fixado ficam em %APPDATA%/SanctuaryCompanion/progress.json. Cada combinação de personagem, build e variante tem seu próprio progresso. O aplicativo salva a cada alteração, inclusive enquanto estiver offline.
 
