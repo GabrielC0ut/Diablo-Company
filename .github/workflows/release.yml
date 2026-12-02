@@ -1,0 +1,27 @@
+name: Windows release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run release
+      - name: Publicar instalador e manifesto
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $version = (Get-Content package.json | ConvertFrom-Json).version
+          @{version=$version} | ConvertTo-Json | Set-Content dist/version.json
+          $files = @(Get-ChildItem dist/*.exe,dist/*.blockmap,dist/latest.yml,dist/version.json -ErrorAction Stop | ForEach-Object FullName)
+          gh release create $env:GITHUB_REF_NAME @files --verify-tag --generate-notes --latest

@@ -1,0 +1,39 @@
+{
+  "name": "sanctuary-companion",
+  "version": "0.2.1",
+  "private": true,
+  "description": "Guia visual de builds de Diablo IV",
+  "main": "src/main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis --x64 --publish never",
+    "release": "node scripts/release.cjs",
+    "test": "node scripts/check.cjs",
+    "predist": "node scripts/catalog.cjs",
+    "prerelease": "node scripts/catalog.cjs"
+  },
+  "devDependencies": {
+    "electron": "39.8.10",
+    "electron-builder": "26.18.0"
+  },
+  "author": "Sanctuary Companion",
+  "build": {
+    "appId": "app.sanctuary.companion",
+    "productName": "Sanctuary Companion",
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "deleteAppDataOnUninstall": false
+    },
+    "files": [
+      "assets/**",
+      "src/**",
+      "index.html",
+      "package.json"
+    ]
+  },
+  "dependencies": {
+    "electron-updater": "6.8.11"
+  }
+}

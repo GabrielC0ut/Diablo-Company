@@ -1,0 +1,103 @@
+const { app, BrowserWindow, globalShortcut, ipcMain, screen, shell } = require('electron');
+const fs = require('node:fs');
+const path = require('node:path');
+const { autoUpdater } = require('electron-updater');
+let main, overlay, file, interactive = false, readyUpdate = false;
+let updateText = 'Atualizações disponíveis na edição instalada.';
+app.setName('Sanctuary Companion');
+app.setPath('userData', path.join(app.getPath('appData'), 'SanctuaryCompanion'));
+function read() {
+  try { return JSON.parse(fs.readFileSync(file, 'utf8')); }
+  catch (e) { if (e.code === 'ENOENT') return {}; throw e; }
+}
+function save(data) {
+  fs.mkdirSync(path.dirname(file), {recursive:true});
+  const temp = file + '.tmp';
+  fs.writeFileSync(temp, JSON.stringify(data), 'utf8');
+  fs.renameSync(temp, file);
+}
+function message(text) { updateText = text; main?.webContents.send('status', text); }
+function lock(value) {
+  interactive = value;
+  overlay.setIgnoreMouseEvents(!value, {forward:true});
+  overlay.webContents.send('interaction', value);
+}
+function showOverview() { overlay.hide(); main.show(); main.focus(); }
+function showCompact() {
+  const area=screen.getDisplayMatching(main.getBounds()).workArea;
+  overlay.setPosition(area.x+area.width-overlay.getBounds().width-18,area.y+56);
+  lock(false); overlay.showInactive(); main.hide();
+}
+function create(compact) {
+  const bounds = screen.getPrimaryDisplay().workArea;
+  const win = new BrowserWindow({
+    width:compact ? 320 : 1420, height:compact ? 235 : 850,
+    ...(compact ? {x:bounds.x+bounds.width-342,y:bounds.y+72,frame:false,transparent:true,alwaysOnTop:true,resizable:false,skipTaskbar:true} : {minWidth:880,minHeight:610}),
+    backgroundColor:compact?'#00000000':'#11110f',show:false,autoHideMenuBar:true,
+    webPreferences:{preload:path.join(__dirname,'preload.cjs'),sandbox:true,contextIsolation:true,nodeIntegration:false}
+  });
+  win.webContents.setWindowOpenHandler(()=>({action:'deny'}));
+  win.webContents.on('will-navigate',e=>e.preventDefault());
+  win.loadFile(path.join(__dirname,'../index.html'), {query:{mode:compact?'compact':'main'}});
+  return win;
+}
+if (!app.requestSingleInstanceLock()) app.quit();
+else {
+  app.on('second-instance',()=>{ if(main) showOverview(); });
+  app.whenReady().then(()=>{
+    file=path.join(app.getPath('userData'),'progress.json');
+    let mapWindow;
+    ipcMain.on('world-map',()=>{
+      if(mapWindow && !mapWindow.isDestroyed()){mapWindow.show();mapWindow.focus();return;}
+      mapWindow=new BrowserWindow({parent:main,width:1180,height:800,title:'Santuário · Mapa do mundo',autoHideMenuBar:true,webPreferences:{sandbox:true,contextIsolation:true,nodeIntegration:false,partition:'map-session'}});
+      mapWindow.webContents.setWindowOpenHandler(()=>({action:'deny'}));
+      mapWindow.webContents.on('will-navigate',(event,url)=>{if(new URL(url).origin!=='https://d4guides.gg')event.preventDefault();});
+      mapWindow.loadURL('https://d4guides.gg/en/world-map').catch(()=>{ if(mapWindow && !mapWindow.isDestroyed())mapWindow.loadURL('data:text/plain;charset=utf-8,Mapa indispon%C3%ADvel. Verifique a conex%C3%A3o e reabra o mapa.'); });
+    });
+    ipcMain.handle('read',read);
+    ipcMain.on('write',(e,data)=>{
+      try { save(data); for(const win of [main,overlay]) if(win && win.webContents!==e.sender) win.webContents.send('sync',data); e.returnValue=true; }
+      catch { e.returnValue=false; }
+    });
+    ipcMain.on('mode',(_,mode)=>mode==='compact'?showCompact():showOverview());
+    ipcMain.handle('status',()=>updateText);
+    ipcMain.on('url',(_,url)=>{try { const u=new URL(url); if(u.protocol==='https:' && ['maxroll.gg','d4guides.gg'].includes(u.hostname)) shell.openExternal(u.href); }catch{} });
+    ipcMain.on('restart',()=>{if(readyUpdate) autoUpdater.quitAndInstall();});
+    main=create(false); overlay=create(true);
+    main.once('ready-to-show',()=>main.show());
+    main.on('closed',()=>app.quit());
+    overlay.setAlwaysOnTop(true,'screen-saver');
+    let currentKeys=[], hasShortcuts=false;
+    function register(keys) {
+      const actions=[()=>overlay.isVisible()?showOverview():showCompact(),()=>{if(overlay.isVisible())lock(!interactive);}];
+      globalShortcut.unregisterAll();
+      try {
+        if(keys.length===2 && keys.every((k,n)=>typeof k==='string' && (k.includes('+') || /^F([1-9]|1[0-9]|2[0-4])$/i.test(k)) && globalShortcut.register(k,actions[n]))) {
+          currentKeys=keys;hasShortcuts=true;return true;
+        }
+      }catch{}
+      globalShortcut.unregisterAll();hasShortcuts=false;return false;
+    }
+    let prefs={}; try { prefs=read(); } catch {}
+    const defaults=['Ctrl+D','Ctrl+Shift+F10'];
+    if(!register(prefs.keys||defaults)) register(defaults);
+    overlay.setOpacity(Math.max(.45,Math.min(1,(prefs.opacity||95)/100)));
+    overlay.on('show',()=>{if(!hasShortcuts)lock(true);});
+    ipcMain.handle('prefs',(_,keys,opacity)=>{
+      const old=currentKeys;
+      if(!register(keys)){register(old.length?old:defaults);return false;}
+      overlay.setOpacity(Math.max(.45,Math.min(1,opacity/100)));
+      return true;
+    });
+    if(app.isPackaged && fs.existsSync(path.join(process.resourcesPath,'app-update.yml'))) {
+      autoUpdater.on('checking-for-update',()=>message('Buscando atualização…'));
+      autoUpdater.on('update-not-available',()=>message('Você está na versão atual.'));
+      autoUpdater.on('update-available',()=>message('Baixando atualização…'));
+      autoUpdater.on('update-downloaded',()=>{readyUpdate=true;message('Reiniciar para atualizar');});
+      autoUpdater.on('error',()=>message('Atualização indisponível no momento.'));
+      const check=()=>{if(!readyUpdate) autoUpdater.checkForUpdates().catch(()=>{});};
+      check(); setInterval(check,6*3600*1000).unref();
+    }
+  });
+}
+app.on('will-quit',()=>globalShortcut.unregisterAll());
