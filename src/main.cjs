@@ -61,6 +61,9 @@ else {
     });
     ipcMain.on('mode',(_,mode)=>mode==='compact'?showCompact():showOverview());
     ipcMain.handle('status',()=>updateText);
+    ipcMain.handle('version',()=>app.getVersion());
+    let checkNow=()=>{message('Atualizações disponíveis na edição instalada.');};
+    ipcMain.on('check-update',()=>checkNow());
     ipcMain.on('url',(_,url)=>{try { const u=new URL(url); if(u.protocol==='https:' && ['maxroll.gg','d4guides.gg'].includes(u.hostname)) shell.openExternal(u.href); }catch{} });
     ipcMain.on('restart',()=>{if(readyUpdate) autoUpdater.quitAndInstall();});
     main=create(false); overlay=create(true);
@@ -92,10 +95,13 @@ else {
     if(app.isPackaged && fs.existsSync(path.join(process.resourcesPath,'app-update.yml'))) {
       autoUpdater.on('checking-for-update',()=>message('Buscando atualização…'));
       autoUpdater.on('update-not-available',()=>message('Você está na versão atual.'));
-      autoUpdater.on('update-available',()=>message('Baixando atualização…'));
+      autoUpdater.on('update-available',i=>message('Baixando atualização '+(i?.version||'')+'…'));
+      autoUpdater.on('download-progress',p=>message('Baixando atualização… '+Math.round(p.percent||0)+'%'));
       autoUpdater.on('update-downloaded',()=>{readyUpdate=true;message('Reiniciar para atualizar');});
+      autoUpdater.autoInstallOnAppQuit=true;
       autoUpdater.on('error',()=>message('Atualização indisponível no momento.'));
-      const check=()=>{if(!readyUpdate) autoUpdater.checkForUpdates().catch(()=>{});};
+      const check=()=>{if(!readyUpdate) autoUpdater.checkForUpdates().catch(()=>message('Atualização indisponível no momento.'));};
+      checkNow=check;
       check(); setInterval(check,6*3600*1000).unref();
     }
   });

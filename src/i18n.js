@@ -50,6 +50,19 @@ new MutationObserver(list => {
 }).observe(document.documentElement, { childList: true, subtree: true });
 
 const UI_EN = {
+"Atualizações": "Updates",
+"Versão instalada:": "Installed version:",
+"prévia no navegador": "browser preview",
+"O app procura atualizações ao abrir e a cada 6 horas. A atualização baixada é instalada ao reiniciar ou ao fechar o app.": "The app checks for updates on launch and every 6 hours. A downloaded update installs when you restart or close the app.",
+"Reiniciar e instalar agora": "Restart and install now",
+"Verificar atualizações agora": "Check for updates now",
+"Atualizações disponíveis na edição instalada.": "Updates are available in the installed app.",
+"Buscando atualização…": "Checking for updates…",
+"Você está na versão atual.": "You're on the latest version.",
+"Reiniciar para atualizar": "Restart to update",
+"Atualização indisponível no momento.": "Update unavailable right now.",
+"Disponível só no app instalado.": "Only available in the installed app.",
+"Idioma / Language": "Idioma / Language",
 "Minhas builds": "My builds",
 "Visão geral": "Overview",
 "Planejador": "Planner",
@@ -179,6 +192,8 @@ const UI_EN = {
 "mais": "more"
 };
 const UI_EN_RULES = [
+  [/^Baixando atualização (.*)…$/, "Downloading update $1…"],
+  [/^Baixando atualização… (\d+)%$/, "Downloading update… $1%"],
   [/^(\d+) de (\d+) concluídos$/, "$1 of $2 done"],
   [/^(\d+) de (\d+)$/, "$1 of $2"],
   [/^(.+) · nível (\d+) · (.+)$/, "$1 \u00b7 level $2 \u00b7 $3"],

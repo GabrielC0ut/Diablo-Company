@@ -98,8 +98,14 @@ function details(ctx){
   button('pin',ico('layers','cardico muted')+'<h3>Fixar no overlay</h3><span class="switch'+(pinned?' on':'')+'" role="switch" aria-checked="'+pinned+'"></span>','dcard toggle',item.id)+
   '<div class="dlinks">'+button('compact',ico('overlay')+'Abrir overlay compacto','dlink')+button('url',ico('link')+'Guia no Maxroll','dlink',build.guide)+'</div></aside>';
 }
+let appVersion='';
+function updatesCard(){
+ const ready=status==='Reiniciar para atualizar';
+ return '<section class="card updates"><h3>Atualizações</h3><p>Versão instalada: <b>'+esc(appVersion||'prévia no navegador')+'</b></p><p class="muted">O app procura atualizações ao abrir e a cada 6 horas. A atualização baixada é instalada ao reiniciar ou ao fechar o app.</p><p class="upstatus">'+esc(status||'Atualizações disponíveis na edição instalada.')+'</p>'+
+  (ready?button('update','Reiniciar e instalar agora','action primary'):button('checkupdate','Verificar atualizações agora','action'))+'</section>';
+}
 function settings(){
- return '<h2 class="pagetitle">Configurações</h2><form class="card" id="prefs"><p>Idioma / Language</p><select id="lang" name="lang"><option value="pt"'+(LANG==='pt'?' selected':'')+'>Português (Brasil)</option><option value="en"'+(LANG==='en'?' selected':'')+'>English</option></select><p>Atalho da visão geral</p><input required name="overview" value="'+esc(data.keys?.[0]||'Ctrl+D')+'"><p>Atalho de interação</p><input required name="interactive" value="'+esc(data.keys?.[1]||'Ctrl+Shift+F10')+'"><p>Opacidade do overlay</p><input name="opacity" type="range" min="45" max="100" value="'+(data.opacity||95)+'"><p><button class="action primary">Salvar preferências</button></p></form>';
+ return '<h2 class="pagetitle">Configurações</h2><form class="card" id="prefs"><p>Idioma / Language</p><select id="lang" name="lang"><option value="pt"'+(LANG==='pt'?' selected':'')+'>Português (Brasil)</option><option value="en"'+(LANG==='en'?' selected':'')+'>English</option></select><p>Atalho da visão geral</p><input required name="overview" value="'+esc(data.keys?.[0]||'Ctrl+D')+'"><p>Atalho de interação</p><input required name="interactive" value="'+esc(data.keys?.[1]||'Ctrl+Shift+F10')+'"><p>Opacidade do overlay</p><input name="opacity" type="range" min="45" max="100" value="'+(data.opacity||95)+'"><p><button class="action primary">Salvar preferências</button></p></form>'+updatesCard();
 }
 function show(){
  const ctx=context(),{build,progress,items,done,target}=ctx;
@@ -121,6 +127,7 @@ function show(){
   html='<div class="layout'+(wide?' wide':'')+'">'+sidebar()+titlebar(build)+'<main class="middle page-'+esc(page.replace(/\W+/g,'-'))+'">'+body+'</main>'+(wide?'':details(ctx))+'</div>';
  }
  root.innerHTML=html;
+ tipEl?.classList.remove('on');
  translateDom(root);
  if(el('results'))results();
 }
@@ -150,6 +157,7 @@ root.onclick=e=>{
  if(a==='new'){const dialog=document.createElement('dialog');dialog.innerHTML='<form><label>Nome do personagem <input required maxlength="50"></label><button class="action">Criar</button><button type="button" class="action">Cancelar</button></form>';document.body.append(dialog);dialog.querySelector('[type=button]').onclick=()=>dialog.close();dialog.onclose=()=>dialog.remove();dialog.querySelector('form').onsubmit=ev=>{ev.preventDefault();const name=dialog.querySelector('input').value.trim();if(!name)return;if(!data.profiles.includes(name))data.profiles.push(name);data.profile=name;selected='';save();dialog.close();show();};dialog.showModal();return;}
  if(a==='url'){if(desk)desk.url(v);else window.open(v,'_blank','noopener');return;}
  if(a==='update'){if(status==='Reiniciar para atualizar')desk?.restart();return;}
+ if(a==='checkupdate'){if(desk?.checkUpdate){status='Buscando atualização…';desk.checkUpdate();}else status='Disponível só no app instalado.';}
  if(a==='compact'||a==='overview'){if(desk)desk.mode(a);else location.search=a==='compact'?'?mode=compact':'';return;}
  show();
 };
@@ -169,7 +177,7 @@ root.onsubmit=async e=>{if(e.target.id!=='prefs')return;e.preventDefault();const
  try{data=desk?await desk.read():JSON.parse(localStorage.getItem(stateKey)||'{}');}
  catch{el('alert').textContent='Falha ao abrir o progresso salvo. Reinicie o aplicativo.';return;}
  setLang(data.lang||'pt');
- if(desk){status=await desk.status();desk.onStatus(v=>{status=v;show();});desk.sync(v=>{data=v;if((data.lang||'pt')!==LANG)setLang(data.lang);show();});desk.interaction(v=>{unlocked=v;show();});}
+ if(desk){status=await desk.status();appVersion=await desk.version?.()||'';desk.onStatus(v=>{status=v;show();});desk.sync(v=>{data=v;if((data.lang||'pt')!==LANG)setLang(data.lang);show();});desk.interaction(v=>{unlocked=v;show();});}
  show();
 })();
 
