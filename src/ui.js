@@ -38,7 +38,6 @@ function setState(progress,id,s){
 function stateLabel(i,s){return i.group==='Habilidades'?STATES[s].skill:STATES[s].label;}
 function badge(i,s){return '<span class="status '+STATES[s].cls+'">'+ico(STATES[s].icon)+stateLabel(i,s)+'</span>';}
 function button(a,label,cls='',val='',extra=''){return '<button class="'+cls+'" data-action="'+a+'" data-value="'+esc(val)+'"'+extra+'>'+label+'</button>';}
-function options(list,current){return list.map(([id,name])=>'<option value="'+esc(id)+'" '+(current===id?'selected':'')+'>'+esc(name)+'</option>').join('');}
 const NAV=[
  ['Visão geral','Minhas builds','builds'],['Planejador','Planejador','planner'],['Equipamentos','Itens','items'],
  ['Aspectos','Aspectos','aspects'],['Runas','Runas','runes'],['Árvore de habilidades','Habilidades','skills'],
@@ -51,7 +50,7 @@ function frame(i,cls=''){return '<span class="frame '+cls+(i.rarity?' r-'+i.rari
 function sidebar(){
  const nav=NAV.map(([id,label,icon])=>button('page',ico(icon)+'<span>'+label+'</span>','nav'+(page===id?' active':''),id)).join('');
  return '<aside class="side"><div class="brand"><b>SANCTUARY</b><small>COMPANION</small></div><nav>'+nav+'</nav>'+
-  '<footer><label for="profile">'+ico('user')+'Personagem</label><select id="profile">'+options(data.profiles.map(p=>[p,p]),data.profile)+'</select>'+
+  '<footer><label for="profile">'+ico('user')+'Personagem</label>'+dropdown('profile',data.profiles.map(p=>[p,p]),data.profile,'profiledd','Personagem')+
   button('new','+ Novo personagem','sidelink')+button('page',ico('settings')+'<span>Configurações</span>','nav'+(page==='Configurações'?' active':''),'Configurações')+
   (status?button('update',esc(status),'sidelink muted'):'')+'</footer></aside>';
 }
@@ -66,7 +65,7 @@ function overview(ctx){
  const slot=i=>{const s=stateOf(progress,i);return button('select',frame(i)+'<span class="slottext"><b>'+esc(i.slot)+'</b><small class="rt r-'+esc(i.rarity||'')+'">'+esc(i.base)+'</small>'+badge(i,s)+'</span>','slot'+(i.id===item.id?' selected':'')+(pendingOnly&&s==='equipado'?' dim':''),i.id);};
  const tile=i=>button('select',frame(i)+(i.group==='Runas'?'<b>'+esc(i.name)+'</b>':'')+(done(i.id)?'<i class="tick">'+ico('check')+'</i>':''),'tile'+(i.id===item.id?' selected':''),i.id,' title="'+esc(i.name)+'"');
  const group=g=>items.filter(i=>i.group===g);
- return '<div class="top">'+classEmblem+'<h1>'+esc(build.name)+'</h1><label class="variant">'+'<select aria-label="Variante" id="variant">'+options(build.variants.map(v=>[v.id,v.name]),variant.id)+'</select>'+ico('down')+'</label>'+
+ return '<div class="top">'+classEmblem+'<h1>'+esc(build.name)+'</h1>'+dropdown('variant',build.variants.map(v=>[v.id,v.name]),variant.id,'variant','Variante')+
   '<span class="count">'+count+' de '+items.length+' concluídos</span></div>'+
   '<div class="board"><img class="portrait" src="'+esc(build.portrait)+'" alt="">'+['left','right'].map(s=>'<div class="rail '+s+'">'+group('Equipamentos').filter(i=>i.side===s).map(slot).join('')+'</div>').join('')+'</div>'+
   '<section class="band"><h3 class="label">Runas</h3><div class="runes">'+group('Runas').map(tile).join('')+'</div></section>'+
@@ -111,9 +110,10 @@ function updatesCard(){
   (ready?button('update','Reiniciar e instalar agora','action primary'):button('checkupdate','Verificar atualizações agora','action'))+'</section>';
 }
 function settings(){
- return '<h2 class="pagetitle">Configurações</h2><form class="card" id="prefs"><p>Idioma / Language</p><select id="lang" name="lang"><option value="pt"'+(LANG==='pt'?' selected':'')+'>Português (Brasil)</option><option value="en"'+(LANG==='en'?' selected':'')+'>English</option></select><p>Atalho do overlay (mostra/esconde o app por cima do jogo)</p><input required name="overview" value="'+esc(data.keys?.[0]||'Ctrl+D')+'"><p>Atalho de interação (só no overlay compacto)</p><input required name="interactive" value="'+esc(data.keys?.[1]||'Ctrl+Shift+F10')+'"><p>Opacidade do overlay</p><p class="muted">Use o jogo em "Tela cheia em janela" (sem bordas) para o overlay aparecer por cima.</p><input name="opacity" type="range" min="45" max="100" value="'+(data.opacity||95)+'"><p><button class="action primary">Salvar preferências</button></p></form>'+perfCard()+updatesCard();
+ return '<h2 class="pagetitle">Configurações</h2><form class="card" id="prefs"><p>Idioma / Language</p>'+dropdown('lang',[['pt','Português (Brasil)'],['en','English']],LANG,'langdd','Idioma / Language')+'<p>Atalho do overlay (mostra/esconde o app por cima do jogo)</p><input required name="overview" value="'+esc(data.keys?.[0]||'Ctrl+D')+'"><p>Atalho de interação (só no overlay compacto)</p><input required name="interactive" value="'+esc(data.keys?.[1]||'Ctrl+Shift+F10')+'"><p>Opacidade do overlay</p><p class="muted">Use o jogo em "Tela cheia em janela" (sem bordas) para o overlay aparecer por cima.</p><input name="opacity" type="range" min="45" max="100" value="'+(data.opacity||95)+'"><p><button class="action primary">Salvar preferências</button></p></form>'+perfCard()+updatesCard();
 }
 function show(){
+ ddClose(false);
  const ctx=context(),{build,progress,items,done,target}=ctx;
  const count=items.filter(i=>done(i.id)).length;
  let html='';
