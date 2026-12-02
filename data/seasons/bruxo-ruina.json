@@ -12,7 +12,7 @@
         "profile": "hr9ax07q",
         "updated": "2026-12-02 02:28:23",
         "season": "16",
-        "importedAt": "2026-12-02T17:15:03.595Z"
+        "importedAt": "2026-12-02T17:18:04.099Z"
       },
       "intro": [
         {
@@ -284,9 +284,9 @@
               "source": "",
               "slot": "Peitoral",
               "base": "Peitoral Lendário",
-              "name": "Storm Ruin",
+              "name": "Nefasta",
               "tip": {
-                "name": "Malha Rúnica",
+                "name": "Malha Rúnica Nefasta",
                 "type": "Peitoral Lendário",
                 "power": "850 de Poder do Item",
                 "affixes": [
@@ -353,9 +353,9 @@
                 "en": {
                   "slot": "Chest",
                   "base": "Legendary Chest Armor",
-                  "name": "Storm Ruin",
+                  "name": "Nefarious",
                   "tip": {
-                    "name": "Runic Mail",
+                    "name": "Nefarious Runic Mail",
                     "type": "Legendary Chest Armor",
                     "power": "850 Item Power",
                     "affixes": [
@@ -422,9 +422,9 @@
                 "pt": {
                   "slot": "Peitoral",
                   "base": "Peitoral Lendário",
-                  "name": "Storm Ruin",
+                  "name": "Nefasta",
                   "tip": {
-                    "name": "Malha Rúnica",
+                    "name": "Malha Rúnica Nefasta",
                     "type": "Peitoral Lendário",
                     "power": "850 de Poder do Item",
                     "affixes": [
@@ -500,9 +500,9 @@
               "source": "",
               "slot": "Luvas",
               "base": "Luvas Lendário",
-              "name": "Brimstone Eye",
+              "name": "Esmagadoras",
               "tip": {
-                "name": "Luvas Rúnicas",
+                "name": "Luvas Rúnicas Esmagadoras",
                 "type": "Luvas Lendário",
                 "power": "850 de Poder do Item",
                 "affixes": [
@@ -554,9 +554,9 @@
                 "en": {
                   "slot": "Gloves",
                   "base": "Legendary Gloves",
-                  "name": "Brimstone Eye",
+                  "name": "Crushing",
                   "tip": {
-                    "name": "Runic Gloves",
+                    "name": "Crushing Runic Gloves",
                     "type": "Legendary Gloves",
                     "power": "850 Item Power",
                     "affixes": [
@@ -608,9 +608,9 @@
                 "pt": {
                   "slot": "Luvas",
                   "base": "Luvas Lendário",
-                  "name": "Brimstone Eye",
+                  "name": "Esmagadoras",
                   "tip": {
-                    "name": "Luvas Rúnicas",
+                    "name": "Luvas Rúnicas Esmagadoras",
                     "type": "Luvas Lendário",
                     "power": "850 de Poder do Item",
                     "affixes": [
@@ -881,9 +881,9 @@
               "source": "",
               "slot": "Botas",
               "base": "Botas Lendário",
-              "name": "Heroic Star",
+              "name": "Maré",
               "tip": {
-                "name": "Sapatos Rúnicos",
+                "name": "Sapatos Rúnicos da Maré",
                 "type": "Botas Lendário",
                 "power": "850 de Poder do Item",
                 "affixes": [
@@ -931,9 +931,9 @@
                 "en": {
                   "slot": "Boots",
                   "base": "Legendary Boots",
-                  "name": "Heroic Star",
+                  "name": "Tidal",
                   "tip": {
-                    "name": "Runic Cleats",
+                    "name": "Tidal Runic Cleats",
                     "type": "Legendary Boots",
                     "power": "850 Item Power",
                     "affixes": [
@@ -981,9 +981,9 @@
                 "pt": {
                   "slot": "Botas",
                   "base": "Botas Lendário",
-                  "name": "Heroic Star",
+                  "name": "Maré",
                   "tip": {
-                    "name": "Sapatos Rúnicos",
+                    "name": "Sapatos Rúnicos da Maré",
                     "type": "Botas Lendário",
                     "power": "850 de Poder do Item",
                     "affixes": [
@@ -1622,9 +1622,9 @@
               "source": "",
               "slot": "Arma de duas mãos",
               "base": "Machado de Duas Mãos Lendário",
-              "name": "Dread Blame",
+              "name": "Avassalador",
               "tip": {
-                "name": "Parashu",
+                "name": "Parashu Avassalador",
                 "type": "Machado de Duas Mãos Lendário",
                 "power": "850 de Poder do Item",
                 "affixes": [
@@ -1685,9 +1685,9 @@
                 "en": {
                   "slot": "Two-Handed Weapon",
                   "base": "Legendary Two-Handed Axe",
-                  "name": "Dread Blame",
+                  "name": "Overwhelming",
                   "tip": {
-                    "name": "Parashu",
+                    "name": "Overwhelming Parashu",
                     "type": "Legendary Two-Handed Axe",
                     "power": "850 Item Power",
                     "affixes": [
@@ -1748,9 +1748,9 @@
                 "pt": {
                   "slot": "Arma de duas mãos",
                   "base": "Machado de Duas Mãos Lendário",
-                  "name": "Dread Blame",
+                  "name": "Avassalador",
                   "tip": {
-                    "name": "Parashu",
+                    "name": "Parashu Avassalador",
                     "type": "Machado de Duas Mãos Lendário",
                     "power": "850 de Poder do Item",
                     "affixes": [
@@ -1820,7 +1820,7 @@
               "source": "",
               "slot": "Selo",
               "base": "Selo Horádrico Lendário",
-              "name": "Empyrian Serpent",
+              "name": "Selo Horádrico Lendário",
               "tip": {
                 "name": "Selo Horádrico Lendário",
                 "type": "Selo Horádrico Lendário",
@@ -1838,7 +1838,7 @@
                 "en": {
                   "slot": "Seal",
                   "base": "Legendary Horadric Seal",
-                  "name": "Empyrian Serpent",
+                  "name": "Legendary Horadric Seal",
                   "tip": {
                     "name": "Legendary Horadric Seal",
                     "type": "Legendary Horadric Seal",
@@ -1856,7 +1856,7 @@
                 "pt": {
                   "slot": "Selo",
                   "base": "Selo Horádrico Lendário",
-                  "name": "Empyrian Serpent",
+                  "name": "Selo Horádrico Lendário",
                   "tip": {
                     "name": "Selo Horádrico Lendário",
                     "type": "Selo Horádrico Lendário",
@@ -3545,9 +3545,9 @@
               "source": "",
               "slot": "Peitoral",
               "base": "Peitoral Lendário",
-              "name": "Storm Ruin",
+              "name": "Nefasta",
               "tip": {
-                "name": "Malha Rúnica",
+                "name": "Malha Rúnica Nefasta",
                 "type": "Peitoral Lendário",
                 "power": "900 de Poder do Item",
                 "affixes": [
@@ -3615,9 +3615,9 @@
                 "en": {
                   "slot": "Chest",
                   "base": "Legendary Chest Armor",
-                  "name": "Storm Ruin",
+                  "name": "Nefarious",
                   "tip": {
-                    "name": "Runic Mail",
+                    "name": "Nefarious Runic Mail",
                     "type": "Legendary Chest Armor",
                     "power": "900 Item Power",
                     "affixes": [
@@ -3685,9 +3685,9 @@
                 "pt": {
                   "slot": "Peitoral",
                   "base": "Peitoral Lendário",
-                  "name": "Storm Ruin",
+                  "name": "Nefasta",
                   "tip": {
-                    "name": "Malha Rúnica",
+                    "name": "Malha Rúnica Nefasta",
                     "type": "Peitoral Lendário",
                     "power": "900 de Poder do Item",
                     "affixes": [
@@ -4151,9 +4151,9 @@
               "source": "",
               "slot": "Botas",
               "base": "Botas Lendário",
-              "name": "Heroic Star",
+              "name": "Maré",
               "tip": {
-                "name": "Sapatos Rúnicos",
+                "name": "Sapatos Rúnicos da Maré",
                 "type": "Botas Lendário",
                 "power": "900 de Poder do Item",
                 "affixes": [
@@ -4202,9 +4202,9 @@
                 "en": {
                   "slot": "Boots",
                   "base": "Legendary Boots",
-                  "name": "Heroic Star",
+                  "name": "Tidal",
                   "tip": {
-                    "name": "Runic Cleats",
+                    "name": "Tidal Runic Cleats",
                     "type": "Legendary Boots",
                     "power": "900 Item Power",
                     "affixes": [
@@ -4253,9 +4253,9 @@
                 "pt": {
                   "slot": "Botas",
                   "base": "Botas Lendário",
-                  "name": "Heroic Star",
+                  "name": "Maré",
                   "tip": {
-                    "name": "Sapatos Rúnicos",
+                    "name": "Sapatos Rúnicos da Maré",
                     "type": "Botas Lendário",
                     "power": "900 de Poder do Item",
                     "affixes": [
@@ -4928,9 +4928,9 @@
               "source": "",
               "slot": "Arma de duas mãos",
               "base": "Machado de Duas Mãos Lendário",
-              "name": "Dread Blame",
+              "name": "Avassalador",
               "tip": {
-                "name": "Parashu",
+                "name": "Parashu Avassalador",
                 "type": "Machado de Duas Mãos Lendário",
                 "power": "900 de Poder do Item",
                 "affixes": [
@@ -4992,9 +4992,9 @@
                 "en": {
                   "slot": "Two-Handed Weapon",
                   "base": "Legendary Two-Handed Axe",
-                  "name": "Dread Blame",
+                  "name": "Overwhelming",
                   "tip": {
-                    "name": "Parashu",
+                    "name": "Overwhelming Parashu",
                     "type": "Legendary Two-Handed Axe",
                     "power": "900 Item Power",
                     "affixes": [
@@ -5056,9 +5056,9 @@
                 "pt": {
                   "slot": "Arma de duas mãos",
                   "base": "Machado de Duas Mãos Lendário",
-                  "name": "Dread Blame",
+                  "name": "Avassalador",
                   "tip": {
-                    "name": "Parashu",
+                    "name": "Parashu Avassalador",
                     "type": "Machado de Duas Mãos Lendário",
                     "power": "900 de Poder do Item",
                     "affixes": [
@@ -5129,7 +5129,7 @@
               "source": "",
               "slot": "Selo",
               "base": "Selo Horádrico Lendário",
-              "name": "Empyrian Serpent",
+              "name": "Selo Horádrico Lendário",
               "tip": {
                 "name": "Selo Horádrico Lendário",
                 "type": "Selo Horádrico Lendário",
@@ -5155,7 +5155,7 @@
                 "en": {
                   "slot": "Seal",
                   "base": "Legendary Horadric Seal",
-                  "name": "Empyrian Serpent",
+                  "name": "Legendary Horadric Seal",
                   "tip": {
                     "name": "Legendary Horadric Seal",
                     "type": "Legendary Horadric Seal",
@@ -5181,7 +5181,7 @@
                 "pt": {
                   "slot": "Selo",
                   "base": "Selo Horádrico Lendário",
-                  "name": "Empyrian Serpent",
+                  "name": "Selo Horádrico Lendário",
                   "tip": {
                     "name": "Selo Horádrico Lendário",
                     "type": "Selo Horádrico Lendário",
@@ -7024,9 +7024,9 @@
               "source": "",
               "slot": "Peitoral",
               "base": "Peitoral Lendário",
-              "name": "Storm Ruin",
+              "name": "Nefasta",
               "tip": {
-                "name": "Malha Rúnica",
+                "name": "Malha Rúnica Nefasta",
                 "type": "Peitoral Lendário",
                 "power": "900 de Poder do Item",
                 "affixes": [
@@ -7099,9 +7099,9 @@
                 "en": {
                   "slot": "Chest",
                   "base": "Legendary Chest Armor",
-                  "name": "Storm Ruin",
+                  "name": "Nefarious",
                   "tip": {
-                    "name": "Runic Mail",
+                    "name": "Nefarious Runic Mail",
                     "type": "Legendary Chest Armor",
                     "power": "900 Item Power",
                     "affixes": [
@@ -7174,9 +7174,9 @@
                 "pt": {
                   "slot": "Peitoral",
                   "base": "Peitoral Lendário",
-                  "name": "Storm Ruin",
+                  "name": "Nefasta",
                   "tip": {
-                    "name": "Malha Rúnica",
+                    "name": "Malha Rúnica Nefasta",
                     "type": "Peitoral Lendário",
                     "power": "900 de Poder do Item",
                     "affixes": [
@@ -7663,9 +7663,9 @@
               "source": "",
               "slot": "Botas",
               "base": "Botas Lendário",
-              "name": "Chaos Lash",
+              "name": "Vínculo Maldito",
               "tip": {
-                "name": "Sapatos Rúnicos",
+                "name": "Sapatos Rúnicos do Vínculo Maldito",
                 "type": "Botas Lendário",
                 "power": "900 de Poder do Item",
                 "affixes": [
@@ -7719,9 +7719,9 @@
                 "en": {
                   "slot": "Boots",
                   "base": "Legendary Boots",
-                  "name": "Chaos Lash",
+                  "name": "Bane-Link",
                   "tip": {
-                    "name": "Runic Cleats",
+                    "name": "Bane-Link Runic Cleats",
                     "type": "Legendary Boots",
                     "power": "900 Item Power",
                     "affixes": [
@@ -7775,9 +7775,9 @@
                 "pt": {
                   "slot": "Botas",
                   "base": "Botas Lendário",
-                  "name": "Chaos Lash",
+                  "name": "Vínculo Maldito",
                   "tip": {
-                    "name": "Sapatos Rúnicos",
+                    "name": "Sapatos Rúnicos do Vínculo Maldito",
                     "type": "Botas Lendário",
                     "power": "900 de Poder do Item",
                     "affixes": [
@@ -8476,9 +8476,9 @@
               "source": "",
               "slot": "Arma de duas mãos",
               "base": "Machado de Duas Mãos Lendário",
-              "name": "Dread Blame",
+              "name": "Avassalador",
               "tip": {
-                "name": "Parashu",
+                "name": "Parashu Avassalador",
                 "type": "Machado de Duas Mãos Lendário",
                 "power": "900 de Poder do Item",
                 "affixes": [
@@ -8545,9 +8545,9 @@
                 "en": {
                   "slot": "Two-Handed Weapon",
                   "base": "Legendary Two-Handed Axe",
-                  "name": "Dread Blame",
+                  "name": "Overwhelming",
                   "tip": {
-                    "name": "Parashu",
+                    "name": "Overwhelming Parashu",
                     "type": "Legendary Two-Handed Axe",
                     "power": "900 Item Power",
                     "affixes": [
@@ -8614,9 +8614,9 @@
                 "pt": {
                   "slot": "Arma de duas mãos",
                   "base": "Machado de Duas Mãos Lendário",
-                  "name": "Dread Blame",
+                  "name": "Avassalador",
                   "tip": {
-                    "name": "Parashu",
+                    "name": "Parashu Avassalador",
                     "type": "Machado de Duas Mãos Lendário",
                     "power": "900 de Poder do Item",
                     "affixes": [

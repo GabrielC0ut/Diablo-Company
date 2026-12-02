@@ -48,4 +48,12 @@ function lexical(node) {
   })(node?.root || node);
   return out;
 }
-module.exports = { num, evalExpr, gameText, clean, skillBody, lexical };
+// Escolhe a forma do gênero/número ([ms], [fs], [mp], [fp]) que combina com o item base.
+function pickGender(text, gender) {
+  const s = String(text || '');
+  if (!/\[[mfn][sp]\]/.test(s)) return s;
+  const forms = {}; s.replace(/\[([mfn][sp])\]([^\[]*)/g, (_, g, t) => { forms[g] = t.trim(); });
+  return forms[gender] || forms.ms || Object.values(forms)[0] || '';
+}
+const genderOf = text => (/^\s*\[([mfn][sp])\]/.exec(text || '') || [])[1] || 'ms';
+module.exports = { pickGender, genderOf, num, evalExpr, gameText, clean, skillBody, lexical };

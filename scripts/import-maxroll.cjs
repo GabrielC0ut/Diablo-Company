@@ -13,7 +13,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const { execFileSync } = require('node:child_process');
-const { gameText, clean, skillBody, lexical } = require('./lib/gametext.cjs');
+const { gameText, clean, skillBody, lexical, pickGender, genderOf } = require('./lib/gametext.cjs');
 
 const ROOT = path.join(__dirname, '..');
 process.chdir(ROOT);
@@ -131,7 +131,7 @@ async function importBuild(entry, D, T) {
     const [id, side, slotPt, slotEn] = SLOTS[slotNo] || ['slot' + slotNo, '', 'Slot ' + slotNo, 'Slot ' + slotNo];
     const rarity = rarityOf(it, def), unique = ['unique', 'mythic', 'set'].includes(rarity);
     const wslot = weaponSlot(slotNo, def.type);
-    const aspectKey = it.aspects?.[0] && affixById[it.aspects[0].nid];
+    const aspectKeys = (it.aspects || []).map(a => affixById[a.nid]).filter(Boolean);
     const image = await icon(def.images?.[classIdx]?.male || def.image);
     const sock = {};
     for (const s of it.sockets || []) if (s) sock[s] = await icon(D.items[s]?.image);
@@ -139,7 +139,11 @@ async function importBuild(entry, D, T) {
     for (const L of ['en', 'pt']) {
       const X = T[L], txt = X.items[it.id] || {}, typeName = clean(X.itemTypes[def.type]?.name || def.type || '');
       const rlabel = RARITY[L][rarity];
-      const suffix = clean(aspectKey ? X.affixes[aspectKey]?.suffix : '');
+      // Aspectos dão nome ao item como prefixo ("Battle-Mad …") ou sufixo ("… of Anger Management").
+      const g = genderOf(txt.name);
+      const prefix = clean(pickGender(aspectKeys.map(k => X.affixes[k]?.prefix).find(Boolean), g));
+      const suffix = clean(pickGender(aspectKeys.map(k => X.affixes[k]?.suffix).find(Boolean), g));
+      const aspectLabel = (prefix || suffix || '').replace(/^(of (the )?|d[aeo]s? )/i, '');
       const affixes = [];
       for (const a of it.explicits || []) { const l = affixLine(a, '', L); if (l) affixes.push(l); }
       for (const a of it.tempered || []) { const l = affixLine(a, 'tempered', L); if (l) affixes.push(l); }
@@ -156,8 +160,8 @@ async function importBuild(entry, D, T) {
       i18n[L] = {
         slot: wslot ? wslot[L === 'pt' ? 0 : 1] : (L === 'pt' ? slotPt : slotEn),
         base: L === 'pt' ? [typeName, rlabel].join(' ') : [rlabel, typeName].join(' '),
-        name: unique ? base : (suffix ? suffix.replace(/^(of (the )?|d[aeo]s? )/i, '') : (it.name || base)),
-        tip: { name: unique ? base : (L === 'pt' ? [base, suffix] : [base, suffix]).filter(Boolean).join(' '),
+        name: unique ? base : (aspectLabel || base),
+        tip: { name: unique ? base : (L === 'pt' ? [base, prefix, suffix] : [prefix, base, suffix]).filter(Boolean).join(' '),
           type: L === 'pt' ? typeName + ' ' + rlabel : rlabel + ' ' + typeName, power: it.power ? WORD[L].power(it.power) : '',
           affixes, sockets, flavor: clean(txt.flavor) }
       };

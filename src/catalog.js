@@ -10,7 +10,7 @@ const catalog = [
       "profile": "n42m2s0u",
       "updated": "2026-12-02 02:51:29",
       "season": "16",
-      "importedAt": "2026-12-02T17:15:02.212Z"
+      "importedAt": "2026-12-02T17:18:02.900Z"
     },
     "intro": [
       {
@@ -470,9 +470,9 @@ const catalog = [
             "source": "",
             "slot": "Luvas",
             "base": "Luvas Lendário",
-            "name": "Terrible Clash",
+            "name": "Esmagadoras",
             "tip": {
-              "name": "Luvas Rúnicas",
+              "name": "Luvas Rúnicas Esmagadoras",
               "type": "Luvas Lendário",
               "power": "850 de Poder do Item",
               "affixes": [
@@ -524,9 +524,9 @@ const catalog = [
               "en": {
                 "slot": "Gloves",
                 "base": "Legendary Gloves",
-                "name": "Terrible Clash",
+                "name": "Crushing",
                 "tip": {
-                  "name": "Runic Gloves",
+                  "name": "Crushing Runic Gloves",
                   "type": "Legendary Gloves",
                   "power": "850 Item Power",
                   "affixes": [
@@ -578,9 +578,9 @@ const catalog = [
               "pt": {
                 "slot": "Luvas",
                 "base": "Luvas Lendário",
-                "name": "Terrible Clash",
+                "name": "Esmagadoras",
                 "tip": {
-                  "name": "Luvas Rúnicas",
+                  "name": "Luvas Rúnicas Esmagadoras",
                   "type": "Luvas Lendário",
                   "power": "850 de Poder do Item",
                   "affixes": [
@@ -827,9 +827,9 @@ const catalog = [
             "source": "",
             "slot": "Botas",
             "base": "Botas Lendário",
-            "name": "Hailstone Favor",
+            "name": "Berserker Inabalável",
             "tip": {
-              "name": "Sapatos Rúnicos",
+              "name": "Sapatos Rúnicos do Berserker Inabalável",
               "type": "Botas Lendário",
               "power": "850 de Poder do Item",
               "affixes": [
@@ -865,9 +865,9 @@ const catalog = [
               "en": {
                 "slot": "Boots",
                 "base": "Legendary Boots",
-                "name": "Hailstone Favor",
+                "name": "Steadfast Berserker's",
                 "tip": {
-                  "name": "Runic Cleats",
+                  "name": "Steadfast Berserker's Runic Cleats",
                   "type": "Legendary Boots",
                   "power": "850 Item Power",
                   "affixes": [
@@ -903,9 +903,9 @@ const catalog = [
               "pt": {
                 "slot": "Botas",
                 "base": "Botas Lendário",
-                "name": "Hailstone Favor",
+                "name": "Berserker Inabalável",
                 "tip": {
-                  "name": "Sapatos Rúnicos",
+                  "name": "Sapatos Rúnicos do Berserker Inabalável",
                   "type": "Botas Lendário",
                   "power": "850 de Poder do Item",
                   "affixes": [
@@ -1148,9 +1148,9 @@ const catalog = [
             "source": "",
             "slot": "Amuleto",
             "base": "Amuleto Lendário",
-            "name": "Storm End",
+            "name": "Chefe Ousado",
             "tip": {
-              "name": "Olho da Jaguatirica",
+              "name": "Olho da Jaguatirica do Chefe Ousado",
               "type": "Amuleto Lendário",
               "power": "850 de Poder do Item",
               "affixes": [
@@ -1207,9 +1207,9 @@ const catalog = [
               "en": {
                 "slot": "Amulet",
                 "base": "Legendary Amulet",
-                "name": "Storm End",
+                "name": "Bold Chieftain's",
                 "tip": {
-                  "name": "Ocelot's Eye",
+                  "name": "Bold Chieftain's Ocelot's Eye",
                   "type": "Legendary Amulet",
                   "power": "850 Item Power",
                   "affixes": [
@@ -1266,9 +1266,9 @@ const catalog = [
               "pt": {
                 "slot": "Amuleto",
                 "base": "Amuleto Lendário",
-                "name": "Storm End",
+                "name": "Chefe Ousado",
                 "tip": {
-                  "name": "Olho da Jaguatirica",
+                  "name": "Olho da Jaguatirica do Chefe Ousado",
                   "type": "Amuleto Lendário",
                   "power": "850 de Poder do Item",
                   "affixes": [
@@ -1706,9 +1706,9 @@ const catalog = [
             "source": "",
             "slot": "Arma de duas mãos II",
             "base": "Arma de Haste Lendário",
-            "name": "Plague Mayhem",
+            "name": "Golpe Pesado",
             "tip": {
-              "name": "Crista de Guerra",
+              "name": "Crista de Guerra do Golpe Pesado",
               "type": "Arma de Haste Lendário",
               "power": "850 de Poder do Item",
               "affixes": [
@@ -1769,9 +1769,9 @@ const catalog = [
               "en": {
                 "slot": "Two-Handed Weapon II",
                 "base": "Legendary Polearm",
-                "name": "Plague Mayhem",
+                "name": "Heavy Hitting",
                 "tip": {
-                  "name": "War Crest",
+                  "name": "Heavy Hitting War Crest",
                   "type": "Legendary Polearm",
                   "power": "850 Item Power",
                   "affixes": [
@@ -1832,9 +1832,9 @@ const catalog = [
               "pt": {
                 "slot": "Arma de duas mãos II",
                 "base": "Arma de Haste Lendário",
-                "name": "Plague Mayhem",
+                "name": "Golpe Pesado",
                 "tip": {
-                  "name": "Crista de Guerra",
+                  "name": "Crista de Guerra do Golpe Pesado",
                   "type": "Arma de Haste Lendário",
                   "power": "850 de Poder do Item",
                   "affixes": [
@@ -1904,9 +1904,9 @@ const catalog = [
             "source": "",
             "slot": "Arma de uma mão",
             "base": "Espada Lendário",
-            "name": "Stellar Impact",
+            "name": "Mestre das Lâminas",
             "tip": {
-              "name": "Lâmina Obsidiana",
+              "name": "Lâmina Obsidiana do Mestre das Lâminas",
               "type": "Espada Lendário",
               "power": "850 de Poder do Item",
               "affixes": [
@@ -1955,9 +1955,9 @@ const catalog = [
               "en": {
                 "slot": "One-Handed Weapon",
                 "base": "Legendary Sword",
-                "name": "Stellar Impact",
+                "name": "Edgemaster's",
                 "tip": {
-                  "name": "Obsidian Blade",
+                  "name": "Edgemaster's Obsidian Blade",
                   "type": "Legendary Sword",
                   "power": "850 Item Power",
                   "affixes": [
@@ -2006,9 +2006,9 @@ const catalog = [
               "pt": {
                 "slot": "Arma de uma mão",
                 "base": "Espada Lendário",
-                "name": "Stellar Impact",
+                "name": "Mestre das Lâminas",
                 "tip": {
-                  "name": "Lâmina Obsidiana",
+                  "name": "Lâmina Obsidiana do Mestre das Lâminas",
                   "type": "Espada Lendário",
                   "power": "850 de Poder do Item",
                   "affixes": [
@@ -2228,7 +2228,7 @@ const catalog = [
             "source": "",
             "slot": "Selo",
             "base": "Selo Horádrico Lendário",
-            "name": "Death Eye",
+            "name": "Selo Horádrico Lendário",
             "tip": {
               "name": "Selo Horádrico Lendário",
               "type": "Selo Horádrico Lendário",
@@ -2250,7 +2250,7 @@ const catalog = [
               "en": {
                 "slot": "Seal",
                 "base": "Legendary Horadric Seal",
-                "name": "Death Eye",
+                "name": "Legendary Horadric Seal",
                 "tip": {
                   "name": "Legendary Horadric Seal",
                   "type": "Legendary Horadric Seal",
@@ -2272,7 +2272,7 @@ const catalog = [
               "pt": {
                 "slot": "Selo",
                 "base": "Selo Horádrico Lendário",
-                "name": "Death Eye",
+                "name": "Selo Horádrico Lendário",
                 "tip": {
                   "name": "Selo Horádrico Lendário",
                   "type": "Selo Horádrico Lendário",
@@ -5655,9 +5655,9 @@ const catalog = [
             "source": "",
             "slot": "Amuleto",
             "base": "Amuleto Lendário",
-            "name": "Lurking Passage",
+            "name": "Golpe Pesado",
             "tip": {
-              "name": "Olho da Jaguatirica",
+              "name": "Olho da Jaguatirica do Golpe Pesado",
               "type": "Amuleto Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -5710,9 +5710,9 @@ const catalog = [
               "en": {
                 "slot": "Amulet",
                 "base": "Legendary Amulet",
-                "name": "Lurking Passage",
+                "name": "Heavy Hitting",
                 "tip": {
-                  "name": "Ocelot's Eye",
+                  "name": "Heavy Hitting Ocelot's Eye",
                   "type": "Legendary Amulet",
                   "power": "900 Item Power",
                   "affixes": [
@@ -5765,9 +5765,9 @@ const catalog = [
               "pt": {
                 "slot": "Amuleto",
                 "base": "Amuleto Lendário",
-                "name": "Lurking Passage",
+                "name": "Golpe Pesado",
                 "tip": {
-                  "name": "Olho da Jaguatirica",
+                  "name": "Olho da Jaguatirica do Golpe Pesado",
                   "type": "Amuleto Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -5829,9 +5829,9 @@ const catalog = [
             "source": "",
             "slot": "Anel 1",
             "base": "Anel Lendário",
-            "name": "Grim Sin",
+            "name": "Mestre das Lâminas",
             "tip": {
-              "name": "Argola da Vigília Anímica",
+              "name": "Argola da Vigília Anímica do Mestre das Lâminas",
               "type": "Anel Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -5880,9 +5880,9 @@ const catalog = [
               "en": {
                 "slot": "Ring 1",
                 "base": "Legendary Ring",
-                "name": "Grim Sin",
+                "name": "Edgemaster's",
                 "tip": {
-                  "name": "Soulwatch Hoop",
+                  "name": "Edgemaster's Soulwatch Hoop",
                   "type": "Legendary Ring",
                   "power": "900 Item Power",
                   "affixes": [
@@ -5931,9 +5931,9 @@ const catalog = [
               "pt": {
                 "slot": "Anel 1",
                 "base": "Anel Lendário",
-                "name": "Grim Sin",
+                "name": "Mestre das Lâminas",
                 "tip": {
-                  "name": "Argola da Vigília Anímica",
+                  "name": "Argola da Vigília Anímica do Mestre das Lâminas",
                   "type": "Anel Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -6153,9 +6153,9 @@ const catalog = [
             "source": "",
             "slot": "Arma de duas mãos II",
             "base": "Arma de Haste Lendário",
-            "name": "Night Agent",
+            "name": "Esmagadora",
             "tip": {
-              "name": "Crista de Guerra",
+              "name": "Crista de Guerra Esmagadora",
               "type": "Arma de Haste Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -6209,9 +6209,9 @@ const catalog = [
               "en": {
                 "slot": "Two-Handed Weapon II",
                 "base": "Legendary Polearm",
-                "name": "Night Agent",
+                "name": "Crushing",
                 "tip": {
-                  "name": "War Crest",
+                  "name": "Crushing War Crest",
                   "type": "Legendary Polearm",
                   "power": "900 Item Power",
                   "affixes": [
@@ -6265,9 +6265,9 @@ const catalog = [
               "pt": {
                 "slot": "Arma de duas mãos II",
                 "base": "Arma de Haste Lendário",
-                "name": "Night Agent",
+                "name": "Esmagadora",
                 "tip": {
-                  "name": "Crista de Guerra",
+                  "name": "Crista de Guerra Esmagadora",
                   "type": "Arma de Haste Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -6642,7 +6642,7 @@ const catalog = [
             "source": "",
             "slot": "Selo",
             "base": "Selo Horádrico Lendário",
-            "name": "Order Clash",
+            "name": "Selo Horádrico Lendário",
             "tip": {
               "name": "Selo Horádrico Lendário",
               "type": "Selo Horádrico Lendário",
@@ -6668,7 +6668,7 @@ const catalog = [
               "en": {
                 "slot": "Seal",
                 "base": "Legendary Horadric Seal",
-                "name": "Order Clash",
+                "name": "Legendary Horadric Seal",
                 "tip": {
                   "name": "Legendary Horadric Seal",
                   "type": "Legendary Horadric Seal",
@@ -6694,7 +6694,7 @@ const catalog = [
               "pt": {
                 "slot": "Selo",
                 "base": "Selo Horádrico Lendário",
-                "name": "Order Clash",
+                "name": "Selo Horádrico Lendário",
                 "tip": {
                   "name": "Selo Horádrico Lendário",
                   "type": "Selo Horádrico Lendário",
@@ -10079,9 +10079,9 @@ const catalog = [
             "source": "",
             "slot": "Botas",
             "base": "Botas Lendário",
-            "name": "Soul Embrace",
+            "name": "Frenesi de Batalha",
             "tip": {
-              "name": "Sapatos Rúnicos",
+              "name": "Sapatos Rúnicos do Frenesi de Batalha",
               "type": "Botas Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -10123,9 +10123,9 @@ const catalog = [
               "en": {
                 "slot": "Boots",
                 "base": "Legendary Boots",
-                "name": "Soul Embrace",
+                "name": "Battle-Mad",
                 "tip": {
-                  "name": "Runic Cleats",
+                  "name": "Battle-Mad Runic Cleats",
                   "type": "Legendary Boots",
                   "power": "900 Item Power",
                   "affixes": [
@@ -10167,9 +10167,9 @@ const catalog = [
               "pt": {
                 "slot": "Botas",
                 "base": "Botas Lendário",
-                "name": "Soul Embrace",
+                "name": "Frenesi de Batalha",
                 "tip": {
-                  "name": "Sapatos Rúnicos",
+                  "name": "Sapatos Rúnicos do Frenesi de Batalha",
                   "type": "Botas Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -10412,9 +10412,9 @@ const catalog = [
             "source": "",
             "slot": "Amuleto",
             "base": "Amuleto Lendário",
-            "name": "Wraith Agent",
+            "name": "Esmagador",
             "tip": {
-              "name": "Olho da Jaguatirica",
+              "name": "Olho da Jaguatirica Esmagador do Controle da Raiva",
               "type": "Amuleto Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -10477,9 +10477,9 @@ const catalog = [
               "en": {
                 "slot": "Amulet",
                 "base": "Legendary Amulet",
-                "name": "Wraith Agent",
+                "name": "Crushing",
                 "tip": {
-                  "name": "Ocelot's Eye",
+                  "name": "Crushing Ocelot's Eye of Anger Management",
                   "type": "Legendary Amulet",
                   "power": "900 Item Power",
                   "affixes": [
@@ -10542,9 +10542,9 @@ const catalog = [
               "pt": {
                 "slot": "Amuleto",
                 "base": "Amuleto Lendário",
-                "name": "Wraith Agent",
+                "name": "Esmagador",
                 "tip": {
-                  "name": "Olho da Jaguatirica",
+                  "name": "Olho da Jaguatirica Esmagador do Controle da Raiva",
                   "type": "Amuleto Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -11324,9 +11324,9 @@ const catalog = [
             "source": "",
             "slot": "Arma de uma mão II",
             "base": "Espada Lendário",
-            "name": "Lurking Exile",
+            "name": "Golpe Pesado",
             "tip": {
-              "name": "Lâmina Obsidiana",
+              "name": "Lâmina Obsidiana do Golpe Pesado",
               "type": "Espada Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -11377,9 +11377,9 @@ const catalog = [
               "en": {
                 "slot": "One-Handed Weapon II",
                 "base": "Legendary Sword",
-                "name": "Lurking Exile",
+                "name": "Heavy Hitting",
                 "tip": {
-                  "name": "Obsidian Blade",
+                  "name": "Heavy Hitting Obsidian Blade",
                   "type": "Legendary Sword",
                   "power": "900 Item Power",
                   "affixes": [
@@ -11430,9 +11430,9 @@ const catalog = [
               "pt": {
                 "slot": "Arma de uma mão II",
                 "base": "Espada Lendário",
-                "name": "Lurking Exile",
+                "name": "Golpe Pesado",
                 "tip": {
-                  "name": "Lâmina Obsidiana",
+                  "name": "Lâmina Obsidiana do Golpe Pesado",
                   "type": "Espada Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -15203,9 +15203,9 @@ const catalog = [
             "source": "",
             "slot": "Botas",
             "base": "Botas Lendário",
-            "name": "Soul Embrace",
+            "name": "Frenesi de Batalha",
             "tip": {
-              "name": "Sapatos Rúnicos",
+              "name": "Sapatos Rúnicos do Frenesi de Batalha",
               "type": "Botas Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -15251,9 +15251,9 @@ const catalog = [
               "en": {
                 "slot": "Boots",
                 "base": "Legendary Boots",
-                "name": "Soul Embrace",
+                "name": "Battle-Mad",
                 "tip": {
-                  "name": "Runic Cleats",
+                  "name": "Battle-Mad Runic Cleats",
                   "type": "Legendary Boots",
                   "power": "900 Item Power",
                   "affixes": [
@@ -15299,9 +15299,9 @@ const catalog = [
               "pt": {
                 "slot": "Botas",
                 "base": "Botas Lendário",
-                "name": "Soul Embrace",
+                "name": "Frenesi de Batalha",
                 "tip": {
-                  "name": "Sapatos Rúnicos",
+                  "name": "Sapatos Rúnicos do Frenesi de Batalha",
                   "type": "Botas Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -15560,9 +15560,9 @@ const catalog = [
             "source": "",
             "slot": "Amuleto",
             "base": "Amuleto Lendário",
-            "name": "Wraith Agent",
+            "name": "Esmagador",
             "tip": {
-              "name": "Olho da Jaguatirica",
+              "name": "Olho da Jaguatirica Esmagador do Controle da Raiva",
               "type": "Amuleto Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -15629,9 +15629,9 @@ const catalog = [
               "en": {
                 "slot": "Amulet",
                 "base": "Legendary Amulet",
-                "name": "Wraith Agent",
+                "name": "Crushing",
                 "tip": {
-                  "name": "Ocelot's Eye",
+                  "name": "Crushing Ocelot's Eye of Anger Management",
                   "type": "Legendary Amulet",
                   "power": "900 Item Power",
                   "affixes": [
@@ -15698,9 +15698,9 @@ const catalog = [
               "pt": {
                 "slot": "Amuleto",
                 "base": "Amuleto Lendário",
-                "name": "Wraith Agent",
+                "name": "Esmagador",
                 "tip": {
-                  "name": "Olho da Jaguatirica",
+                  "name": "Olho da Jaguatirica Esmagador do Controle da Raiva",
                   "type": "Amuleto Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -16532,9 +16532,9 @@ const catalog = [
             "source": "",
             "slot": "Arma de uma mão II",
             "base": "Espada Lendário",
-            "name": "Lurking Exile",
+            "name": "Golpe Pesado",
             "tip": {
-              "name": "Lâmina Obsidiana",
+              "name": "Lâmina Obsidiana do Golpe Pesado",
               "type": "Espada Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -16589,9 +16589,9 @@ const catalog = [
               "en": {
                 "slot": "One-Handed Weapon II",
                 "base": "Legendary Sword",
-                "name": "Lurking Exile",
+                "name": "Heavy Hitting",
                 "tip": {
-                  "name": "Obsidian Blade",
+                  "name": "Heavy Hitting Obsidian Blade",
                   "type": "Legendary Sword",
                   "power": "900 Item Power",
                   "affixes": [
@@ -16646,9 +16646,9 @@ const catalog = [
               "pt": {
                 "slot": "Arma de uma mão II",
                 "base": "Espada Lendário",
-                "name": "Lurking Exile",
+                "name": "Golpe Pesado",
                 "tip": {
-                  "name": "Lâmina Obsidiana",
+                  "name": "Lâmina Obsidiana do Golpe Pesado",
                   "type": "Espada Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -20135,9 +20135,9 @@ const catalog = [
             "source": "",
             "slot": "Botas",
             "base": "Botas Lendário",
-            "name": "Soul Embrace",
+            "name": "Frenesi de Batalha",
             "tip": {
-              "name": "Sapatos Rúnicos",
+              "name": "Sapatos Rúnicos do Frenesi de Batalha",
               "type": "Botas Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -20183,9 +20183,9 @@ const catalog = [
               "en": {
                 "slot": "Boots",
                 "base": "Legendary Boots",
-                "name": "Soul Embrace",
+                "name": "Battle-Mad",
                 "tip": {
-                  "name": "Runic Cleats",
+                  "name": "Battle-Mad Runic Cleats",
                   "type": "Legendary Boots",
                   "power": "900 Item Power",
                   "affixes": [
@@ -20231,9 +20231,9 @@ const catalog = [
               "pt": {
                 "slot": "Botas",
                 "base": "Botas Lendário",
-                "name": "Soul Embrace",
+                "name": "Frenesi de Batalha",
                 "tip": {
-                  "name": "Sapatos Rúnicos",
+                  "name": "Sapatos Rúnicos do Frenesi de Batalha",
                   "type": "Botas Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -20492,9 +20492,9 @@ const catalog = [
             "source": "",
             "slot": "Amuleto",
             "base": "Amuleto Lendário",
-            "name": "Wraith Agent",
+            "name": "Esmagador",
             "tip": {
-              "name": "Olho da Jaguatirica",
+              "name": "Olho da Jaguatirica Esmagador do Controle da Raiva",
               "type": "Amuleto Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -20561,9 +20561,9 @@ const catalog = [
               "en": {
                 "slot": "Amulet",
                 "base": "Legendary Amulet",
-                "name": "Wraith Agent",
+                "name": "Crushing",
                 "tip": {
-                  "name": "Ocelot's Eye",
+                  "name": "Crushing Ocelot's Eye of Anger Management",
                   "type": "Legendary Amulet",
                   "power": "900 Item Power",
                   "affixes": [
@@ -20630,9 +20630,9 @@ const catalog = [
               "pt": {
                 "slot": "Amuleto",
                 "base": "Amuleto Lendário",
-                "name": "Wraith Agent",
+                "name": "Esmagador",
                 "tip": {
-                  "name": "Olho da Jaguatirica",
+                  "name": "Olho da Jaguatirica Esmagador do Controle da Raiva",
                   "type": "Amuleto Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -21464,9 +21464,9 @@ const catalog = [
             "source": "",
             "slot": "Arma de uma mão II",
             "base": "Espada Lendário",
-            "name": "Lurking Exile",
+            "name": "Golpe Pesado",
             "tip": {
-              "name": "Lâmina Obsidiana",
+              "name": "Lâmina Obsidiana do Golpe Pesado",
               "type": "Espada Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -21521,9 +21521,9 @@ const catalog = [
               "en": {
                 "slot": "One-Handed Weapon II",
                 "base": "Legendary Sword",
-                "name": "Lurking Exile",
+                "name": "Heavy Hitting",
                 "tip": {
-                  "name": "Obsidian Blade",
+                  "name": "Heavy Hitting Obsidian Blade",
                   "type": "Legendary Sword",
                   "power": "900 Item Power",
                   "affixes": [
@@ -21578,9 +21578,9 @@ const catalog = [
               "pt": {
                 "slot": "Arma de uma mão II",
                 "base": "Espada Lendário",
-                "name": "Lurking Exile",
+                "name": "Golpe Pesado",
                 "tip": {
-                  "name": "Lâmina Obsidiana",
+                  "name": "Lâmina Obsidiana do Golpe Pesado",
                   "type": "Espada Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -24362,7 +24362,7 @@ const catalog = [
       "profile": "hr9ax07q",
       "updated": "2026-12-02 02:28:23",
       "season": "16",
-      "importedAt": "2026-12-02T17:15:03.595Z"
+      "importedAt": "2026-12-02T17:18:04.099Z"
     },
     "intro": [
       {
@@ -24634,9 +24634,9 @@ const catalog = [
             "source": "",
             "slot": "Peitoral",
             "base": "Peitoral Lendário",
-            "name": "Storm Ruin",
+            "name": "Nefasta",
             "tip": {
-              "name": "Malha Rúnica",
+              "name": "Malha Rúnica Nefasta",
               "type": "Peitoral Lendário",
               "power": "850 de Poder do Item",
               "affixes": [
@@ -24703,9 +24703,9 @@ const catalog = [
               "en": {
                 "slot": "Chest",
                 "base": "Legendary Chest Armor",
-                "name": "Storm Ruin",
+                "name": "Nefarious",
                 "tip": {
-                  "name": "Runic Mail",
+                  "name": "Nefarious Runic Mail",
                   "type": "Legendary Chest Armor",
                   "power": "850 Item Power",
                   "affixes": [
@@ -24772,9 +24772,9 @@ const catalog = [
               "pt": {
                 "slot": "Peitoral",
                 "base": "Peitoral Lendário",
-                "name": "Storm Ruin",
+                "name": "Nefasta",
                 "tip": {
-                  "name": "Malha Rúnica",
+                  "name": "Malha Rúnica Nefasta",
                   "type": "Peitoral Lendário",
                   "power": "850 de Poder do Item",
                   "affixes": [
@@ -24850,9 +24850,9 @@ const catalog = [
             "source": "",
             "slot": "Luvas",
             "base": "Luvas Lendário",
-            "name": "Brimstone Eye",
+            "name": "Esmagadoras",
             "tip": {
-              "name": "Luvas Rúnicas",
+              "name": "Luvas Rúnicas Esmagadoras",
               "type": "Luvas Lendário",
               "power": "850 de Poder do Item",
               "affixes": [
@@ -24904,9 +24904,9 @@ const catalog = [
               "en": {
                 "slot": "Gloves",
                 "base": "Legendary Gloves",
-                "name": "Brimstone Eye",
+                "name": "Crushing",
                 "tip": {
-                  "name": "Runic Gloves",
+                  "name": "Crushing Runic Gloves",
                   "type": "Legendary Gloves",
                   "power": "850 Item Power",
                   "affixes": [
@@ -24958,9 +24958,9 @@ const catalog = [
               "pt": {
                 "slot": "Luvas",
                 "base": "Luvas Lendário",
-                "name": "Brimstone Eye",
+                "name": "Esmagadoras",
                 "tip": {
-                  "name": "Luvas Rúnicas",
+                  "name": "Luvas Rúnicas Esmagadoras",
                   "type": "Luvas Lendário",
                   "power": "850 de Poder do Item",
                   "affixes": [
@@ -25231,9 +25231,9 @@ const catalog = [
             "source": "",
             "slot": "Botas",
             "base": "Botas Lendário",
-            "name": "Heroic Star",
+            "name": "Maré",
             "tip": {
-              "name": "Sapatos Rúnicos",
+              "name": "Sapatos Rúnicos da Maré",
               "type": "Botas Lendário",
               "power": "850 de Poder do Item",
               "affixes": [
@@ -25281,9 +25281,9 @@ const catalog = [
               "en": {
                 "slot": "Boots",
                 "base": "Legendary Boots",
-                "name": "Heroic Star",
+                "name": "Tidal",
                 "tip": {
-                  "name": "Runic Cleats",
+                  "name": "Tidal Runic Cleats",
                   "type": "Legendary Boots",
                   "power": "850 Item Power",
                   "affixes": [
@@ -25331,9 +25331,9 @@ const catalog = [
               "pt": {
                 "slot": "Botas",
                 "base": "Botas Lendário",
-                "name": "Heroic Star",
+                "name": "Maré",
                 "tip": {
-                  "name": "Sapatos Rúnicos",
+                  "name": "Sapatos Rúnicos da Maré",
                   "type": "Botas Lendário",
                   "power": "850 de Poder do Item",
                   "affixes": [
@@ -25972,9 +25972,9 @@ const catalog = [
             "source": "",
             "slot": "Arma de duas mãos",
             "base": "Machado de Duas Mãos Lendário",
-            "name": "Dread Blame",
+            "name": "Avassalador",
             "tip": {
-              "name": "Parashu",
+              "name": "Parashu Avassalador",
               "type": "Machado de Duas Mãos Lendário",
               "power": "850 de Poder do Item",
               "affixes": [
@@ -26035,9 +26035,9 @@ const catalog = [
               "en": {
                 "slot": "Two-Handed Weapon",
                 "base": "Legendary Two-Handed Axe",
-                "name": "Dread Blame",
+                "name": "Overwhelming",
                 "tip": {
-                  "name": "Parashu",
+                  "name": "Overwhelming Parashu",
                   "type": "Legendary Two-Handed Axe",
                   "power": "850 Item Power",
                   "affixes": [
@@ -26098,9 +26098,9 @@ const catalog = [
               "pt": {
                 "slot": "Arma de duas mãos",
                 "base": "Machado de Duas Mãos Lendário",
-                "name": "Dread Blame",
+                "name": "Avassalador",
                 "tip": {
-                  "name": "Parashu",
+                  "name": "Parashu Avassalador",
                   "type": "Machado de Duas Mãos Lendário",
                   "power": "850 de Poder do Item",
                   "affixes": [
@@ -26170,7 +26170,7 @@ const catalog = [
             "source": "",
             "slot": "Selo",
             "base": "Selo Horádrico Lendário",
-            "name": "Empyrian Serpent",
+            "name": "Selo Horádrico Lendário",
             "tip": {
               "name": "Selo Horádrico Lendário",
               "type": "Selo Horádrico Lendário",
@@ -26188,7 +26188,7 @@ const catalog = [
               "en": {
                 "slot": "Seal",
                 "base": "Legendary Horadric Seal",
-                "name": "Empyrian Serpent",
+                "name": "Legendary Horadric Seal",
                 "tip": {
                   "name": "Legendary Horadric Seal",
                   "type": "Legendary Horadric Seal",
@@ -26206,7 +26206,7 @@ const catalog = [
               "pt": {
                 "slot": "Selo",
                 "base": "Selo Horádrico Lendário",
-                "name": "Empyrian Serpent",
+                "name": "Selo Horádrico Lendário",
                 "tip": {
                   "name": "Selo Horádrico Lendário",
                   "type": "Selo Horádrico Lendário",
@@ -27895,9 +27895,9 @@ const catalog = [
             "source": "",
             "slot": "Peitoral",
             "base": "Peitoral Lendário",
-            "name": "Storm Ruin",
+            "name": "Nefasta",
             "tip": {
-              "name": "Malha Rúnica",
+              "name": "Malha Rúnica Nefasta",
               "type": "Peitoral Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -27965,9 +27965,9 @@ const catalog = [
               "en": {
                 "slot": "Chest",
                 "base": "Legendary Chest Armor",
-                "name": "Storm Ruin",
+                "name": "Nefarious",
                 "tip": {
-                  "name": "Runic Mail",
+                  "name": "Nefarious Runic Mail",
                   "type": "Legendary Chest Armor",
                   "power": "900 Item Power",
                   "affixes": [
@@ -28035,9 +28035,9 @@ const catalog = [
               "pt": {
                 "slot": "Peitoral",
                 "base": "Peitoral Lendário",
-                "name": "Storm Ruin",
+                "name": "Nefasta",
                 "tip": {
-                  "name": "Malha Rúnica",
+                  "name": "Malha Rúnica Nefasta",
                   "type": "Peitoral Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -28501,9 +28501,9 @@ const catalog = [
             "source": "",
             "slot": "Botas",
             "base": "Botas Lendário",
-            "name": "Heroic Star",
+            "name": "Maré",
             "tip": {
-              "name": "Sapatos Rúnicos",
+              "name": "Sapatos Rúnicos da Maré",
               "type": "Botas Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -28552,9 +28552,9 @@ const catalog = [
               "en": {
                 "slot": "Boots",
                 "base": "Legendary Boots",
-                "name": "Heroic Star",
+                "name": "Tidal",
                 "tip": {
-                  "name": "Runic Cleats",
+                  "name": "Tidal Runic Cleats",
                   "type": "Legendary Boots",
                   "power": "900 Item Power",
                   "affixes": [
@@ -28603,9 +28603,9 @@ const catalog = [
               "pt": {
                 "slot": "Botas",
                 "base": "Botas Lendário",
-                "name": "Heroic Star",
+                "name": "Maré",
                 "tip": {
-                  "name": "Sapatos Rúnicos",
+                  "name": "Sapatos Rúnicos da Maré",
                   "type": "Botas Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -29278,9 +29278,9 @@ const catalog = [
             "source": "",
             "slot": "Arma de duas mãos",
             "base": "Machado de Duas Mãos Lendário",
-            "name": "Dread Blame",
+            "name": "Avassalador",
             "tip": {
-              "name": "Parashu",
+              "name": "Parashu Avassalador",
               "type": "Machado de Duas Mãos Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -29342,9 +29342,9 @@ const catalog = [
               "en": {
                 "slot": "Two-Handed Weapon",
                 "base": "Legendary Two-Handed Axe",
-                "name": "Dread Blame",
+                "name": "Overwhelming",
                 "tip": {
-                  "name": "Parashu",
+                  "name": "Overwhelming Parashu",
                   "type": "Legendary Two-Handed Axe",
                   "power": "900 Item Power",
                   "affixes": [
@@ -29406,9 +29406,9 @@ const catalog = [
               "pt": {
                 "slot": "Arma de duas mãos",
                 "base": "Machado de Duas Mãos Lendário",
-                "name": "Dread Blame",
+                "name": "Avassalador",
                 "tip": {
-                  "name": "Parashu",
+                  "name": "Parashu Avassalador",
                   "type": "Machado de Duas Mãos Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -29479,7 +29479,7 @@ const catalog = [
             "source": "",
             "slot": "Selo",
             "base": "Selo Horádrico Lendário",
-            "name": "Empyrian Serpent",
+            "name": "Selo Horádrico Lendário",
             "tip": {
               "name": "Selo Horádrico Lendário",
               "type": "Selo Horádrico Lendário",
@@ -29505,7 +29505,7 @@ const catalog = [
               "en": {
                 "slot": "Seal",
                 "base": "Legendary Horadric Seal",
-                "name": "Empyrian Serpent",
+                "name": "Legendary Horadric Seal",
                 "tip": {
                   "name": "Legendary Horadric Seal",
                   "type": "Legendary Horadric Seal",
@@ -29531,7 +29531,7 @@ const catalog = [
               "pt": {
                 "slot": "Selo",
                 "base": "Selo Horádrico Lendário",
-                "name": "Empyrian Serpent",
+                "name": "Selo Horádrico Lendário",
                 "tip": {
                   "name": "Selo Horádrico Lendário",
                   "type": "Selo Horádrico Lendário",
@@ -31374,9 +31374,9 @@ const catalog = [
             "source": "",
             "slot": "Peitoral",
             "base": "Peitoral Lendário",
-            "name": "Storm Ruin",
+            "name": "Nefasta",
             "tip": {
-              "name": "Malha Rúnica",
+              "name": "Malha Rúnica Nefasta",
               "type": "Peitoral Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -31449,9 +31449,9 @@ const catalog = [
               "en": {
                 "slot": "Chest",
                 "base": "Legendary Chest Armor",
-                "name": "Storm Ruin",
+                "name": "Nefarious",
                 "tip": {
-                  "name": "Runic Mail",
+                  "name": "Nefarious Runic Mail",
                   "type": "Legendary Chest Armor",
                   "power": "900 Item Power",
                   "affixes": [
@@ -31524,9 +31524,9 @@ const catalog = [
               "pt": {
                 "slot": "Peitoral",
                 "base": "Peitoral Lendário",
-                "name": "Storm Ruin",
+                "name": "Nefasta",
                 "tip": {
-                  "name": "Malha Rúnica",
+                  "name": "Malha Rúnica Nefasta",
                   "type": "Peitoral Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -32013,9 +32013,9 @@ const catalog = [
             "source": "",
             "slot": "Botas",
             "base": "Botas Lendário",
-            "name": "Chaos Lash",
+            "name": "Vínculo Maldito",
             "tip": {
-              "name": "Sapatos Rúnicos",
+              "name": "Sapatos Rúnicos do Vínculo Maldito",
               "type": "Botas Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -32069,9 +32069,9 @@ const catalog = [
               "en": {
                 "slot": "Boots",
                 "base": "Legendary Boots",
-                "name": "Chaos Lash",
+                "name": "Bane-Link",
                 "tip": {
-                  "name": "Runic Cleats",
+                  "name": "Bane-Link Runic Cleats",
                   "type": "Legendary Boots",
                   "power": "900 Item Power",
                   "affixes": [
@@ -32125,9 +32125,9 @@ const catalog = [
               "pt": {
                 "slot": "Botas",
                 "base": "Botas Lendário",
-                "name": "Chaos Lash",
+                "name": "Vínculo Maldito",
                 "tip": {
-                  "name": "Sapatos Rúnicos",
+                  "name": "Sapatos Rúnicos do Vínculo Maldito",
                   "type": "Botas Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
@@ -32826,9 +32826,9 @@ const catalog = [
             "source": "",
             "slot": "Arma de duas mãos",
             "base": "Machado de Duas Mãos Lendário",
-            "name": "Dread Blame",
+            "name": "Avassalador",
             "tip": {
-              "name": "Parashu",
+              "name": "Parashu Avassalador",
               "type": "Machado de Duas Mãos Lendário",
               "power": "900 de Poder do Item",
               "affixes": [
@@ -32895,9 +32895,9 @@ const catalog = [
               "en": {
                 "slot": "Two-Handed Weapon",
                 "base": "Legendary Two-Handed Axe",
-                "name": "Dread Blame",
+                "name": "Overwhelming",
                 "tip": {
-                  "name": "Parashu",
+                  "name": "Overwhelming Parashu",
                   "type": "Legendary Two-Handed Axe",
                   "power": "900 Item Power",
                   "affixes": [
@@ -32964,9 +32964,9 @@ const catalog = [
               "pt": {
                 "slot": "Arma de duas mãos",
                 "base": "Machado de Duas Mãos Lendário",
-                "name": "Dread Blame",
+                "name": "Avassalador",
                 "tip": {
-                  "name": "Parashu",
+                  "name": "Parashu Avassalador",
                   "type": "Machado de Duas Mãos Lendário",
                   "power": "900 de Poder do Item",
                   "affixes": [
