@@ -22,3 +22,28 @@ Fontes exatas, obtidas em 2026-12-02:
 - Capturas de referência: docs/reference/maxroll-skilltree-*.png. Capturas do app: docs/reference/app-skilltree-*.png.
 
 Regenerar: `node scripts/capture-skilltree.cjs` (requer Playwright) e `node scripts/extract-skilltree.cjs [perfil.json] [data.min.json] [data.enus.json]`. O segundo gera src/skilltree-data.js e lista ícones ausentes.
+
+## Paragon (página no estilo do planner Maxroll)
+
+Coletado em 02/12/2026 a partir de https://maxroll.gg/d4/build-guides/whirlwind-barbarian-guide (seção Paragon, Season 16).
+
+- **Build (quadros, rotação, posição, glifo e nível, nós alocados, rota de leveling, notas):** perfil do planner Maxroll `n42m2s0u` ("Whirlwind Barbarian Endgame", data 2026-12-02 02:51:29), embutido no HTML do guia em `window.__remixContext.state.loaderData["branch-posts"].post.gutenbergBlock[0].plannerProfile`. Variantes usadas: Starter, Midgame, Endgame, Push, Speedfarm (as mesmas abas do guia). As variantes ocultas "Old Rush Paragon" e "All Paragon Steps" não foram incluídas.
+- **Dados do jogo (layout dos quadros, nós, atributos, limiares, glifos, nomes e textos):** `https://assets-ng.maxroll.gg/d4-tools/game/data.min.json` (versão 3.3.0.74415, ETag 97bdaa07…, o mesmo arquivo carregado pela página) e `https://assets-ng.maxroll.gg/d4-tools/game/data.enus.json`.
+- **Geração:** `node scripts/extract-paragon.cjs --profile <plannerProfile.json> --data data.min.json --enus data.enus.json` grava `src/paragon-data.js`. Funciona para outras builds trocando o perfil.
+- **Sprites e fundos** (arquivos reais do planner, sem recorte de capturas), em assets/paragon:
+  - tiles.webp ← https://assets-ng.maxroll.gg/d4-tools/static/media/tiles.90b5ae65.webp (molduras dos nós, raio do glifo)
+  - icons.webp ← https://assets-ng.maxroll.gg/d4-tools/static/media/paragon.1fd1b576.webp (ícones; índice = posição em `icons.paragon` de data.min.json)
+  - board.webp ← https://assets-ng.maxroll.gg/d4-tools/static/media/board-background.824c6d84.webp
+  - background.webp ← https://assets-ng.maxroll.gg/d4-tools/static/media/background.29cc59b6.webp
+  - edge.webp ← imagem data-URI da regra `.d4t-ParagonBoard .d4t-edge` em https://assets-ng.maxroll.gg/d4-tools/static/css/embed.css (conector do caminho alocado)
+- **Ícones de glifo** em assets/nodes (2522164659, 814259241, 1004766017) ← `https://assets-ng.maxroll.gg/d4-tools/images/webp/<id>.webp` (`paragonGlyphs[id].icon[2]`).
+- **Capturas de referência:** docs/reference/maxroll-paragon-*.png (embed do Maxroll em 1600 × 1000) e docs/reference/app-paragon-*.png (app em 1672 × 941).
+
+Validação: os textos calculados dos nós e glifos foram comparados com os tooltips renderizados pelo embed Maxroll nas cinco variantes (hover real com Playwright). Glifos e nós nomeados batem, inclusive escala por nível (ex.: Wrath 6,9% no nível 50 e 18,1% no 150). Pontos gastos batem com o contador do Maxroll (220, 284, 342, 342, 342).
+
+Limites conhecidos:
+- O raio do glifo (5) não está nos arquivos de dados; foi lido do embed (61 células em todas as variantes).
+- Valores que dependem do personagem não são calculados: vida máxima do nó Warbringer ("(1,286)" no Maxroll), valores que escalam com o nível (ex.: "Life per 5 Seconds") e o total atual do atributo exigido ("+308 / 285" no Maxroll; o app mostra só o requisito).
+- O bônus do glifo sobre nós normais/mágicos no raio não é somado nos textos dos nós (o Maxroll mostra, por ex., "+12 Strength" em vez de "+5").
+- Os rótulos "Str/Int/Will/Dex" de cada quadro no Maxroll são fixos por quadro e não foram reproduzidos.
+- A antiga fonte d4guides (src/boards.js) foi removida. Os ícones antigos em assets/nodes continuam no repositório, sem uso pela página Paragon.

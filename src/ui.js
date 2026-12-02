@@ -136,13 +136,12 @@ root.onclick=e=>{
  const btn=e.target.closest('[data-action]');if(!btn)return;
  const a=btn.dataset.action,v=btn.dataset.value,{progress,done}=context();
  if(/^st(node|var|zoom)$/.test(a)&&!skillTreeAction(a,v))return;
+ if(a.startsWith('pg')){if(paragonAction(a,v))show();return;}
  if(a==='guidecheck'){progress.guideChecks??=[];progress.guideChecks=progress.guideChecks.includes(v)?progress.guideChecks.filter(k=>k!==v):[...progress.guideChecks,v];save();}
  if(a==='select')selected=v;
  if(a==='guidetab')guideTab=v;
  if(a==='page'){page=v;if(v==='Mapa do mundo')openWorldMap();}
  if(a==='worldmap')openWorldMap();
- if(a==='paraboard'){boardIndex=Number(v);nodeIndex=0;}
- if(a==='paranode')nodeIndex=Number(v);
  if(a==='done'){setState(progress,v,done(v)?'falta':'equipado');save();}
  if(a==='state'){const [id,s]=v.split('|');setState(progress,id,s);save();}
  if(a==='pin'){progress.pin=progress.pin===v?'':v;save();}
@@ -172,7 +171,7 @@ root.onsubmit=async e=>{if(e.target.id!=='prefs')return;e.preventDefault();const
 })();
 
 root.addEventListener('keydown',e=>{
- if(e.target.matches('.paraview svg [data-action],.st-svg [data-action]') && ['Enter',' '].includes(e.key)){
+ if(e.target.matches('.st-svg [data-action],.pg [data-action],.paragon [data-action]') && ['Enter',' '].includes(e.key)){
    e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}));return;
  }
  if(!e.target.matches('#prefs input[name=overview],#prefs input[name=interactive]'))return;

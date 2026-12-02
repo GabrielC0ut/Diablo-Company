@@ -1,0 +1,105 @@
+/* Paragon page. Board/node rules mirror the Maxroll D4 planner paragon view and use its
+   sprites (assets/paragon/*, see docs/ASSETS.md): 64px cells, 68px tiles in tiles.webp,
+   40px icon rows in icons.webp (row 0 inactive, rows 1-4 active normal/magic/rare/legendary). */
+.page-Paragon{overflow:hidden!important}
+.page-Paragon .guide{display:flex;flex-direction:column;flex:1;min-height:0}
+.pghead{display:flex;align-items:center;gap:12px;margin:0 0 12px;flex-wrap:wrap}
+.guide .pghead h2{margin:0 10px 0 0}
+.pgtabs{display:flex;gap:2px;padding:3px;background:#100f0d;border:1px solid #2f2a22;border-radius:5px}
+.pgtab{padding:6px 14px;border-radius:3px;font:14px var(--serif);color:#b8ad98}
+.pgtab:hover{color:var(--gold2)}
+.pgtab.on{background:linear-gradient(180deg,#4a3115,#2b1f12);color:#ffd9a0;box-shadow:inset 0 0 0 1px #5a3d1a}
+.pgchip{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px}
+.pgchip b{color:var(--gold);background:#1b1712;border:1px solid #3a3124;border-radius:4px;padding:3px 8px;font-weight:600}
+.pgpathbtn{margin-left:auto;display:flex;align-items:center;gap:8px;font-size:13px;color:#cfc6b5}
+.pgswitch{width:32px;height:18px;border-radius:9px;background:#2a2520;position:relative;box-shadow:inset 0 0 0 1px #4b4134}
+.pgswitch:after{content:'';position:absolute;left:3px;top:3px;width:12px;height:12px;border-radius:50%;background:#8d8270;transition:left .15s}
+.pgswitch.on{background:#5b3d17}.pgswitch.on:after{left:17px;background:var(--gold2)}
+
+.pgmain{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px;flex:1;min-height:0}
+.pgview{position:relative;overflow:hidden;min-height:0;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;
+ background:#060505 url(../assets/paragon/background.webp) center/cover;border:1px solid #3b2f22;border-radius:4px;box-shadow:inset 0 0 40px #000c}
+.pgview.dragging{cursor:grabbing}
+.pgboards{position:absolute;left:0;top:0;transform-origin:0 0;font-size:64px;will-change:transform}
+.pgboard{position:absolute;width:21em;height:21em}
+.pggrid{position:absolute;inset:0;background:url(../assets/paragon/board.webp) 0 0/100% 100%;box-shadow:inset 0 0 10px #f008}
+.pgboard.bdone .pggrid{box-shadow:inset 0 0 0 10px #57c84d99,inset 0 0 40px #57c84d55}
+
+.pgn{position:absolute;width:1em;height:1em;background:url(../assets/paragon/tiles.webp) 0 0;cursor:pointer;font-style:normal}
+.pgn .f{position:absolute;inset:0;z-index:2;background:url(../assets/paragon/tiles.webp) 0 -136px}
+.pgn.k-magic .f{background-position-x:-68px}
+.pgn.k-rare .f{background-position-x:-136px}
+.pgn.k-legendary .f{background-position-x:-204px}
+.pgn.k-gate .f{background-position-x:-272px}
+.pgn.k-socket .f{background-position-x:-408px}
+.pgn.k-start .f{background-position:-340px 0!important}
+.pgn:before{position:absolute;inset:0;z-index:1;background:url(../assets/paragon/tiles.webp) -136px 0}
+.pgn.k-start:before,.pgn.k-gate:before,.pgn.k-rare:before,.pgn.k-legendary:before{content:''}
+.pgn.k-legendary:before{background-position-x:-204px}
+.pgn .ic{position:absolute;inset:12px;z-index:3;font-size:40px;background:url(../assets/paragon/icons.webp) 0 0/auto 5em}
+.pgn.on .f,.pgn:hover .f{z-index:6;background-position-y:-68px}
+.pgn.on .ic,.pgn:hover .ic{z-index:7;background-position-y:-1em}
+.pgn.on.k-magic .ic,.pgn:hover.k-magic .ic{background-position-y:-2em}
+.pgn.on.k-rare .ic,.pgn:hover.k-rare .ic{background-position-y:-3em}
+.pgn.on.k-legendary .ic,.pgn:hover.k-legendary .ic{background-position-y:-4em}
+.pgn .gl{position:absolute;inset:0;z-index:8;background:center/contain no-repeat}
+.pgn .es,.pgn .ee{position:absolute;pointer-events:none;width:16px;height:16px;z-index:7;background:url(../assets/paragon/edge.webp) 0 0}
+.pgn .es{left:24px;top:56px}
+.pgn .ee{left:56px;top:24px;background-position:-16px 0}
+.pgn.path:after{content:'';position:absolute;inset:0;z-index:9;background:rgba(124,124,251,.25)}
+.pgn.done:after{content:'';position:absolute;inset:0;z-index:9;background:rgba(87,200,77,.32);box-shadow:inset 0 0 0 4px #57c84d}
+.pgn.sel{z-index:10;outline:5px solid #ffd175;outline-offset:3px}
+.pgn .ord{position:absolute;right:-8px;top:-12px;z-index:11;min-width:32px;height:32px;padding:0 5px;border-radius:16px;background:#4b46c9;color:#fff;font:700 20px/32px var(--caps);text-align:center;box-shadow:0 0 0 2px #0009}
+.pgrad{position:absolute;width:1em;height:1em;background:url(../assets/paragon/tiles.webp) -68px 0;z-index:4;pointer-events:none;font-style:normal}
+.pgrad.et{border-top:2px solid #f00}.pgrad.eb{border-bottom:2px solid #f00}.pgrad.el{border-left:2px solid #f00}.pgrad.er{border-right:2px solid #f00}
+
+.pglabels{position:absolute;left:0;top:0;z-index:12;display:flex;align-items:center;gap:8px;font:32px var(--serif);color:#9b9b9b;white-space:nowrap;transform:scale(var(--ls,2));transform-origin:top left;pointer-events:none}
+.pgidx{box-shadow:inset 0 0 10px red;width:64px;height:64px;text-align:center;font:400 46px/64px var(--caps);color:#fff;background:#0009}
+.pgname,.pgglyph{color:#ff8000}
+.pglabels small{font-size:24px;color:#c9b99b;border:1px solid #6b5233;border-radius:6px;padding:0 8px;background:#0008}
+
+.pgctl{position:absolute;right:12px;bottom:12px;z-index:20;display:flex;flex-direction:column;gap:6px}
+.pgctl button{width:30px;height:30px;display:grid;place-items:center;font-size:17px;line-height:1;color:#d7c3a0;background:#16130fdd;border:1px solid #5a4630;border-radius:4px}
+.pgctl button:hover{color:#fff;border-color:var(--gold)}
+
+/* Tooltip, styled after the in-game / Maxroll tooltip */
+.pgtip{position:absolute;z-index:30;width:330px;pointer-events:none;padding:14px 16px 10px;font-size:13.5px;line-height:1.4;color:#c9c1b2;
+ background:linear-gradient(180deg,#241a12f5,#120d0af5);border:1px solid #6d5435;box-shadow:0 0 0 1px #000,0 10px 30px #000c;border-radius:3px}
+.pgtip[hidden]{display:none}
+.pgtsub{text-align:center;font:12px var(--caps);letter-spacing:1px;text-transform:uppercase;color:#bdb3a2}
+.pgtsub.k-magic{color:#6f8cff}.pgtsub.k-rare{color:#f1e04b}.pgtsub.k-legendary,.pgtsub.k-socket{color:#ff8a1a}
+.pgttitle{text-align:center;font:20px var(--serif);color:#efe4cf;margin:2px 0 6px}
+.pgtsep{height:1px;margin:0 0 8px;background:linear-gradient(90deg,transparent,#8a6c43,transparent)}
+.pgtip ul,.pgsel ul{margin:0 0 6px;padding:0;list-style:none}
+.pgtip li,.pgsel li{padding-left:14px;position:relative;color:#ece6da}
+.pgtip li:before,.pgsel li:before{content:'◆';position:absolute;left:0;top:1px;font-size:9px;color:#8c7a5c}
+.pgtip p,.pgsel p{margin:0 0 6px}
+.pgtlabel{color:#a8937a}
+.pgtreq{color:#d9c08a}
+.pgtlvl{color:#c9b99b}
+.pgtleg li{color:#ff9d3a}
+.pgtdesc{color:#ece6da}
+.pgtstate{font-size:12px;color:#8f8676;border-top:1px solid #3b2e20;padding-top:6px;margin-top:4px}
+.pgtstate.on{color:#e9b765}
+
+/* Side panel */
+.pgside{display:flex;flex-direction:column;gap:10px;min-height:0;overflow-y:auto;padding-right:2px}
+.pgcard{padding:12px 14px;background:linear-gradient(180deg,#1a1917,#161513);border:1px solid #2c2924;border-radius:4px;font-size:13.5px}
+.pgcard h3{font:400 16px var(--serif);color:#efc480;margin:0 0 8px;display:flex;align-items:center;gap:8px}
+.pgcard h3 small{font:600 12px "Segoe UI",sans-serif;color:var(--gold);border:1px solid #3a3124;border-radius:9px;padding:0 7px}
+.pghelp p{margin:0;color:var(--muted);line-height:1.45}
+.pgsel{background:linear-gradient(180deg,#241a12,#14100c);border-color:#5a4630}
+.pgsel .action{margin-top:6px;width:100%;text-align:center}
+.pglist{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.pglist li{display:flex;align-items:center;gap:6px}
+.pgfocus{flex:1;display:flex;align-items:center;gap:9px;padding:5px 6px;border-radius:3px;min-width:0}
+.pgfocus:hover{background:#221d16}
+.pgfocus b{width:24px;height:24px;flex:none;display:grid;place-items:center;font:400 14px var(--caps);color:#fff;box-shadow:inset 0 0 6px red}
+.pgfocus span{display:flex;flex-direction:column;min-width:0}
+.pgfocus em{font-style:normal;color:#ff9a3a;font-family:var(--serif)}
+.pgfocus small{color:var(--muted);font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pgbcheck{width:28px;height:28px;flex:none;display:grid;place-items:center;border:1px solid #4b4134;border-radius:50%;color:#8d8270;text-align:center}
+.pgbcheck.on{color:#0c0c0b;background:var(--ok);border-color:var(--ok)}
+.pgbcheck:hover{border-color:var(--gold)}
+.pgnotes ol{margin:0;padding-left:20px;color:#ece6da}
+.pgsrc{margin:0;font-size:11px;color:#7e7668;line-height:1.4}
