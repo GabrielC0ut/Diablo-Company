@@ -6,6 +6,8 @@ let main, overlay, file, interactive = false, readyUpdate = false;
 let updateText = 'Atualizações disponíveis na edição instalada.';
 app.setName('Sanctuary Companion');
 app.setPath('userData', path.join(app.getPath('appData'), 'SanctuaryCompanion'));
+// Opção "Aceleração de vídeo" (Configurações): sem GPU o app não disputa a placa de vídeo com o jogo.
+try { if (JSON.parse(fs.readFileSync(path.join(app.getPath('userData'), 'progress.json'), 'utf8')).gpu === false) app.disableHardwareAcceleration(); } catch {}
 function read() {
   try { return JSON.parse(fs.readFileSync(file, 'utf8')); }
   catch (e) { if (e.code === 'ENOENT') return {}; throw e; }
@@ -22,11 +24,25 @@ function lock(value) {
   overlay.setIgnoreMouseEvents(!value, {forward:true});
   overlay.webContents.send('interaction', value);
 }
-function showOverview() { overlay.hide(); main.show(); main.focus(); }
+// No modo overlay a janela principal é descarregada (libera memória); ela recarrega ao voltar.
+const INDEX = path.join(__dirname, '../index.html');
+let mainBounds = null, closingForOverlay = false;
+function openMain() {
+  main = create(false);
+  if (mainBounds) main.setBounds(mainBounds);
+  main.once('ready-to-show', () => { main.show(); main.focus(); });
+  main.on('close', () => { mainBounds = main.getBounds(); });
+  main.on('closed', () => { if (!closingForOverlay) app.quit(); closingForOverlay = false; main = null; });
+}
+function showOverview() {
+  overlay.hide();
+  if (!main) openMain(); else { main.show(); main.focus(); }
+}
 function showCompact() {
-  const area=screen.getDisplayMatching(main.getBounds()).workArea;
+  const area=screen.getDisplayMatching(main ? main.getBounds() : (mainBounds || screen.getPrimaryDisplay().bounds)).workArea;
   overlay.setPosition(area.x+area.width-overlay.getBounds().width-18,area.y+56);
-  lock(false); overlay.showInactive(); main.hide();
+  lock(false); overlay.showInactive();
+  if (main) { closingForOverlay = true; main.close(); }
 }
 function create(compact) {
   const bounds = screen.getPrimaryDisplay().workArea;
@@ -34,11 +50,12 @@ function create(compact) {
     width:compact ? 320 : 1420, height:compact ? 235 : 850,
     ...(compact ? {x:bounds.x+bounds.width-342,y:bounds.y+72,frame:false,transparent:true,alwaysOnTop:true,resizable:false,skipTaskbar:true} : {minWidth:880,minHeight:610,titleBarStyle:'hidden',titleBarOverlay:{color:'#0f0e0d',symbolColor:'#cfc7b8',height:40}}),
     backgroundColor:compact?'#00000000':'#11110f',show:false,autoHideMenuBar:true,
-    webPreferences:{preload:path.join(__dirname,'preload.cjs'),sandbox:true,contextIsolation:true,nodeIntegration:false}
+    webPreferences:{preload:path.join(__dirname,'preload.cjs'),sandbox:true,contextIsolation:true,nodeIntegration:false,spellcheck:false}
   });
   win.webContents.setWindowOpenHandler(()=>({action:'deny'}));
   win.webContents.on('will-navigate',e=>e.preventDefault());
-  win.loadFile(path.join(__dirname,'../index.html'), {query:{mode:compact?'compact':'main'}});
+  // O overlay usa uma página leve, sem os dados de árvore, Paragon e planos de guerra.
+  win.loadFile(path.join(__dirname, compact ? '../overlay.html' : '../index.html'), {query:{mode:compact?'compact':'main'}});
   return win;
 }
 if (!app.requestSingleInstanceLock()) app.quit();
@@ -49,7 +66,7 @@ else {
     let mapWindow;
     ipcMain.on('world-map',()=>{
       if(mapWindow && !mapWindow.isDestroyed()){mapWindow.show();mapWindow.focus();return;}
-      mapWindow=new BrowserWindow({parent:main,width:1180,height:800,title:'Santuário · Mapa do mundo',autoHideMenuBar:true,webPreferences:{sandbox:true,contextIsolation:true,nodeIntegration:false,partition:'map-session'}});
+      mapWindow=new BrowserWindow({parent:main||undefined,width:1180,height:800,title:'Santuário · Mapa do mundo',autoHideMenuBar:true,webPreferences:{sandbox:true,contextIsolation:true,nodeIntegration:false,partition:'map-session'}});
       mapWindow.webContents.setWindowOpenHandler(()=>({action:'deny'}));
       mapWindow.webContents.on('will-navigate',(event,url)=>{if(new URL(url).origin!=='https://d4guides.gg')event.preventDefault();});
       mapWindow.loadURL('https://d4guides.gg/en/world-map').catch(()=>{ if(mapWindow && !mapWindow.isDestroyed())mapWindow.loadURL('data:text/plain;charset=utf-8,Mapa indispon%C3%ADvel. Verifique a conex%C3%A3o e reabra o mapa.'); });
@@ -66,9 +83,7 @@ else {
     ipcMain.on('check-update',()=>checkNow());
     ipcMain.on('url',(_,url)=>{try { const u=new URL(url); if(u.protocol==='https:' && ['maxroll.gg','d4guides.gg'].includes(u.hostname)) shell.openExternal(u.href); }catch{} });
     ipcMain.on('restart',()=>{if(readyUpdate) autoUpdater.quitAndInstall();});
-    main=create(false); overlay=create(true);
-    main.once('ready-to-show',()=>main.show());
-    main.on('closed',()=>app.quit());
+    overlay=create(true); openMain();
     overlay.setAlwaysOnTop(true,'screen-saver');
     let currentKeys=[], hasShortcuts=false;
     function register(keys) {

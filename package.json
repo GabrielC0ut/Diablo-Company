@@ -32,7 +32,8 @@
       "assets/**",
       "src/**",
       "index.html",
-      "package.json"
+      "package.json",
+      "overlay.html"
     ]
   },
   "dependencies": {

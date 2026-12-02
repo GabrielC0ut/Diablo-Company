@@ -50,6 +50,9 @@ new MutationObserver(list => {
 }).observe(document.documentElement, { childList: true, subtree: true });
 
 const UI_EN = {
+"Desempenho": "Performance",
+"Aceleração de vídeo (GPU)": "Hardware acceleration (GPU)",
+"Desligue se o jogo perder FPS com o app aberto. Vale depois de reiniciar o app. No modo overlay, a janela principal é descarregada para liberar memória.": "Turn off if the game loses FPS while the app is open. Applies after restarting the app. In overlay mode the main window is unloaded to free memory.",
 "Atualizações": "Updates",
 "Versão instalada:": "Installed version:",
 "prévia no navegador": "browser preview",

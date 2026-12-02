@@ -101,13 +101,17 @@ function details(ctx){
   '<div class="dlinks">'+button('compact',ico('overlay')+'Abrir overlay compacto','dlink')+button('url',ico('link')+'Guia no Maxroll','dlink',build.guide)+'</div></aside>';
 }
 let appVersion='';
+function perfCard(){
+ const on=data.gpu!==false;
+ return '<section class="card updates"><h3>Desempenho</h3><label class="filter"><input id="gpu" type="checkbox" '+(on?'checked':'')+'> Aceleração de vídeo (GPU)</label><p class="muted">Desligue se o jogo perder FPS com o app aberto. Vale depois de reiniciar o app. No modo overlay, a janela principal é descarregada para liberar memória.</p></section>';
+}
 function updatesCard(){
  const ready=status==='Reiniciar para atualizar';
  return '<section class="card updates"><h3>Atualizações</h3><p>Versão instalada: <b>'+esc(appVersion||'prévia no navegador')+'</b></p><p class="muted">O app procura atualizações ao abrir e a cada 6 horas. A atualização baixada é instalada ao reiniciar ou ao fechar o app.</p><p class="upstatus">'+esc(status||'Atualizações disponíveis na edição instalada.')+'</p>'+
   (ready?button('update','Reiniciar e instalar agora','action primary'):button('checkupdate','Verificar atualizações agora','action'))+'</section>';
 }
 function settings(){
- return '<h2 class="pagetitle">Configurações</h2><form class="card" id="prefs"><p>Idioma / Language</p><select id="lang" name="lang"><option value="pt"'+(LANG==='pt'?' selected':'')+'>Português (Brasil)</option><option value="en"'+(LANG==='en'?' selected':'')+'>English</option></select><p>Atalho da visão geral</p><input required name="overview" value="'+esc(data.keys?.[0]||'Ctrl+D')+'"><p>Atalho de interação</p><input required name="interactive" value="'+esc(data.keys?.[1]||'Ctrl+Shift+F10')+'"><p>Opacidade do overlay</p><input name="opacity" type="range" min="45" max="100" value="'+(data.opacity||95)+'"><p><button class="action primary">Salvar preferências</button></p></form>'+updatesCard();
+ return '<h2 class="pagetitle">Configurações</h2><form class="card" id="prefs"><p>Idioma / Language</p><select id="lang" name="lang"><option value="pt"'+(LANG==='pt'?' selected':'')+'>Português (Brasil)</option><option value="en"'+(LANG==='en'?' selected':'')+'>English</option></select><p>Atalho da visão geral</p><input required name="overview" value="'+esc(data.keys?.[0]||'Ctrl+D')+'"><p>Atalho de interação</p><input required name="interactive" value="'+esc(data.keys?.[1]||'Ctrl+Shift+F10')+'"><p>Opacidade do overlay</p><input name="opacity" type="range" min="45" max="100" value="'+(data.opacity||95)+'"><p><button class="action primary">Salvar preferências</button></p></form>'+perfCard()+updatesCard();
 }
 function show(){
  const ctx=context(),{build,progress,items,done,target}=ctx;
@@ -169,6 +173,7 @@ root.onchange=e=>{
  if(e.target.id==='profile'){data.profile=e.target.value;selected='';save();}
  else if(e.target.id==='variant'){data.variant=e.target.value;selected='';save();}
  else if(e.target.id==='pending')pendingOnly=e.target.checked;
+ else if(e.target.id==='gpu'){data.gpu=e.target.checked;save();}
  else if(e.target.id==='lang'){data.lang=e.target.value;setLang(data.lang);save();}
  else return;
  show();
