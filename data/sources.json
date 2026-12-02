@@ -1,0 +1,459 @@
+{
+ "uniques": {
+  "Fer of Practiced Technique": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Phoba of Practiced Technique": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Linta of the Crucible": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Berú of the Crucible": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Mlor of Practiced Technique": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Tuskhelm of Joritz the Mighty": {
+   "rarity": "mythic",
+   "maxroll": [
+    {
+     "section": "BARTUC",
+     "group": "Barbarian"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Bartuc",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/tuskhelm-of-joritz-the-mighty"
+   },
+   "talisman": false
+  },
+  "Gohr's Devastating Grips": {
+   "rarity": "mythic",
+   "maxroll": [
+    {
+     "section": "GRIGOIRE, THE GALVANIC SAINT",
+     "group": "Barbarian"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Grigoire",
+    "map": "Hall of the Penitent",
+    "url": "https://d4guides.gg/en/database/items/gohrs-devastating-grips"
+   },
+   "talisman": false
+  },
+  "Tibault's Will": {
+   "rarity": "mythic",
+   "maxroll": [
+    {
+     "section": "NON-BOSS UNIQUES",
+     "group": ""
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "General Unique Pool",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/tibaults-will"
+   },
+   "talisman": false
+  },
+  "Ramaladni's Magnum Opus": {
+   "rarity": "mythic",
+   "maxroll": [
+    {
+     "section": "THE BUTCHER",
+     "group": "Barbarian"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Butcher",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/ramaladnis-magnum-opus"
+   },
+   "talisman": false
+  },
+  "Mlor of Sescheron's Fury": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Phoba of the Crucible": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Berú of Sescheron's Fury": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Linta of Sescheron's Fury": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Fer of the Crucible": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Fists of Fate": {
+   "rarity": "unique",
+   "maxroll": [
+    {
+     "section": "NON-BOSS UNIQUES",
+     "group": ""
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "General Unique Pool",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/fists-of-fate"
+   },
+   "talisman": true
+  },
+  "The Grandfather": {
+   "rarity": "mythic",
+   "maxroll": [
+    {
+     "section": "LORD ZIR",
+     "group": "Multiple Classes"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/the-grandfather"
+   },
+   "talisman": false
+  },
+  "Seal of the Diamond Mind": {
+   "rarity": "mythic",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Hellfire Torch": {
+   "rarity": "mythic",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Stone of Jordan": {
+   "rarity": "mythic",
+   "maxroll": [
+    {
+     "section": "NEW SEASON 15 UNIQUES",
+     "group": "Rare items (~5% drop rate)"
+    }
+   ],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Mlor of Slaughter": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Phoba of Slaughter": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Fer of Slaughter": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Berú of the Nameless": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Fer of the Nameless": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Cowl of Malefic Torment": {
+   "rarity": "mythic",
+   "maxroll": [
+    {
+     "section": "URIVAR",
+     "group": "Warlock"
+    }
+   ],
+   "where": {},
+   "d4g": null,
+   "talisman": false
+  },
+  "Paingorger's Gauntlets": {
+   "rarity": "mythic",
+   "maxroll": [
+    {
+     "section": "GRIGOIRE, THE GALVANIC SAINT",
+     "group": "Multiple Classes"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Astaroth",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/paingorgers-gauntlets"
+   },
+   "talisman": false
+  },
+  "The Hemat Stone": {
+   "rarity": "mythic",
+   "maxroll": [
+    {
+     "section": "BARTUC",
+     "group": "Warlock"
+    }
+   ],
+   "where": {},
+   "d4g": null,
+   "talisman": false
+  },
+  "Mlor of the Nameless": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Fer of Harash's Shadow": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Linta of Harash's Shadow": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Linta of the Nameless": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Berú of Harash's Shadow": {
+   "rarity": "set",
+   "maxroll": [],
+   "where": {},
+   "d4g": null,
+   "talisman": true
+  },
+  "Morlu Fleshward": {
+   "rarity": "mythic",
+   "maxroll": [
+    {
+     "section": "DURIEL, KING OF MAGGOTS",
+     "group": "Warlock"
+    }
+   ],
+   "where": {},
+   "d4g": null,
+   "talisman": false
+  }
+ },
+ "aspects": {
+  "Anger Management": {
+   "how": "Salvage a Legendary item with Aspect of Anger Management to unlock Salvage a Legendary item with Aspect of Anger Management",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/anger-management"
+  },
+  "Heavenly Strength": {
+   "how": "Salvage a Legendary item with Aspect of Heavenly Strength to unlock Salvage a Legendary item with Aspect of Heavenly Strength",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/heavenly-strength"
+  },
+  "Crushing": {
+   "how": "Salvage a Legendary item with Crushing Aspect to unlock Salvage a Legendary item with Crushing Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/crushing"
+  },
+  "Might": {
+   "how": "Unlocked by completing Dark Ravine in Dry Steppes OR salvaging a Legendary item with Aspect of Might Salvage a Legendary item with Aspect of Might",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/might"
+  },
+  "Steadfast Berserker's": {
+   "how": "Salvage a Legendary item with Steadfast Berserker's Aspect to unlock Salvage a Legendary item with Steadfast Berserker's Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/steadfast-berserkers"
+  },
+  "Channeling": {
+   "how": "Salvage a Legendary item with Aspect of Channeling to unlock Salvage a Legendary item with Aspect of Channeling",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/channeling"
+  },
+  "Bold Chieftain's": {
+   "how": "Salvage a Legendary item with Bold Chieftain's Aspect to unlock Salvage a Legendary item with Bold Chieftain's Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/bold-chieftains"
+  },
+  "Berserk Fury": {
+   "how": "Salvage a Legendary item with Aspect of Berserk Fury to unlock Salvage a Legendary item with Aspect of Berserk Fury",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/berserk-fury"
+  },
+  "Vocalized Empowerment": {
+   "how": "Unlocked by completing Sirocco Caverns in Kehjistan OR salvaging a Legendary item with Aspect of Vocalized Empowerment Salvage a Legendary item with Aspect of Vocalized Empowerment",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/vocalized-empowerment"
+  },
+  "Heavy Hitting": {
+   "how": "Salvage a Legendary item with Heavy Hitting Aspect to unlock Salvage a Legendary item with Heavy Hitting Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/heavy-hitting"
+  },
+  "Edgemaster's": {
+   "how": "Unlocked by completing Oldstones in Scosglen OR salvaging a Legendary item with Edgemaster's Aspect Salvage a Legendary item with Edgemaster's Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/edgemasters"
+  },
+  "Elemental Fate": {
+   "how": "Salvage a Legendary item with Aspect of Elemental Fate to unlock Salvage a Legendary item with Aspect of Elemental Fate",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/elemental-fate"
+  },
+  "Walloping": {
+   "how": "Salvage a Legendary item with Aspect of Walloping to unlock Salvage a Legendary item with Aspect of Walloping",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/walloping"
+  },
+  "Order Clash": null,
+  "Battle-Mad": {
+   "how": "Salvage a Legendary item with Battle-Mad Aspect to unlock Salvage a Legendary item with Battle-Mad Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/battle-mad"
+  },
+  "Deeper Shadows": {
+   "how": "Salvage a Legendary item with Aspect of Deeper Shadows to unlock Salvage a Legendary item with Aspect of Deeper Shadows",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/deeper-shadows"
+  },
+  "Nefarious": {
+   "how": "Salvage a Legendary item with Nefarious Aspect to unlock Salvage a Legendary item with Nefarious Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/nefarious"
+  },
+  "Tidal": {
+   "how": "Salvage a Legendary item with Tidal Aspect to unlock Salvage a Legendary item with Tidal Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/tidal"
+  },
+  "Fathomless Dark": {
+   "how": "Salvage a Legendary item with Aspect of Fathomless Dark to unlock Salvage a Legendary item with Aspect of Fathomless Dark",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/fathomless-dark"
+  },
+  "Calamity": {
+   "how": "Salvage a Legendary item with Aspect of Calamity to unlock Salvage a Legendary item with Aspect of Calamity",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/calamity"
+  },
+  "Moonrise": {
+   "how": "Salvage a Legendary item with Aspect of the Moonrise to unlock Salvage a Legendary item with Aspect of the Moonrise",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/moonrise"
+  },
+  "Overwhelming": {
+   "how": "Salvage a Legendary item with Overwhelming Aspect to unlock Salvage a Legendary item with Overwhelming Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/overwhelming"
+  },
+  "Empyrian Serpent": null,
+  "Bane-Link": {
+   "how": "Salvage a Legendary item with Bane-Link Aspect to unlock Salvage a Legendary item with Bane-Link Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/bane-link"
+  }
+ },
+ "updated": "2026-12-02",
+ "sources": [
+  "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
+  "https://d4guides.gg/en/database/"
+ ]
+}

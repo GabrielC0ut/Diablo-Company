@@ -76,8 +76,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/552726845.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/deeper-shadows",
               "slot": "Elmo",
               "base": "Elmo Lendário",
               "name": "Sombras Intensas",
@@ -201,7 +201,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Elmo",
@@ -264,7 +265,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -274,8 +276,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/1818972181.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/nefarious",
               "slot": "Peitoral",
               "base": "Peitoral Lendário",
               "name": "Nefasta",
@@ -399,7 +401,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Peitoral",
@@ -462,7 +465,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -472,8 +476,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/3012687365.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/crushing",
               "slot": "Luvas",
               "base": "Luvas Lendário",
               "name": "Esmagadoras",
@@ -549,7 +553,8 @@
                     "sockets": [],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Luvas",
@@ -588,7 +593,8 @@
                     "sockets": [],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -598,8 +604,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/3876655668.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/heavenly-strength",
               "slot": "Calças",
               "base": "Calças Lendário",
               "name": "Força do Paraíso",
@@ -709,7 +715,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Calças",
@@ -765,7 +772,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -775,8 +783,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/1935595973.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/tidal",
               "slot": "Botas",
               "base": "Botas Lendário",
               "name": "Maré",
@@ -852,7 +860,8 @@
                     "sockets": [],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Botas",
@@ -891,7 +900,8 @@
                     "sockets": [],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -901,8 +911,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/3125733805.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/fathomless-dark",
               "slot": "Amuleto",
               "base": "Amuleto Lendário",
               "name": "Escuridão Imensurável",
@@ -996,7 +1006,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Amuleto",
@@ -1044,7 +1055,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -1054,8 +1066,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/1903997053.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/calamity",
               "slot": "Anel 1",
               "base": "Anel Lendário",
               "name": "Calamidade",
@@ -1149,7 +1161,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Anel 1",
@@ -1197,7 +1210,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -1207,8 +1221,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/1903997053.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/moonrise",
               "slot": "Anel 2",
               "base": "Anel Lendário",
               "name": "Nascer da Lua",
@@ -1302,7 +1316,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Anel 2",
@@ -1350,7 +1365,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -1360,8 +1376,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/1644840208.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/overwhelming",
               "slot": "Arma de duas mãos",
               "base": "Machado de Duas Mãos Lendário",
               "name": "Avassalador",
@@ -1471,7 +1487,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Arma de duas mãos",
@@ -1527,7 +1544,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -2074,7 +2092,7 @@
               "rarity": "common",
               "group": "Runas",
               "image": "assets/maxroll/3128664776.webp",
-              "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Runa",
               "base": "Runa",
               "name": "Moni",
@@ -2096,7 +2114,6 @@
                   "slot": "Rune",
                   "base": "Rune",
                   "name": "Moni",
-                  "origin": "Socketed in: Helm",
                   "tip": {
                     "name": "Moni",
                     "type": "Rune of Ritual",
@@ -2114,7 +2131,6 @@
                   "slot": "Runa",
                   "base": "Runa",
                   "name": "Moni",
-                  "origin": "Engastada em: Elmo",
                   "tip": {
                     "name": "Moni",
                     "type": "Runa de Ritual",
@@ -2136,7 +2152,7 @@
               "rarity": "common",
               "group": "Runas",
               "image": "assets/maxroll/2231096072.webp",
-              "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Runa",
               "base": "Runa",
               "name": "Gar",
@@ -2158,7 +2174,6 @@
                   "slot": "Rune",
                   "base": "Rune",
                   "name": "Gar",
-                  "origin": "Socketed in: Helm",
                   "tip": {
                     "name": "Gar",
                     "type": "Rune of Invocation",
@@ -2176,7 +2191,6 @@
                   "slot": "Runa",
                   "base": "Runa",
                   "name": "Gar",
-                  "origin": "Engastada em: Elmo",
                   "tip": {
                     "name": "Gar",
                     "type": "Runa de Invocação",
@@ -2198,7 +2212,7 @@
               "rarity": "common",
               "group": "Runas",
               "image": "assets/maxroll/3128664768.webp",
-              "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Runa",
               "base": "Runa",
               "name": "Cir",
@@ -2220,7 +2234,6 @@
                   "slot": "Rune",
                   "base": "Rune",
                   "name": "Cir",
-                  "origin": "Socketed in: Chest",
                   "tip": {
                     "name": "Cir",
                     "type": "Rune of Ritual",
@@ -2238,7 +2251,6 @@
                   "slot": "Runa",
                   "base": "Runa",
                   "name": "Cir",
-                  "origin": "Engastada em: Peitoral",
                   "tip": {
                     "name": "Cir",
                     "type": "Runa de Ritual",
@@ -2260,7 +2272,7 @@
               "rarity": "common",
               "group": "Runas",
               "image": "assets/maxroll/2231096143.webp",
-              "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Runa",
               "base": "Runa",
               "name": "Qua",
@@ -2282,7 +2294,6 @@
                   "slot": "Rune",
                   "base": "Rune",
                   "name": "Qua",
-                  "origin": "Socketed in: Chest",
                   "tip": {
                     "name": "Qua",
                     "type": "Rune of Invocation",
@@ -2300,7 +2311,6 @@
                   "slot": "Runa",
                   "base": "Runa",
                   "name": "Qua",
-                  "origin": "Engastada em: Peitoral",
                   "tip": {
                     "name": "Qua",
                     "type": "Runa de Invocação",
@@ -3202,8 +3212,8 @@
               "rarity": "unique",
               "group": "Equipamentos",
               "image": "assets/maxroll/243620973.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Chefe de covil: Urivar. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Elmo",
               "base": "Elmo Único",
               "name": "Capota de Suplício Maléfico",
@@ -3327,7 +3337,8 @@
                     ],
                     "set": null,
                     "flavor": "\"The doomed do not fall at once. They linger, falter in purpose, and then unravel. Breath shortens. Will erodes. Fortune abandons them. When death finally comes, 'tis merely overdue.\" -Warlord Bartuc"
-                  }
+                  },
+                  "origin": "Lair boss: Urivar. Mythic version: any drop of this Unique can roll Mythic (max stats and power), or use the \"Upgrade to Mythic\" Horadric Cube recipe."
                 },
                 "pt": {
                   "slot": "Elmo",
@@ -3390,7 +3401,8 @@
                     ],
                     "set": null,
                     "flavor": "\"Os condenados não caem de uma vez. Eles perduram, hesitam em propósito e então se desfazem. A respiração encurta. A vontade se corrói. A sorte os abandona. Quando a morte finalmente chega, está apenas atrasada.\" -Senhor da Guerra Bartuc"
-                  }
+                  },
+                  "origin": "Chefe de covil: Urivar. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico."
                 }
               }
             },
@@ -3400,8 +3412,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/1818972181.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/nefarious",
               "slot": "Peitoral",
               "base": "Peitoral Lendário",
               "name": "Nefasta",
@@ -3525,7 +3537,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Peitoral",
@@ -3588,7 +3601,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -3598,8 +3612,8 @@
               "rarity": "unique",
               "group": "Equipamentos",
               "image": "assets/maxroll/595318239.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Chefe de covil: Grigoire, The Galvanic Saint. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
+              "source": "https://d4guides.gg/en/database/items/paingorgers-gauntlets",
               "slot": "Luvas",
               "base": "Luvas Único",
               "name": "Manoplas do Devorador de Medo",
@@ -3675,7 +3689,8 @@
                     "sockets": [],
                     "set": null,
                     "flavor": "Crafted from fragments of Duriel's carapace, wearing these gloves, or being struck by them, causes an agonizing sensation akin to pushing one's hands through a thousand shards of glass."
-                  }
+                  },
+                  "origin": "Lair boss: Grigoire, The Galvanic Saint. Mythic version: any drop of this Unique can roll Mythic (max stats and power), or use the \"Upgrade to Mythic\" Horadric Cube recipe."
                 },
                 "pt": {
                   "slot": "Luvas",
@@ -3714,7 +3729,8 @@
                     "sockets": [],
                     "set": null,
                     "flavor": "Criadas a partir dos fragmentos da carapaça de Duriel. Usar estas luvas ou ser vítima delas provoca uma sensação agoniante equivalente a cortar as mãos em mil cacos de vidro."
-                  }
+                  },
+                  "origin": "Chefe de covil: Grigoire, The Galvanic Saint. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico."
                 }
               }
             },
@@ -3724,8 +3740,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/3876655668.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/heavenly-strength",
               "slot": "Calças",
               "base": "Calças Lendário",
               "name": "Força do Paraíso",
@@ -3835,7 +3851,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Calças",
@@ -3891,7 +3908,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -3901,8 +3919,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/1935595973.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/tidal",
               "slot": "Botas",
               "base": "Botas Lendário",
               "name": "Maré",
@@ -3978,7 +3996,8 @@
                     "sockets": [],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Botas",
@@ -4017,7 +4036,8 @@
                     "sockets": [],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -4027,8 +4047,8 @@
               "rarity": "unique",
               "group": "Equipamentos",
               "image": "assets/maxroll/1817871736.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Chefe de covil: Bartuc. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Amuleto",
               "base": "Amuleto Único",
               "name": "Pedra Hemática",
@@ -4122,7 +4142,8 @@
                     ],
                     "set": null,
                     "flavor": "The warlock stared into the blood-stone until his eyes were scorched with dread knowledge. He felt an infernal current awaken in his veins—a plague of visions, malice, and command over the occult."
-                  }
+                  },
+                  "origin": "Lair boss: Bartuc. Mythic version: any drop of this Unique can roll Mythic (max stats and power), or use the \"Upgrade to Mythic\" Horadric Cube recipe."
                 },
                 "pt": {
                   "slot": "Amuleto",
@@ -4170,7 +4191,8 @@
                     ],
                     "set": null,
                     "flavor": "O bruxo encarou a pedra de sangue até seus olhos serem abrasados por um conhecimento terrível. Ele sentiu uma corrente infernal despertar em suas veias: uma praga de visões, malícia e comando sobre o oculto."
-                  }
+                  },
+                  "origin": "Chefe de covil: Bartuc. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico."
                 }
               }
             },
@@ -4180,8 +4202,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/1903997053.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/calamity",
               "slot": "Anel 1",
               "base": "Anel Lendário",
               "name": "Calamidade",
@@ -4283,7 +4305,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Anel 1",
@@ -4335,7 +4358,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -4345,8 +4369,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/1903997053.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/moonrise",
               "slot": "Anel 2",
               "base": "Anel Lendário",
               "name": "Nascer da Lua",
@@ -4448,7 +4472,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Anel 2",
@@ -4500,7 +4525,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -4510,8 +4536,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/1644840208.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/overwhelming",
               "slot": "Arma de duas mãos",
               "base": "Machado de Duas Mãos Lendário",
               "name": "Avassalador",
@@ -4621,7 +4647,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Arma de duas mãos",
@@ -4677,7 +4704,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -5545,7 +5573,7 @@
               "rarity": "rare",
               "group": "Runas",
               "image": "assets/maxroll/3128664807.webp",
-              "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Runa",
               "base": "Runa",
               "name": "Igni",
@@ -5567,7 +5595,6 @@
                   "slot": "Rune",
                   "base": "Rune",
                   "name": "Igni",
-                  "origin": "Socketed in: Helm",
                   "tip": {
                     "name": "Igni",
                     "type": "Rune of Ritual",
@@ -5585,7 +5612,6 @@
                   "slot": "Runa",
                   "base": "Runa",
                   "name": "Igni",
-                  "origin": "Engastada em: Elmo",
                   "tip": {
                     "name": "Igni",
                     "type": "Runa de Ritual",
@@ -5607,7 +5633,7 @@
               "rarity": "rare",
               "group": "Runas",
               "image": "assets/maxroll/2231096139.webp",
-              "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Runa",
               "base": "Runa",
               "name": "Ohm",
@@ -5629,7 +5655,6 @@
                   "slot": "Rune",
                   "base": "Rune",
                   "name": "Ohm",
-                  "origin": "Socketed in: Helm",
                   "tip": {
                     "name": "Ohm",
                     "type": "Rune of Invocation",
@@ -5647,7 +5672,6 @@
                   "slot": "Runa",
                   "base": "Runa",
                   "name": "Ohm",
-                  "origin": "Engastada em: Elmo",
                   "tip": {
                     "name": "Ohm",
                     "type": "Runa de Invocação",
@@ -5669,7 +5693,7 @@
               "rarity": "common",
               "group": "Runas",
               "image": "assets/maxroll/3128664768.webp",
-              "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Runa",
               "base": "Runa",
               "name": "Cir",
@@ -5691,7 +5715,6 @@
                   "slot": "Rune",
                   "base": "Rune",
                   "name": "Cir",
-                  "origin": "Socketed in: Chest",
                   "tip": {
                     "name": "Cir",
                     "type": "Rune of Ritual",
@@ -5709,7 +5732,6 @@
                   "slot": "Runa",
                   "base": "Runa",
                   "name": "Cir",
-                  "origin": "Engastada em: Peitoral",
                   "tip": {
                     "name": "Cir",
                     "type": "Runa de Ritual",
@@ -5731,7 +5753,7 @@
               "rarity": "common",
               "group": "Runas",
               "image": "assets/maxroll/2231096072.webp",
-              "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Runa",
               "base": "Runa",
               "name": "Gar",
@@ -5753,7 +5775,6 @@
                   "slot": "Rune",
                   "base": "Rune",
                   "name": "Gar",
-                  "origin": "Socketed in: Chest",
                   "tip": {
                     "name": "Gar",
                     "type": "Rune of Invocation",
@@ -5771,7 +5792,6 @@
                   "slot": "Runa",
                   "base": "Runa",
                   "name": "Gar",
-                  "origin": "Engastada em: Peitoral",
                   "tip": {
                     "name": "Gar",
                     "type": "Runa de Invocação",
@@ -6681,8 +6701,8 @@
               "rarity": "mythic",
               "group": "Equipamentos",
               "image": "assets/maxroll/243620973.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Chefe de covil: Urivar. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Elmo",
               "base": "Elmo Único Mítico",
               "name": "Capota de Suplício Maléfico",
@@ -6808,7 +6828,8 @@
                     ],
                     "set": null,
                     "flavor": "\"The doomed do not fall at once. They linger, falter in purpose, and then unravel. Breath shortens. Will erodes. Fortune abandons them. When death finally comes, 'tis merely overdue.\" -Warlord Bartuc"
-                  }
+                  },
+                  "origin": "Lair boss: Urivar. Mythic version: any drop of this Unique can roll Mythic (max stats and power), or use the \"Upgrade to Mythic\" Horadric Cube recipe."
                 },
                 "pt": {
                   "slot": "Elmo",
@@ -6872,7 +6893,8 @@
                     ],
                     "set": null,
                     "flavor": "\"Os condenados não caem de uma vez. Eles perduram, hesitam em propósito e então se desfazem. A respiração encurta. A vontade se corrói. A sorte os abandona. Quando a morte finalmente chega, está apenas atrasada.\" -Senhor da Guerra Bartuc"
-                  }
+                  },
+                  "origin": "Chefe de covil: Urivar. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico."
                 }
               }
             },
@@ -6882,8 +6904,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/1818972181.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/nefarious",
               "slot": "Peitoral",
               "base": "Peitoral Lendário",
               "name": "Nefasta",
@@ -7017,7 +7039,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Peitoral",
@@ -7085,7 +7108,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -7095,8 +7119,8 @@
               "rarity": "mythic",
               "group": "Equipamentos",
               "image": "assets/maxroll/595318239.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Chefe de covil: Grigoire, The Galvanic Saint. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
+              "source": "https://d4guides.gg/en/database/items/paingorgers-gauntlets",
               "slot": "Luvas",
               "base": "Luvas Único Mítico",
               "name": "Manoplas do Devorador de Medo",
@@ -7174,7 +7198,8 @@
                     "sockets": [],
                     "set": null,
                     "flavor": "Crafted from fragments of Duriel's carapace, wearing these gloves, or being struck by them, causes an agonizing sensation akin to pushing one's hands through a thousand shards of glass."
-                  }
+                  },
+                  "origin": "Lair boss: Grigoire, The Galvanic Saint. Mythic version: any drop of this Unique can roll Mythic (max stats and power), or use the \"Upgrade to Mythic\" Horadric Cube recipe."
                 },
                 "pt": {
                   "slot": "Luvas",
@@ -7214,7 +7239,8 @@
                     "sockets": [],
                     "set": null,
                     "flavor": "Criadas a partir dos fragmentos da carapaça de Duriel. Usar estas luvas ou ser vítima delas provoca uma sensação agoniante equivalente a cortar as mãos em mil cacos de vidro."
-                  }
+                  },
+                  "origin": "Chefe de covil: Grigoire, The Galvanic Saint. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico."
                 }
               }
             },
@@ -7224,8 +7250,8 @@
               "rarity": "mythic",
               "group": "Equipamentos",
               "image": "assets/maxroll/3876655668.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Chefe de covil: Duriel, King of Maggots. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Calças",
               "base": "Calças Único Mítico",
               "name": "Protetor de Carne Morlu",
@@ -7337,7 +7363,8 @@
                     ],
                     "set": null,
                     "flavor": "\"The morlu are incredibly resilient. Stories from the Sin War describe them fighting despite heavy wounds.\" -Book of Adria"
-                  }
+                  },
+                  "origin": "Lair boss: Duriel, King of Maggots. Mythic version: any drop of this Unique can roll Mythic (max stats and power), or use the \"Upgrade to Mythic\" Horadric Cube recipe."
                 },
                 "pt": {
                   "slot": "Calças",
@@ -7394,7 +7421,8 @@
                     ],
                     "set": null,
                     "flavor": "\"Os morlu são incrivelmente resilientes. 'Histórias da Guerra do Pecado' os descrevem lutando apesar de ferimentos graves.\" -Livro de Adria"
-                  }
+                  },
+                  "origin": "Chefe de covil: Duriel, King of Maggots. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico."
                 }
               }
             },
@@ -7404,8 +7432,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/1935595973.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/bane-link",
               "slot": "Botas",
               "base": "Botas Lendário",
               "name": "Vínculo Maldito",
@@ -7491,7 +7519,8 @@
                     "sockets": [],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Botas",
@@ -7535,7 +7564,8 @@
                     "sockets": [],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -7545,8 +7575,8 @@
               "rarity": "mythic",
               "group": "Equipamentos",
               "image": "assets/maxroll/1817871736.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Chefe de covil: Bartuc. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Amuleto",
               "base": "Amuleto Único Mítico",
               "name": "Pedra Hemática",
@@ -7650,7 +7680,8 @@
                     ],
                     "set": null,
                     "flavor": "The warlock stared into the blood-stone until his eyes were scorched with dread knowledge. He felt an infernal current awaken in his veins—a plague of visions, malice, and command over the occult."
-                  }
+                  },
+                  "origin": "Lair boss: Bartuc. Mythic version: any drop of this Unique can roll Mythic (max stats and power), or use the \"Upgrade to Mythic\" Horadric Cube recipe."
                 },
                 "pt": {
                   "slot": "Amuleto",
@@ -7703,7 +7734,8 @@
                     ],
                     "set": null,
                     "flavor": "O bruxo encarou a pedra de sangue até seus olhos serem abrasados por um conhecimento terrível. Ele sentiu uma corrente infernal despertar em suas veias: uma praga de visões, malícia e comando sobre o oculto."
-                  }
+                  },
+                  "origin": "Chefe de covil: Bartuc. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico."
                 }
               }
             },
@@ -7713,8 +7745,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/1903997053.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/calamity",
               "slot": "Anel 1",
               "base": "Anel Lendário",
               "name": "Calamidade",
@@ -7818,7 +7850,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Anel 1",
@@ -7871,7 +7904,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -7881,8 +7915,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/1903997053.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/moonrise",
               "slot": "Anel 2",
               "base": "Anel Lendário",
               "name": "Nascer da Lua",
@@ -7986,7 +8020,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Anel 2",
@@ -8039,7 +8074,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -8049,8 +8085,8 @@
               "rarity": "legendary",
               "group": "Equipamentos",
               "image": "assets/maxroll/1644840208.webp",
-              "origin": "",
-              "source": "",
+              "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
+              "source": "https://d4guides.gg/en/database/aspects/overwhelming",
               "slot": "Arma de duas mãos",
               "base": "Machado de Duas Mãos Lendário",
               "name": "Avassalador",
@@ -8170,7 +8206,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Salvage a Legendary item with this aspect to unlock it in the Codex of Power (salvaging a higher roll upgrades it)."
                 },
                 "pt": {
                   "slot": "Arma de duas mãos",
@@ -8231,7 +8268,8 @@
                     ],
                     "set": null,
                     "flavor": ""
-                  }
+                  },
+                  "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto)."
                 }
               }
             },
@@ -9099,7 +9137,7 @@
               "rarity": "rare",
               "group": "Runas",
               "image": "assets/maxroll/3128664807.webp",
-              "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Runa",
               "base": "Runa",
               "name": "Igni",
@@ -9121,7 +9159,6 @@
                   "slot": "Rune",
                   "base": "Rune",
                   "name": "Igni",
-                  "origin": "Socketed in: Helm",
                   "tip": {
                     "name": "Igni",
                     "type": "Rune of Ritual",
@@ -9139,7 +9176,6 @@
                   "slot": "Runa",
                   "base": "Runa",
                   "name": "Igni",
-                  "origin": "Engastada em: Elmo",
                   "tip": {
                     "name": "Igni",
                     "type": "Runa de Ritual",
@@ -9161,7 +9197,7 @@
               "rarity": "rare",
               "group": "Runas",
               "image": "assets/maxroll/2231096139.webp",
-              "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Runa",
               "base": "Runa",
               "name": "Ohm",
@@ -9183,7 +9219,6 @@
                   "slot": "Rune",
                   "base": "Rune",
                   "name": "Ohm",
-                  "origin": "Socketed in: Helm",
                   "tip": {
                     "name": "Ohm",
                     "type": "Rune of Invocation",
@@ -9201,7 +9236,6 @@
                   "slot": "Runa",
                   "base": "Runa",
                   "name": "Ohm",
-                  "origin": "Engastada em: Elmo",
                   "tip": {
                     "name": "Ohm",
                     "type": "Runa de Invocação",
@@ -9223,7 +9257,7 @@
               "rarity": "common",
               "group": "Runas",
               "image": "assets/maxroll/3128664768.webp",
-              "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Runa",
               "base": "Runa",
               "name": "Cir",
@@ -9245,7 +9279,6 @@
                   "slot": "Rune",
                   "base": "Rune",
                   "name": "Cir",
-                  "origin": "Socketed in: Chest",
                   "tip": {
                     "name": "Cir",
                     "type": "Rune of Ritual",
@@ -9263,7 +9296,6 @@
                   "slot": "Runa",
                   "base": "Runa",
                   "name": "Cir",
-                  "origin": "Engastada em: Peitoral",
                   "tip": {
                     "name": "Cir",
                     "type": "Runa de Ritual",
@@ -9285,7 +9317,7 @@
               "rarity": "common",
               "group": "Runas",
               "image": "assets/maxroll/2231096072.webp",
-              "source": "https://maxroll.gg/d4/build-guides/doom-warlock-guide",
+              "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Runa",
               "base": "Runa",
               "name": "Gar",
@@ -9307,7 +9339,6 @@
                   "slot": "Rune",
                   "base": "Rune",
                   "name": "Gar",
-                  "origin": "Socketed in: Chest",
                   "tip": {
                     "name": "Gar",
                     "type": "Rune of Invocation",
@@ -9325,7 +9356,6 @@
                   "slot": "Runa",
                   "base": "Runa",
                   "name": "Gar",
-                  "origin": "Engastada em: Peitoral",
                   "tip": {
                     "name": "Gar",
                     "type": "Runa de Invocação",

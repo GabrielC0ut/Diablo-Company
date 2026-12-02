@@ -342,6 +342,8 @@ async function importBuild(entry, D, T) {
     if (k >= 0) registry[k] = clean; else registry.push(clean);
   }
   fs.writeFileSync(REGISTRY, JSON.stringify(registry, null, 2) + '\n');
+  // Onde conseguir (chefes, aspectos): usa o cache data/sources.json e busca só o que for novo.
+  try { execFileSync(process.execPath, ['scripts/import-sources.cjs'], { stdio: 'inherit' }); } catch { console.warn('Origens não atualizadas.'); }
   if (newIcons.length) {
     try { execFileSync(process.platform === 'win32' ? 'python' : 'python3', ['scripts/trim-icons.py', ...newIcons], { stdio: 'ignore' }); }
     catch { console.warn('Python/Pillow ausente: ícones novos não foram recortados.'); }
