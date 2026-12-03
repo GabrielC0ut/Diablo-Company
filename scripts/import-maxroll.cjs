@@ -181,8 +181,12 @@ async function importBuild(entry, D, T) {
       const X = T[L], txt = X.items[it.id] || {}, typeName = clean(X.itemTypes[def.type]?.name || def.type || '');
       // Linha de tipo como no jogo: [Ancestral] [Horádrico] Raridade Tipo.
       const anc = it.upgrade > 0 || (def.type === 'HoradricSeal' && rarity !== 'magic' && rarity !== 'rare' && it.power >= 800);
-      const tags = L === 'pt' ? [it.horadric ? 'Horádrico' : '', anc ? 'Ancestral' : ''] : [anc ? 'Ancestral' : '', it.horadric ? 'Horadric' : ''];
-      const rlabel = [L === 'pt' ? '' : tags.filter(Boolean).join(' '), RARITY[L][rarity], L === 'pt' ? tags.filter(Boolean).join(' ') : ''].filter(Boolean).join(' ');
+      // Em português as palavras concordam com o tipo do item ("Botas Lendárias", "Espada Única Mítica").
+      const gq = genderOf(X.itemTypes[def.type]?.name), Q = X.uiStrings?.itemQuality || {};
+      const qw = k => clean(pickGender(Q[k] || '', gq));
+      const rword = L === 'pt' && Q.Legendary ? { common: qw('Normal'), magic: qw('Magic'), rare: qw('Rare'), legendary: qw('Legendary'), unique: qw('Unique'), set: qw('Set'), mythic: qw('Unique') + ' ' + qw('Mythic') }[rarity] : RARITY[L][rarity];
+      const tags = L === 'pt' ? [it.horadric ? (Q['Ullo Sar'] ? qw('Ullo Sar') : 'Horádrico') : '', anc ? qw('Ancestral') || 'Ancestral' : ''] : [anc ? 'Ancestral' : '', it.horadric ? 'Horadric' : ''];
+      const rlabel = [L === 'pt' ? '' : tags.filter(Boolean).join(' '), rword, L === 'pt' ? tags.filter(Boolean).join(' ') : ''].filter(Boolean).join(' ');
       // Aspectos dão nome ao item como prefixo ("Battle-Mad …") ou sufixo ("… of Anger Management").
       const g = genderOf(txt.name);
       const prefix = clean(pickGender(X.affixes[aspectKeys[0]]?.prefix, g));
@@ -220,9 +224,10 @@ async function importBuild(entry, D, T) {
       }
       i18n[L] = {
         slot: wslot ? wslot[L === 'pt' ? 0 : 1] : (L === 'pt' ? slotPt : slotEn),
-        base: L === 'pt' ? [typeName, RARITY[L][rarity]].join(' ') : [RARITY[L][rarity], typeName].join(' '),
+        base: L === 'pt' ? [typeName, rword].join(' ') : [rword, typeName].join(' '),
         name: unique ? base : sealName || (aspectLabel || base),
-        title: unique ? base : sealName || aspectName || base,
+        // Cartão como no Maxroll: nome do único, ou o nome curto do aspecto ("Heavenly Strength", "Battle-Mad").
+        title: unique ? base : sealName || aspectLabel || base, aspectName,
         tip: { name: unique ? base : sealName || (L === 'pt' ? [base, prefix, suffix] : [prefix, base, suffix]).filter(Boolean).join(' '),
           type: L === 'pt' ? typeName + ' ' + rlabel : rlabel + ' ' + typeName, power: it.power ? WORD[L].power(it.power) : '',
           affixes, sockets, set: setInfo(def, L), flavor: clean(txt.flavor) }

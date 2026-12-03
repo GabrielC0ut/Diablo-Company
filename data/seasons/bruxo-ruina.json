@@ -12,7 +12,7 @@
         "profile": "hr9ax07q",
         "updated": "2026-12-03 05:37:15",
         "season": "16",
-        "importedAt": "2026-12-03T12:24:10.302Z"
+        "importedAt": "2026-12-03T12:27:53.981Z"
       },
       "intro": [
         {
@@ -94,7 +94,8 @@
               "slot": "Elmo",
               "base": "Elmo Lendário",
               "name": "Sombras Intensas",
-              "title": "Aspecto das Sombras Intensas",
+              "title": "Sombras Intensas",
+              "aspectName": "Aspecto das Sombras Intensas",
               "tip": {
                 "name": "Capacete Rúnico das Sombras Intensas",
                 "type": "Elmo Lendário",
@@ -158,7 +159,8 @@
                   "slot": "Helm",
                   "base": "Legendary Helm",
                   "name": "Deeper Shadows",
-                  "title": "Aspect of Deeper Shadows",
+                  "title": "Deeper Shadows",
+                  "aspectName": "Aspect of Deeper Shadows",
                   "tip": {
                     "name": "Runic Skullcap of Deeper Shadows",
                     "type": "Legendary Helm",
@@ -223,7 +225,8 @@
                   "slot": "Elmo",
                   "base": "Elmo Lendário",
                   "name": "Sombras Intensas",
-                  "title": "Aspecto das Sombras Intensas",
+                  "title": "Sombras Intensas",
+                  "aspectName": "Aspecto das Sombras Intensas",
                   "tip": {
                     "name": "Capacete Rúnico das Sombras Intensas",
                     "type": "Elmo Lendário",
@@ -301,7 +304,8 @@
               "slot": "Peitoral",
               "base": "Peitoral Lendário",
               "name": "Nefasta",
-              "title": "Aspecto Nefasto",
+              "title": "Nefasta",
+              "aspectName": "Aspecto Nefasto",
               "tip": {
                 "name": "Malha Rúnica Nefasta",
                 "type": "Peitoral Lendário",
@@ -365,7 +369,8 @@
                   "slot": "Chest",
                   "base": "Legendary Chest Armor",
                   "name": "Nefarious",
-                  "title": "Nefarious Aspect",
+                  "title": "Nefarious",
+                  "aspectName": "Nefarious Aspect",
                   "tip": {
                     "name": "Nefarious Runic Mail",
                     "type": "Legendary Chest Armor",
@@ -430,7 +435,8 @@
                   "slot": "Peitoral",
                   "base": "Peitoral Lendário",
                   "name": "Nefasta",
-                  "title": "Aspecto Nefasto",
+                  "title": "Nefasta",
+                  "aspectName": "Aspecto Nefasto",
                   "tip": {
                     "name": "Malha Rúnica Nefasta",
                     "type": "Peitoral Lendário",
@@ -503,12 +509,13 @@
               "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
               "source": "https://d4guides.gg/en/database/aspects/crushing",
               "slot": "Luvas",
-              "base": "Luvas Lendário",
+              "base": "Luvas Lendárias",
               "name": "Esmagadoras",
-              "title": "Aspecto Esmagador",
+              "title": "Esmagadoras",
+              "aspectName": "Aspecto Esmagador",
               "tip": {
                 "name": "Luvas Rúnicas Esmagadoras",
-                "type": "Luvas Lendário",
+                "type": "Luvas Lendárias",
                 "power": "850 de Poder do Item",
                 "affixes": [
                   {
@@ -545,7 +552,8 @@
                   "slot": "Gloves",
                   "base": "Legendary Gloves",
                   "name": "Crushing",
-                  "title": "Crushing Aspect",
+                  "title": "Crushing",
+                  "aspectName": "Crushing Aspect",
                   "tip": {
                     "name": "Crushing Runic Gloves",
                     "type": "Legendary Gloves",
@@ -584,12 +592,13 @@
                 },
                 "pt": {
                   "slot": "Luvas",
-                  "base": "Luvas Lendário",
+                  "base": "Luvas Lendárias",
                   "name": "Esmagadoras",
-                  "title": "Aspecto Esmagador",
+                  "title": "Esmagadoras",
+                  "aspectName": "Aspecto Esmagador",
                   "tip": {
                     "name": "Luvas Rúnicas Esmagadoras",
-                    "type": "Luvas Lendário",
+                    "type": "Luvas Lendárias",
                     "power": "850 de Poder do Item",
                     "affixes": [
                       {
@@ -638,12 +647,13 @@
               "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
               "source": "https://d4guides.gg/en/database/aspects/heavenly-strength",
               "slot": "Calças",
-              "base": "Calças Lendário",
+              "base": "Calças Lendárias",
               "name": "Força do Paraíso",
-              "title": "Aspecto da Força do Paraíso",
+              "title": "Força do Paraíso",
+              "aspectName": "Aspecto da Força do Paraíso",
               "tip": {
                 "name": "Perneiras Rúnicas da Força do Paraíso",
-                "type": "Calças Lendário",
+                "type": "Calças Lendárias",
                 "power": "850 de Poder do Item",
                 "affixes": [
                   {
@@ -697,7 +707,8 @@
                   "slot": "Pants",
                   "base": "Legendary Pants",
                   "name": "Heavenly Strength",
-                  "title": "Aspect of Heavenly Strength",
+                  "title": "Heavenly Strength",
+                  "aspectName": "Aspect of Heavenly Strength",
                   "tip": {
                     "name": "Runic Leggings of Heavenly Strength",
                     "type": "Legendary Pants",
@@ -753,12 +764,13 @@
                 },
                 "pt": {
                   "slot": "Calças",
-                  "base": "Calças Lendário",
+                  "base": "Calças Lendárias",
                   "name": "Força do Paraíso",
-                  "title": "Aspecto da Força do Paraíso",
+                  "title": "Força do Paraíso",
+                  "aspectName": "Aspecto da Força do Paraíso",
                   "tip": {
                     "name": "Perneiras Rúnicas da Força do Paraíso",
-                    "type": "Calças Lendário",
+                    "type": "Calças Lendárias",
                     "power": "850 de Poder do Item",
                     "affixes": [
                       {
@@ -821,12 +833,13 @@
               "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
               "source": "https://d4guides.gg/en/database/aspects/tidal",
               "slot": "Botas",
-              "base": "Botas Lendário",
+              "base": "Botas Lendárias",
               "name": "Maré",
-              "title": "Aspecto da Maré",
+              "title": "Maré",
+              "aspectName": "Aspecto da Maré",
               "tip": {
                 "name": "Sapatos Rúnicos da Maré",
-                "type": "Botas Lendário",
+                "type": "Botas Lendárias",
                 "power": "850 de Poder do Item",
                 "affixes": [
                   {
@@ -863,7 +876,8 @@
                   "slot": "Boots",
                   "base": "Legendary Boots",
                   "name": "Tidal",
-                  "title": "Tidal Aspect",
+                  "title": "Tidal",
+                  "aspectName": "Tidal Aspect",
                   "tip": {
                     "name": "Tidal Runic Cleats",
                     "type": "Legendary Boots",
@@ -902,12 +916,13 @@
                 },
                 "pt": {
                   "slot": "Botas",
-                  "base": "Botas Lendário",
+                  "base": "Botas Lendárias",
                   "name": "Maré",
-                  "title": "Aspecto da Maré",
+                  "title": "Maré",
+                  "aspectName": "Aspecto da Maré",
                   "tip": {
                     "name": "Sapatos Rúnicos da Maré",
-                    "type": "Botas Lendário",
+                    "type": "Botas Lendárias",
                     "power": "850 de Poder do Item",
                     "affixes": [
                       {
@@ -957,7 +972,8 @@
               "slot": "Amuleto",
               "base": "Amuleto Lendário",
               "name": "Escuridão Imensurável",
-              "title": "Aspecto da Escuridão Imensurável",
+              "title": "Escuridão Imensurável",
+              "aspectName": "Aspecto da Escuridão Imensurável",
               "tip": {
                 "name": "Olho da Jaguatirica da Escuridão Imensurável",
                 "type": "Amuleto Lendário",
@@ -1006,7 +1022,8 @@
                   "slot": "Amulet",
                   "base": "Legendary Amulet",
                   "name": "Fathomless Dark",
-                  "title": "Aspect of Fathomless Dark",
+                  "title": "Fathomless Dark",
+                  "aspectName": "Aspect of Fathomless Dark",
                   "tip": {
                     "name": "Ocelot's Eye of Fathomless Dark",
                     "type": "Legendary Amulet",
@@ -1056,7 +1073,8 @@
                   "slot": "Amuleto",
                   "base": "Amuleto Lendário",
                   "name": "Escuridão Imensurável",
-                  "title": "Aspecto da Escuridão Imensurável",
+                  "title": "Escuridão Imensurável",
+                  "aspectName": "Aspecto da Escuridão Imensurável",
                   "tip": {
                     "name": "Olho da Jaguatirica da Escuridão Imensurável",
                     "type": "Amuleto Lendário",
@@ -1118,7 +1136,8 @@
               "slot": "Anel 1",
               "base": "Anel Lendário",
               "name": "Calamidade",
-              "title": "Aspecto da Calamidade",
+              "title": "Calamidade",
+              "aspectName": "Aspecto da Calamidade",
               "tip": {
                 "name": "Argola da Vigília Anímica da Calamidade",
                 "type": "Anel Lendário",
@@ -1167,7 +1186,8 @@
                   "slot": "Ring 1",
                   "base": "Legendary Ring",
                   "name": "Calamity",
-                  "title": "Aspect of Calamity",
+                  "title": "Calamity",
+                  "aspectName": "Aspect of Calamity",
                   "tip": {
                     "name": "Soulwatch Hoop of Calamity",
                     "type": "Legendary Ring",
@@ -1217,7 +1237,8 @@
                   "slot": "Anel 1",
                   "base": "Anel Lendário",
                   "name": "Calamidade",
-                  "title": "Aspecto da Calamidade",
+                  "title": "Calamidade",
+                  "aspectName": "Aspecto da Calamidade",
                   "tip": {
                     "name": "Argola da Vigília Anímica da Calamidade",
                     "type": "Anel Lendário",
@@ -1279,7 +1300,8 @@
               "slot": "Anel 2",
               "base": "Anel Lendário",
               "name": "Nascer da Lua",
-              "title": "Aspecto do Nascer da Lua",
+              "title": "Nascer da Lua",
+              "aspectName": "Aspecto do Nascer da Lua",
               "tip": {
                 "name": "Argola da Vigília Anímica do Nascer da Lua",
                 "type": "Anel Lendário",
@@ -1328,7 +1350,8 @@
                   "slot": "Ring 2",
                   "base": "Legendary Ring",
                   "name": "Moonrise",
-                  "title": "Aspect of the Moonrise",
+                  "title": "Moonrise",
+                  "aspectName": "Aspect of the Moonrise",
                   "tip": {
                     "name": "Soulwatch Hoop of the Moonrise",
                     "type": "Legendary Ring",
@@ -1378,7 +1401,8 @@
                   "slot": "Anel 2",
                   "base": "Anel Lendário",
                   "name": "Nascer da Lua",
-                  "title": "Aspecto do Nascer da Lua",
+                  "title": "Nascer da Lua",
+                  "aspectName": "Aspecto do Nascer da Lua",
                   "tip": {
                     "name": "Argola da Vigília Anímica do Nascer da Lua",
                     "type": "Anel Lendário",
@@ -1441,7 +1465,8 @@
               "slot": "Arma de duas mãos",
               "base": "Machado de Duas Mãos Lendário",
               "name": "Avassalador",
-              "title": "Aspecto Avassalador",
+              "title": "Avassalador",
+              "aspectName": "Aspecto Avassalador",
               "tip": {
                 "name": "Parashu Avassalador",
                 "type": "Machado de Duas Mãos Lendário",
@@ -1498,7 +1523,8 @@
                   "slot": "Two-Handed Weapon",
                   "base": "Legendary Two-Handed Axe",
                   "name": "Overwhelming",
-                  "title": "Overwhelming Aspect",
+                  "title": "Overwhelming",
+                  "aspectName": "Overwhelming Aspect",
                   "tip": {
                     "name": "Overwhelming Parashu",
                     "type": "Legendary Two-Handed Axe",
@@ -1556,7 +1582,8 @@
                   "slot": "Arma de duas mãos",
                   "base": "Machado de Duas Mãos Lendário",
                   "name": "Avassalador",
-                  "title": "Aspecto Avassalador",
+                  "title": "Avassalador",
+                  "aspectName": "Aspecto Avassalador",
                   "tip": {
                     "name": "Parashu Avassalador",
                     "type": "Machado de Duas Mãos Lendário",
@@ -1625,6 +1652,7 @@
               "base": "Selo Horádrico Mágico",
               "name": "Selo Horádrico Lendário da Salvaguarda",
               "title": "Selo Horádrico Lendário da Salvaguarda",
+              "aspectName": "",
               "tip": {
                 "name": "Selo Horádrico Lendário da Salvaguarda",
                 "type": "Selo Horádrico Mágico",
@@ -1649,6 +1677,7 @@
                   "base": "Magic Horadric Seal",
                   "name": "Legendary Horadric Seal of Safeguarding",
                   "title": "Legendary Horadric Seal of Safeguarding",
+                  "aspectName": "",
                   "tip": {
                     "name": "Legendary Horadric Seal of Safeguarding",
                     "type": "Magic Horadric Seal",
@@ -1673,6 +1702,7 @@
                   "base": "Selo Horádrico Mágico",
                   "name": "Selo Horádrico Lendário da Salvaguarda",
                   "title": "Selo Horádrico Lendário da Salvaguarda",
+                  "aspectName": "",
                   "tip": {
                     "name": "Selo Horádrico Lendário da Salvaguarda",
                     "type": "Selo Horádrico Mágico",
@@ -1707,6 +1737,7 @@
               "base": "Amuleto de Conjunto",
               "name": "Mlor do Massacre",
               "title": "Mlor do Massacre",
+              "aspectName": "",
               "tip": {
                 "name": "Mlor do Massacre",
                 "type": "Amuleto de Conjunto",
@@ -1734,6 +1765,7 @@
                   "base": "Set Charm",
                   "name": "Mlor of Slaughter",
                   "title": "Mlor of Slaughter",
+                  "aspectName": "",
                   "tip": {
                     "name": "Mlor of Slaughter",
                     "type": "Set Charm",
@@ -1761,6 +1793,7 @@
                   "base": "Amuleto de Conjunto",
                   "name": "Mlor do Massacre",
                   "title": "Mlor do Massacre",
+                  "aspectName": "",
                   "tip": {
                     "name": "Mlor do Massacre",
                     "type": "Amuleto de Conjunto",
@@ -1798,6 +1831,7 @@
               "base": "Amuleto de Conjunto",
               "name": "Phoba do Massacre",
               "title": "Phoba do Massacre",
+              "aspectName": "",
               "tip": {
                 "name": "Phoba do Massacre",
                 "type": "Amuleto de Conjunto",
@@ -1825,6 +1859,7 @@
                   "base": "Set Charm",
                   "name": "Phoba of Slaughter",
                   "title": "Phoba of Slaughter",
+                  "aspectName": "",
                   "tip": {
                     "name": "Phoba of Slaughter",
                     "type": "Set Charm",
@@ -1852,6 +1887,7 @@
                   "base": "Amuleto de Conjunto",
                   "name": "Phoba do Massacre",
                   "title": "Phoba do Massacre",
+                  "aspectName": "",
                   "tip": {
                     "name": "Phoba do Massacre",
                     "type": "Amuleto de Conjunto",
@@ -1889,6 +1925,7 @@
               "base": "Amuleto de Conjunto",
               "name": "Fer do Massacre",
               "title": "Fer do Massacre",
+              "aspectName": "",
               "tip": {
                 "name": "Fer do Massacre",
                 "type": "Amuleto de Conjunto",
@@ -1916,6 +1953,7 @@
                   "base": "Set Charm",
                   "name": "Fer of Slaughter",
                   "title": "Fer of Slaughter",
+                  "aspectName": "",
                   "tip": {
                     "name": "Fer of Slaughter",
                     "type": "Set Charm",
@@ -1943,6 +1981,7 @@
                   "base": "Amuleto de Conjunto",
                   "name": "Fer do Massacre",
                   "title": "Fer do Massacre",
+                  "aspectName": "",
                   "tip": {
                     "name": "Fer do Massacre",
                     "type": "Amuleto de Conjunto",
@@ -1980,6 +2019,7 @@
               "base": "Amuleto de Conjunto",
               "name": "Berá do Incógnito",
               "title": "Berá do Incógnito",
+              "aspectName": "",
               "tip": {
                 "name": "Berá do Incógnito",
                 "type": "Amuleto de Conjunto",
@@ -2011,6 +2051,7 @@
                   "base": "Set Charm",
                   "name": "Berú of the Nameless",
                   "title": "Berú of the Nameless",
+                  "aspectName": "",
                   "tip": {
                     "name": "Berú of the Nameless",
                     "type": "Set Charm",
@@ -2042,6 +2083,7 @@
                   "base": "Amuleto de Conjunto",
                   "name": "Berá do Incógnito",
                   "title": "Berá do Incógnito",
+                  "aspectName": "",
                   "tip": {
                     "name": "Berá do Incógnito",
                     "type": "Amuleto de Conjunto",
@@ -2083,6 +2125,7 @@
               "base": "Amuleto de Conjunto",
               "name": "Fer do Incógnito",
               "title": "Fer do Incógnito",
+              "aspectName": "",
               "tip": {
                 "name": "Fer do Incógnito",
                 "type": "Amuleto de Conjunto",
@@ -2114,6 +2157,7 @@
                   "base": "Set Charm",
                   "name": "Fer of the Nameless",
                   "title": "Fer of the Nameless",
+                  "aspectName": "",
                   "tip": {
                     "name": "Fer of the Nameless",
                     "type": "Set Charm",
@@ -2145,6 +2189,7 @@
                   "base": "Amuleto de Conjunto",
                   "name": "Fer do Incógnito",
                   "title": "Fer do Incógnito",
+                  "aspectName": "",
                   "tip": {
                     "name": "Fer do Incógnito",
                     "type": "Amuleto de Conjunto",
@@ -3309,6 +3354,7 @@
               "base": "Elmo Único",
               "name": "Capota de Suplício Maléfico",
               "title": "Capota de Suplício Maléfico",
+              "aspectName": "",
               "tip": {
                 "name": "Capota de Suplício Maléfico",
                 "type": "Elmo Único Ancestral",
@@ -3373,6 +3419,7 @@
                   "base": "Unique Helm",
                   "name": "Cowl of Malefic Torment",
                   "title": "Cowl of Malefic Torment",
+                  "aspectName": "",
                   "tip": {
                     "name": "Cowl of Malefic Torment",
                     "type": "Ancestral Unique Helm",
@@ -3438,6 +3485,7 @@
                   "base": "Elmo Único",
                   "name": "Capota de Suplício Maléfico",
                   "title": "Capota de Suplício Maléfico",
+                  "aspectName": "",
                   "tip": {
                     "name": "Capota de Suplício Maléfico",
                     "type": "Elmo Único Ancestral",
@@ -3515,7 +3563,8 @@
               "slot": "Peitoral",
               "base": "Peitoral Lendário",
               "name": "Nefasta",
-              "title": "Aspecto Nefasto",
+              "title": "Nefasta",
+              "aspectName": "Aspecto Nefasto",
               "tip": {
                 "name": "Malha Rúnica Nefasta",
                 "type": "Peitoral Lendário Ancestral",
@@ -3579,7 +3628,8 @@
                   "slot": "Chest",
                   "base": "Legendary Chest Armor",
                   "name": "Nefarious",
-                  "title": "Nefarious Aspect",
+                  "title": "Nefarious",
+                  "aspectName": "Nefarious Aspect",
                   "tip": {
                     "name": "Nefarious Runic Mail",
                     "type": "Ancestral Legendary Chest Armor",
@@ -3644,7 +3694,8 @@
                   "slot": "Peitoral",
                   "base": "Peitoral Lendário",
                   "name": "Nefasta",
-                  "title": "Aspecto Nefasto",
+                  "title": "Nefasta",
+                  "aspectName": "Aspecto Nefasto",
                   "tip": {
                     "name": "Malha Rúnica Nefasta",
                     "type": "Peitoral Lendário Ancestral",
@@ -3717,12 +3768,13 @@
               "origin": "Chefe de covil: Grigoire, The Galvanic Saint. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
               "source": "https://d4guides.gg/en/database/items/paingorgers-gauntlets",
               "slot": "Luvas",
-              "base": "Luvas Único",
+              "base": "Luvas Únicas",
               "name": "Manoplas do Devorador de Medo",
               "title": "Manoplas do Devorador de Medo",
+              "aspectName": "",
               "tip": {
                 "name": "Manoplas do Devorador de Medo",
-                "type": "Luvas Único Ancestral",
+                "type": "Luvas Únicas Ancestrais",
                 "power": "900 de Poder do Item",
                 "affixes": [
                   {
@@ -3760,6 +3812,7 @@
                   "base": "Unique Gloves",
                   "name": "Paingorger's Gauntlets",
                   "title": "Paingorger's Gauntlets",
+                  "aspectName": "",
                   "tip": {
                     "name": "Paingorger's Gauntlets",
                     "type": "Ancestral Unique Gloves",
@@ -3798,12 +3851,13 @@
                 },
                 "pt": {
                   "slot": "Luvas",
-                  "base": "Luvas Único",
+                  "base": "Luvas Únicas",
                   "name": "Manoplas do Devorador de Medo",
                   "title": "Manoplas do Devorador de Medo",
+                  "aspectName": "",
                   "tip": {
                     "name": "Manoplas do Devorador de Medo",
-                    "type": "Luvas Único Ancestral",
+                    "type": "Luvas Únicas Ancestrais",
                     "power": "900 de Poder do Item",
                     "affixes": [
                       {
@@ -3852,12 +3906,13 @@
               "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
               "source": "https://d4guides.gg/en/database/aspects/heavenly-strength",
               "slot": "Calças",
-              "base": "Calças Lendário",
+              "base": "Calças Lendárias",
               "name": "Força do Paraíso",
-              "title": "Aspecto da Força do Paraíso",
+              "title": "Força do Paraíso",
+              "aspectName": "Aspecto da Força do Paraíso",
               "tip": {
                 "name": "Perneiras Rúnicas da Força do Paraíso",
-                "type": "Calças Lendário Ancestral",
+                "type": "Calças Lendárias Ancestrais",
                 "power": "900 de Poder do Item",
                 "affixes": [
                   {
@@ -3911,7 +3966,8 @@
                   "slot": "Pants",
                   "base": "Legendary Pants",
                   "name": "Heavenly Strength",
-                  "title": "Aspect of Heavenly Strength",
+                  "title": "Heavenly Strength",
+                  "aspectName": "Aspect of Heavenly Strength",
                   "tip": {
                     "name": "Runic Leggings of Heavenly Strength",
                     "type": "Ancestral Legendary Pants",
@@ -3967,12 +4023,13 @@
                 },
                 "pt": {
                   "slot": "Calças",
-                  "base": "Calças Lendário",
+                  "base": "Calças Lendárias",
                   "name": "Força do Paraíso",
-                  "title": "Aspecto da Força do Paraíso",
+                  "title": "Força do Paraíso",
+                  "aspectName": "Aspecto da Força do Paraíso",
                   "tip": {
                     "name": "Perneiras Rúnicas da Força do Paraíso",
-                    "type": "Calças Lendário Ancestral",
+                    "type": "Calças Lendárias Ancestrais",
                     "power": "900 de Poder do Item",
                     "affixes": [
                       {
@@ -4035,12 +4092,13 @@
               "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
               "source": "https://d4guides.gg/en/database/aspects/tidal",
               "slot": "Botas",
-              "base": "Botas Lendário",
+              "base": "Botas Lendárias",
               "name": "Maré",
-              "title": "Aspecto da Maré",
+              "title": "Maré",
+              "aspectName": "Aspecto da Maré",
               "tip": {
                 "name": "Sapatos Rúnicos da Maré",
-                "type": "Botas Lendário Ancestral",
+                "type": "Botas Lendárias Ancestrais",
                 "power": "900 de Poder do Item",
                 "affixes": [
                   {
@@ -4077,7 +4135,8 @@
                   "slot": "Boots",
                   "base": "Legendary Boots",
                   "name": "Tidal",
-                  "title": "Tidal Aspect",
+                  "title": "Tidal",
+                  "aspectName": "Tidal Aspect",
                   "tip": {
                     "name": "Tidal Runic Cleats",
                     "type": "Ancestral Legendary Boots",
@@ -4116,12 +4175,13 @@
                 },
                 "pt": {
                   "slot": "Botas",
-                  "base": "Botas Lendário",
+                  "base": "Botas Lendárias",
                   "name": "Maré",
-                  "title": "Aspecto da Maré",
+                  "title": "Maré",
+                  "aspectName": "Aspecto da Maré",
                   "tip": {
                     "name": "Sapatos Rúnicos da Maré",
-                    "type": "Botas Lendário Ancestral",
+                    "type": "Botas Lendárias Ancestrais",
                     "power": "900 de Poder do Item",
                     "affixes": [
                       {
@@ -4172,6 +4232,7 @@
               "base": "Amuleto Único",
               "name": "Pedra Hemática",
               "title": "Pedra Hemática",
+              "aspectName": "",
               "tip": {
                 "name": "Pedra Hemática",
                 "type": "Amuleto Único Ancestral",
@@ -4221,6 +4282,7 @@
                   "base": "Unique Amulet",
                   "name": "The Hemat Stone",
                   "title": "The Hemat Stone",
+                  "aspectName": "",
                   "tip": {
                     "name": "The Hemat Stone",
                     "type": "Ancestral Unique Amulet",
@@ -4271,6 +4333,7 @@
                   "base": "Amuleto Único",
                   "name": "Pedra Hemática",
                   "title": "Pedra Hemática",
+                  "aspectName": "",
                   "tip": {
                     "name": "Pedra Hemática",
                     "type": "Amuleto Único Ancestral",
@@ -4332,7 +4395,8 @@
               "slot": "Anel 1",
               "base": "Anel Lendário",
               "name": "Calamidade",
-              "title": "Aspecto da Calamidade",
+              "title": "Calamidade",
+              "aspectName": "Aspecto da Calamidade",
               "tip": {
                 "name": "Argola da Vigília Anímica da Calamidade",
                 "type": "Anel Lendário Horádrico Ancestral",
@@ -4385,7 +4449,8 @@
                   "slot": "Ring 1",
                   "base": "Legendary Ring",
                   "name": "Calamity",
-                  "title": "Aspect of Calamity",
+                  "title": "Calamity",
+                  "aspectName": "Aspect of Calamity",
                   "tip": {
                     "name": "Soulwatch Hoop of Calamity",
                     "type": "Ancestral Horadric Legendary Ring",
@@ -4439,7 +4504,8 @@
                   "slot": "Anel 1",
                   "base": "Anel Lendário",
                   "name": "Calamidade",
-                  "title": "Aspecto da Calamidade",
+                  "title": "Calamidade",
+                  "aspectName": "Aspecto da Calamidade",
                   "tip": {
                     "name": "Argola da Vigília Anímica da Calamidade",
                     "type": "Anel Lendário Horádrico Ancestral",
@@ -4505,7 +4571,8 @@
               "slot": "Anel 2",
               "base": "Anel Lendário",
               "name": "Nascer da Lua",
-              "title": "Aspecto do Nascer da Lua",
+              "title": "Nascer da Lua",
+              "aspectName": "Aspecto do Nascer da Lua",
               "tip": {
                 "name": "Argola da Vigília Anímica do Nascer da Lua",
                 "type": "Anel Lendário Horádrico Ancestral",
@@ -4558,7 +4625,8 @@
                   "slot": "Ring 2",
                   "base": "Legendary Ring",
                   "name": "Moonrise",
-                  "title": "Aspect of the Moonrise",
+                  "title": "Moonrise",
+                  "aspectName": "Aspect of the Moonrise",
                   "tip": {
                     "name": "Soulwatch Hoop of the Moonrise",
                     "type": "Ancestral Horadric Legendary Ring",
@@ -4612,7 +4680,8 @@
                   "slot": "Anel 2",
                   "base": "Anel Lendário",
                   "name": "Nascer da Lua",
-                  "title": "Aspecto do Nascer da Lua",
+                  "title": "Nascer da Lua",
+                  "aspectName": "Aspecto do Nascer da Lua",
                   "tip": {
                     "name": "Argola da Vigília Anímica do Nascer da Lua",
                     "type": "Anel Lendário Horádrico Ancestral",
@@ -4679,7 +4748,8 @@
               "slot": "Arma de duas mãos",
               "base": "Machado de Duas Mãos Lendário",
               "name": "Avassalador",
-              "title": "Aspecto Avassalador",
+              "title": "Avassalador",
+              "aspectName": "Aspecto Avassalador",
               "tip": {
                 "name": "Parashu Avassalador",
                 "type": "Machado de Duas Mãos Lendário Ancestral",
@@ -4736,7 +4806,8 @@
                   "slot": "Two-Handed Weapon",
                   "base": "Legendary Two-Handed Axe",
                   "name": "Overwhelming",
-                  "title": "Overwhelming Aspect",
+                  "title": "Overwhelming",
+                  "aspectName": "Overwhelming Aspect",
                   "tip": {
                     "name": "Overwhelming Parashu",
                     "type": "Ancestral Legendary Two-Handed Axe",
@@ -4794,7 +4865,8 @@
                   "slot": "Arma de duas mãos",
                   "base": "Machado de Duas Mãos Lendário",
                   "name": "Avassalador",
-                  "title": "Aspecto Avassalador",
+                  "title": "Avassalador",
+                  "aspectName": "Aspecto Avassalador",
                   "tip": {
                     "name": "Parashu Avassalador",
                     "type": "Machado de Duas Mãos Lendário Ancestral",
@@ -4863,6 +4935,7 @@
               "base": "Selo Horádrico Lendário",
               "name": "Empyrian Serpent",
               "title": "Empyrian Serpent",
+              "aspectName": "",
               "tip": {
                 "name": "Empyrian Serpent",
                 "type": "Selo Horádrico Lendário Ancestral",
@@ -4895,6 +4968,7 @@
                   "base": "Legendary Horadric Seal",
                   "name": "Empyrian Serpent",
                   "title": "Empyrian Serpent",
+                  "aspectName": "",
                   "tip": {
                     "name": "Empyrian Serpent",
                     "type": "Ancestral Legendary Horadric Seal",
@@ -4927,6 +5001,7 @@
                   "base": "Selo Horádrico Lendário",
                   "name": "Empyrian Serpent",
                   "title": "Empyrian Serpent",
+                  "aspectName": "",
                   "tip": {
                     "name": "Empyrian Serpent",
                     "type": "Selo Horádrico Lendário Ancestral",
@@ -4969,6 +5044,7 @@
               "base": "Amuleto de Conjunto",
               "name": "Mlor do Incógnito",
               "title": "Mlor do Incógnito",
+              "aspectName": "",
               "tip": {
                 "name": "Mlor do Incógnito",
                 "type": "Amuleto de Conjunto",
@@ -5009,6 +5085,7 @@
                   "base": "Set Charm",
                   "name": "Mlor of the Nameless",
                   "title": "Mlor of the Nameless",
+                  "aspectName": "",
                   "tip": {
                     "name": "Mlor of the Nameless",
                     "type": "Set Charm",
@@ -5049,6 +5126,7 @@
                   "base": "Amuleto de Conjunto",
                   "name": "Mlor do Incógnito",
                   "title": "Mlor do Incógnito",
+                  "aspectName": "",
                   "tip": {
                     "name": "Mlor do Incógnito",
                     "type": "Amuleto de Conjunto",
@@ -5099,6 +5177,7 @@
               "base": "Amuleto de Conjunto",
               "name": "Mlor do Incógnito",
               "title": "Mlor do Incógnito",
+              "aspectName": "",
               "tip": {
                 "name": "Mlor do Incógnito",
                 "type": "Amuleto de Conjunto",
@@ -5139,6 +5218,7 @@
                   "base": "Set Charm",
                   "name": "Mlor of the Nameless",
                   "title": "Mlor of the Nameless",
+                  "aspectName": "",
                   "tip": {
                     "name": "Mlor of the Nameless",
                     "type": "Set Charm",
@@ -5179,6 +5259,7 @@
                   "base": "Amuleto de Conjunto",
                   "name": "Mlor do Incógnito",
                   "title": "Mlor do Incógnito",
+                  "aspectName": "",
                   "tip": {
                     "name": "Mlor do Incógnito",
                     "type": "Amuleto de Conjunto",
@@ -5229,6 +5310,7 @@
               "base": "Amuleto de Conjunto",
               "name": "Fer da Sombra de Harash",
               "title": "Fer da Sombra de Harash",
+              "aspectName": "",
               "tip": {
                 "name": "Fer da Sombra de Harash",
                 "type": "Amuleto de Conjunto",
@@ -5269,6 +5351,7 @@
                   "base": "Set Charm",
                   "name": "Fer of Harash's Shadow",
                   "title": "Fer of Harash's Shadow",
+                  "aspectName": "",
                   "tip": {
                     "name": "Fer of Harash's Shadow",
                     "type": "Set Charm",
@@ -5309,6 +5392,7 @@
                   "base": "Amuleto de Conjunto",
                   "name": "Fer da Sombra de Harash",
                   "title": "Fer da Sombra de Harash",
+                  "aspectName": "",
                   "tip": {
                     "name": "Fer da Sombra de Harash",
                     "type": "Amuleto de Conjunto",
@@ -5359,6 +5443,7 @@
               "base": "Amuleto de Conjunto",
               "name": "Linta da Sombra de Harash",
               "title": "Linta da Sombra de Harash",
+              "aspectName": "",
               "tip": {
                 "name": "Linta da Sombra de Harash",
                 "type": "Amuleto de Conjunto",
@@ -5399,6 +5484,7 @@
                   "base": "Set Charm",
                   "name": "Linta of Harash's Shadow",
                   "title": "Linta of Harash's Shadow",
+                  "aspectName": "",
                   "tip": {
                     "name": "Linta of Harash's Shadow",
                     "type": "Set Charm",
@@ -5439,6 +5525,7 @@
                   "base": "Amuleto de Conjunto",
                   "name": "Linta da Sombra de Harash",
                   "title": "Linta da Sombra de Harash",
+                  "aspectName": "",
                   "tip": {
                     "name": "Linta da Sombra de Harash",
                     "type": "Amuleto de Conjunto",
@@ -5489,6 +5576,7 @@
               "base": "Amuleto de Conjunto",
               "name": "Linta do Incógnito",
               "title": "Linta do Incógnito",
+              "aspectName": "",
               "tip": {
                 "name": "Linta do Incógnito",
                 "type": "Amuleto de Conjunto",
@@ -5529,6 +5617,7 @@
                   "base": "Set Charm",
                   "name": "Linta of the Nameless",
                   "title": "Linta of the Nameless",
+                  "aspectName": "",
                   "tip": {
                     "name": "Linta of the Nameless",
                     "type": "Set Charm",
@@ -5569,6 +5658,7 @@
                   "base": "Amuleto de Conjunto",
                   "name": "Linta do Incógnito",
                   "title": "Linta do Incógnito",
+                  "aspectName": "",
                   "tip": {
                     "name": "Linta do Incógnito",
                     "type": "Amuleto de Conjunto",
@@ -5619,6 +5709,7 @@
               "base": "Amuleto de Conjunto",
               "name": "Berá da Sombra de Harash",
               "title": "Berá da Sombra de Harash",
+              "aspectName": "",
               "tip": {
                 "name": "Berá da Sombra de Harash",
                 "type": "Amuleto de Conjunto",
@@ -5659,6 +5750,7 @@
                   "base": "Set Charm",
                   "name": "Berú of Harash's Shadow",
                   "title": "Berú of Harash's Shadow",
+                  "aspectName": "",
                   "tip": {
                     "name": "Berú of Harash's Shadow",
                     "type": "Set Charm",
@@ -5699,6 +5791,7 @@
                   "base": "Amuleto de Conjunto",
                   "name": "Berá da Sombra de Harash",
                   "title": "Berá da Sombra de Harash",
+                  "aspectName": "",
                   "tip": {
                     "name": "Berá da Sombra de Harash",
                     "type": "Amuleto de Conjunto",
@@ -6880,6 +6973,7 @@
               "base": "Elmo Único Mítico",
               "name": "Capota de Suplício Maléfico",
               "title": "Capota de Suplício Maléfico",
+              "aspectName": "",
               "tip": {
                 "name": "Capota de Suplício Maléfico",
                 "type": "Elmo Único Mítico Ancestral",
@@ -6945,6 +7039,7 @@
                   "base": "Mythic Unique Helm",
                   "name": "Cowl of Malefic Torment",
                   "title": "Cowl of Malefic Torment",
+                  "aspectName": "",
                   "tip": {
                     "name": "Cowl of Malefic Torment",
                     "type": "Ancestral Mythic Unique Helm",
@@ -7011,6 +7106,7 @@
                   "base": "Elmo Único Mítico",
                   "name": "Capota de Suplício Maléfico",
                   "title": "Capota de Suplício Maléfico",
+                  "aspectName": "",
                   "tip": {
                     "name": "Capota de Suplício Maléfico",
                     "type": "Elmo Único Mítico Ancestral",
@@ -7089,7 +7185,8 @@
               "slot": "Peitoral",
               "base": "Peitoral Lendário",
               "name": "Nefasta",
-              "title": "Aspecto Nefasto",
+              "title": "Nefasta",
+              "aspectName": "Aspecto Nefasto",
               "tip": {
                 "name": "Malha Rúnica Nefasta",
                 "type": "Peitoral Lendário Horádrico Ancestral",
@@ -7158,7 +7255,8 @@
                   "slot": "Chest",
                   "base": "Legendary Chest Armor",
                   "name": "Nefarious",
-                  "title": "Nefarious Aspect",
+                  "title": "Nefarious",
+                  "aspectName": "Nefarious Aspect",
                   "tip": {
                     "name": "Nefarious Runic Mail",
                     "type": "Ancestral Horadric Legendary Chest Armor",
@@ -7228,7 +7326,8 @@
                   "slot": "Peitoral",
                   "base": "Peitoral Lendário",
                   "name": "Nefasta",
-                  "title": "Aspecto Nefasto",
+                  "title": "Nefasta",
+                  "aspectName": "Aspecto Nefasto",
                   "tip": {
                     "name": "Malha Rúnica Nefasta",
                     "type": "Peitoral Lendário Horádrico Ancestral",
@@ -7306,12 +7405,13 @@
               "origin": "Chefe de covil: Grigoire, The Galvanic Saint. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
               "source": "https://d4guides.gg/en/database/items/paingorgers-gauntlets",
               "slot": "Luvas",
-              "base": "Luvas Único Mítico",
+              "base": "Luvas Únicas Míticas",
               "name": "Manoplas do Devorador de Medo",
               "title": "Manoplas do Devorador de Medo",
+              "aspectName": "",
               "tip": {
                 "name": "Manoplas do Devorador de Medo",
-                "type": "Luvas Único Mítico Ancestral",
+                "type": "Luvas Únicas Míticas Ancestrais",
                 "power": "900 de Poder do Item",
                 "affixes": [
                   {
@@ -7350,6 +7450,7 @@
                   "base": "Mythic Unique Gloves",
                   "name": "Paingorger's Gauntlets",
                   "title": "Paingorger's Gauntlets",
+                  "aspectName": "",
                   "tip": {
                     "name": "Paingorger's Gauntlets",
                     "type": "Ancestral Mythic Unique Gloves",
@@ -7389,12 +7490,13 @@
                 },
                 "pt": {
                   "slot": "Luvas",
-                  "base": "Luvas Único Mítico",
+                  "base": "Luvas Únicas Míticas",
                   "name": "Manoplas do Devorador de Medo",
                   "title": "Manoplas do Devorador de Medo",
+                  "aspectName": "",
                   "tip": {
                     "name": "Manoplas do Devorador de Medo",
-                    "type": "Luvas Único Mítico Ancestral",
+                    "type": "Luvas Únicas Míticas Ancestrais",
                     "power": "900 de Poder do Item",
                     "affixes": [
                       {
@@ -7444,12 +7546,13 @@
               "origin": "Chefe de covil: Duriel, King of Maggots. Versão Mítica: qualquer drop do Único pode vir Mítico (atributos e poder no máximo), ou use a receita \"Melhorar para Mítico\" no cubo horádrico.",
               "source": "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
               "slot": "Calças",
-              "base": "Calças Único Mítico",
+              "base": "Calças Únicas Míticas",
               "name": "Protetor de Carne Morlu",
               "title": "Protetor de Carne Morlu",
+              "aspectName": "",
               "tip": {
                 "name": "Protetor de Carne Morlu",
-                "type": "Calças Único Mítico Ancestral",
+                "type": "Calças Únicas Míticas Ancestrais",
                 "power": "900 de Poder do Item",
                 "affixes": [
                   {
@@ -7505,6 +7608,7 @@
                   "base": "Mythic Unique Pants",
                   "name": "Morlu Fleshward",
                   "title": "Morlu Fleshward",
+                  "aspectName": "",
                   "tip": {
                     "name": "Morlu Fleshward",
                     "type": "Ancestral Mythic Unique Pants",
@@ -7561,12 +7665,13 @@
                 },
                 "pt": {
                   "slot": "Calças",
-                  "base": "Calças Único Mítico",
+                  "base": "Calças Únicas Míticas",
                   "name": "Protetor de Carne Morlu",
                   "title": "Protetor de Carne Morlu",
+                  "aspectName": "",
                   "tip": {
                     "name": "Protetor de Carne Morlu",
-                    "type": "Calças Único Mítico Ancestral",
+                    "type": "Calças Únicas Míticas Ancestrais",
                     "power": "900 de Poder do Item",
                     "affixes": [
                       {
@@ -7630,12 +7735,13 @@
               "origin": "Desmonte um item Lendário que tenha este aspecto para liberá-lo no Códice de Poder (desmontar um de valor maior melhora o aspecto).",
               "source": "https://d4guides.gg/en/database/aspects/bane-link",
               "slot": "Botas",
-              "base": "Botas Lendário",
+              "base": "Botas Lendárias",
               "name": "Vínculo Maldito",
-              "title": "Aspecto do Vínculo Maldito",
+              "title": "Vínculo Maldito",
+              "aspectName": "Aspecto do Vínculo Maldito",
               "tip": {
                 "name": "Sapatos Rúnicos do Vínculo Maldito",
-                "type": "Botas Lendário Horádrico Ancestral",
+                "type": "Botas Lendárias Horádricas Ancestrais",
                 "power": "900 de Poder do Item",
                 "affixes": [
                   {
@@ -7677,7 +7783,8 @@
                   "slot": "Boots",
                   "base": "Legendary Boots",
                   "name": "Bane-Link",
-                  "title": "Bane-Link Aspect",
+                  "title": "Bane-Link",
+                  "aspectName": "Bane-Link Aspect",
                   "tip": {
                     "name": "Bane-Link Runic Cleats",
                     "type": "Ancestral Horadric Legendary Boots",
@@ -7721,12 +7828,13 @@
                 },
                 "pt": {
                   "slot": "Botas",
-                  "base": "Botas Lendário",
+                  "base": "Botas Lendárias",
                   "name": "Vínculo Maldito",
-                  "title": "Aspecto do Vínculo Maldito",
+                  "title": "Vínculo Maldito",
+                  "aspectName": "Aspecto do Vínculo Maldito",
                   "tip": {
                     "name": "Sapatos Rúnicos do Vínculo Maldito",
-                    "type": "Botas Lendário Horádrico Ancestral",
+                    "type": "Botas Lendárias Horádricas Ancestrais",
                     "power": "900 de Poder do Item",
                     "affixes": [
                       {
@@ -7782,6 +7890,7 @@
               "base": "Amuleto Único Mítico",
               "name": "Pedra Hemática",
               "title": "Pedra Hemática",
+              "aspectName": "Aspecto da Maré",
               "tip": {
                 "name": "Pedra Hemática",
                 "type": "Amuleto Único Mítico Ancestral",
@@ -7836,6 +7945,7 @@
                   "base": "Mythic Unique Amulet",
                   "name": "The Hemat Stone",
                   "title": "The Hemat Stone",
+                  "aspectName": "Tidal Aspect",
                   "tip": {
                     "name": "The Hemat Stone",
                     "type": "Ancestral Mythic Unique Amulet",
@@ -7891,6 +8001,7 @@
                   "base": "Amuleto Único Mítico",
                   "name": "Pedra Hemática",
                   "title": "Pedra Hemática",
+                  "aspectName": "Aspecto da Maré",
                   "tip": {
                     "name": "Pedra Hemática",
                     "type": "Amuleto Único Mítico Ancestral",
@@ -7957,7 +8068,8 @@
               "slot": "Anel 1",
               "base": "Anel Lendário",
               "name": "Calamidade",
-              "title": "Aspecto da Calamidade",
+              "title": "Calamidade",
+              "aspectName": "Aspecto da Calamidade",
               "tip": {
                 "name": "Argola da Vigília Anímica da Calamidade",
                 "type": "Anel Lendário Horádrico Ancestral",
@@ -8011,7 +8123,8 @@
                   "slot": "Ring 1",
                   "base": "Legendary Ring",
                   "name": "Calamity",
-                  "title": "Aspect of Calamity",
+                  "title": "Calamity",
+                  "aspectName": "Aspect of Calamity",
                   "tip": {
                     "name": "Soulwatch Hoop of Calamity",
                     "type": "Ancestral Horadric Legendary Ring",
@@ -8066,7 +8179,8 @@
                   "slot": "Anel 1",
                   "base": "Anel Lendário",
                   "name": "Calamidade",
-                  "title": "Aspecto da Calamidade",
+                  "title": "Calamidade",
+                  "aspectName": "Aspecto da Calamidade",
                   "tip": {
                     "name": "Argola da Vigília Anímica da Calamidade",
                     "type": "Anel Lendário Horádrico Ancestral",
@@ -8133,7 +8247,8 @@
               "slot": "Anel 2",
               "base": "Anel Lendário",
               "name": "Escuridão Imensurável",
-              "title": "Aspecto da Escuridão Imensurável",
+              "title": "Escuridão Imensurável",
+              "aspectName": "Aspecto da Escuridão Imensurável",
               "tip": {
                 "name": "Argola da Vigília Anímica da Escuridão Imensurável",
                 "type": "Anel Lendário Horádrico Ancestral",
@@ -8187,7 +8302,8 @@
                   "slot": "Ring 2",
                   "base": "Legendary Ring",
                   "name": "Fathomless Dark",
-                  "title": "Aspect of Fathomless Dark",
+                  "title": "Fathomless Dark",
+                  "aspectName": "Aspect of Fathomless Dark",
                   "tip": {
                     "name": "Soulwatch Hoop of Fathomless Dark",
                     "type": "Ancestral Horadric Legendary Ring",
@@ -8242,7 +8358,8 @@
                   "slot": "Anel 2",
                   "base": "Anel Lendário",
                   "name": "Escuridão Imensurável",
-                  "title": "Aspecto da Escuridão Imensurável",
+                  "title": "Escuridão Imensurável",
+                  "aspectName": "Aspecto da Escuridão Imensurável",
                   "tip": {
                     "name": "Argola da Vigília Anímica da Escuridão Imensurável",
                     "type": "Anel Lendário Horádrico Ancestral",
@@ -8310,7 +8427,8 @@
               "slot": "Arma de duas mãos",
               "base": "Machado de Duas Mãos Lendário",
               "name": "Avassalador",
-              "title": "Aspecto Avassalador",
+              "title": "Avassalador",
+              "aspectName": "Aspecto Avassalador",
               "tip": {
                 "name": "Parashu Avassalador",
                 "type": "Machado de Duas Mãos Lendário Horádrico Ancestral",
@@ -8372,7 +8490,8 @@
                   "slot": "Two-Handed Weapon",
                   "base": "Legendary Two-Handed Axe",
                   "name": "Overwhelming",
-                  "title": "Overwhelming Aspect",
+                  "title": "Overwhelming",
+                  "aspectName": "Overwhelming Aspect",
                   "tip": {
                     "name": "Overwhelming Parashu",
                     "type": "Ancestral Horadric Legendary Two-Handed Axe",
@@ -8435,7 +8554,8 @@
                   "slot": "Arma de duas mãos",
                   "base": "Machado de Duas Mãos Lendário",
                   "name": "Avassalador",
-                  "title": "Aspecto Avassalador",
+                  "title": "Avassalador",
+                  "aspectName": "Aspecto Avassalador",
                   "tip": {
                     "name": "Parashu Avassalador",
                     "type": "Machado de Duas Mãos Lendário Horádrico Ancestral",
@@ -8509,6 +8629,7 @@
               "base": "Selo Horádrico Único Mítico",
               "name": "Selo da Mente de Diamante",
               "title": "Selo da Mente de Diamante",
+              "aspectName": "",
               "tip": {
                 "name": "Selo da Mente de Diamante",
                 "type": "Selo Horádrico Único Mítico Ancestral",
@@ -8545,6 +8666,7 @@
                   "base": "Mythic Unique Horadric Seal",
                   "name": "Seal of the Diamond Mind",
                   "title": "Seal of the Diamond Mind",
+                  "aspectName": "",
                   "tip": {
                     "name": "Seal of the Diamond Mind",
                     "type": "Ancestral Mythic Unique Horadric Seal",
@@ -8581,6 +8703,7 @@
                   "base": "Selo Horádrico Único Mítico",
                   "name": "Selo da Mente de Diamante",
                   "title": "Selo da Mente de Diamante",
+                  "aspectName": "",
                   "tip": {
                     "name": "Selo da Mente de Diamante",
                     "type": "Selo Horádrico Único Mítico Ancestral",
@@ -8627,6 +8750,7 @@
               "base": "Amuleto Único Mítico",
               "name": "Tocha Infernígnea",
               "title": "Tocha Infernígnea",
+              "aspectName": "",
               "tip": {
                 "name": "Tocha Infernígnea",
                 "type": "Amuleto Único Mítico",
@@ -8663,6 +8787,7 @@
                   "base": "Mythic Unique Charm",
                   "name": "Hellfire Torch",
                   "title": "Hellfire Torch",
+                  "aspectName": "",
                   "tip": {
                     "name": "Hellfire Torch",
                     "type": "Mythic Unique Charm",
@@ -8699,6 +8824,7 @@
                   "base": "Amuleto Único Mítico",
                   "name": "Tocha Infernígnea",
                   "title": "Tocha Infernígnea",
+                  "aspectName": "",
                   "tip": {
                     "name": "Tocha Infernígnea",
                     "type": "Amuleto Único Mítico",
@@ -8745,6 +8871,7 @@
               "base": "Amuleto de Conjunto",
               "name": "Mlor do Incógnito",
               "title": "Mlor do Incógnito",
+              "aspectName": "",
               "tip": {
                 "name": "Mlor do Incógnito",
                 "type": "Amuleto de Conjunto",
@@ -8785,6 +8912,7 @@
                   "base": "Set Charm",
                   "name": "Mlor of the Nameless",
                   "title": "Mlor of the Nameless",
+                  "aspectName": "",
                   "tip": {
                     "name": "Mlor of the Nameless",
                     "type": "Set Charm",
@@ -8825,6 +8953,7 @@
                   "base": "Amuleto de Conjunto",
                   "name": "Mlor do Incógnito",
                   "title": "Mlor do Incógnito",
+                  "aspectName": "",
                   "tip": {
                     "name": "Mlor do Incógnito",
                     "type": "Amuleto de Conjunto",
@@ -8875,6 +9004,7 @@
               "base": "Amuleto de Conjunto",
               "name": "Fer do Incógnito",
               "title": "Fer do Incógnito",
+              "aspectName": "",
               "tip": {
                 "name": "Fer do Incógnito",
                 "type": "Amuleto de Conjunto",
@@ -8915,6 +9045,7 @@
                   "base": "Set Charm",
                   "name": "Fer of the Nameless",
                   "title": "Fer of the Nameless",
+                  "aspectName": "",
                   "tip": {
                     "name": "Fer of the Nameless",
                     "type": "Set Charm",
@@ -8955,6 +9086,7 @@
                   "base": "Amuleto de Conjunto",
                   "name": "Fer do Incógnito",
                   "title": "Fer do Incógnito",
+                  "aspectName": "",
                   "tip": {
                     "name": "Fer do Incógnito",
                     "type": "Amuleto de Conjunto",
@@ -9005,6 +9137,7 @@
               "base": "Amuleto de Conjunto",
               "name": "Berá do Incógnito",
               "title": "Berá do Incógnito",
+              "aspectName": "",
               "tip": {
                 "name": "Berá do Incógnito",
                 "type": "Amuleto de Conjunto",
@@ -9045,6 +9178,7 @@
                   "base": "Set Charm",
                   "name": "Berú of the Nameless",
                   "title": "Berú of the Nameless",
+                  "aspectName": "",
                   "tip": {
                     "name": "Berú of the Nameless",
                     "type": "Set Charm",
@@ -9085,6 +9219,7 @@
                   "base": "Amuleto de Conjunto",
                   "name": "Berá do Incógnito",
                   "title": "Berá do Incógnito",
+                  "aspectName": "",
                   "tip": {
                     "name": "Berá do Incógnito",
                     "type": "Amuleto de Conjunto",
@@ -9135,6 +9270,7 @@
               "base": "Amuleto de Conjunto",
               "name": "Linta do Incógnito",
               "title": "Linta do Incógnito",
+              "aspectName": "",
               "tip": {
                 "name": "Linta do Incógnito",
                 "type": "Amuleto de Conjunto",
@@ -9175,6 +9311,7 @@
                   "base": "Set Charm",
                   "name": "Linta of the Nameless",
                   "title": "Linta of the Nameless",
+                  "aspectName": "",
                   "tip": {
                     "name": "Linta of the Nameless",
                     "type": "Set Charm",
@@ -9215,6 +9352,7 @@
                   "base": "Amuleto de Conjunto",
                   "name": "Linta do Incógnito",
                   "title": "Linta do Incógnito",
+                  "aspectName": "",
                   "tip": {
                     "name": "Linta do Incógnito",
                     "type": "Amuleto de Conjunto",
@@ -9265,6 +9403,7 @@
               "base": "Amuleto de Conjunto",
               "name": "Berá da Sombra de Harash",
               "title": "Berá da Sombra de Harash",
+              "aspectName": "",
               "tip": {
                 "name": "Berá da Sombra de Harash",
                 "type": "Amuleto de Conjunto",
@@ -9305,6 +9444,7 @@
                   "base": "Set Charm",
                   "name": "Berú of Harash's Shadow",
                   "title": "Berú of Harash's Shadow",
+                  "aspectName": "",
                   "tip": {
                     "name": "Berú of Harash's Shadow",
                     "type": "Set Charm",
@@ -9345,6 +9485,7 @@
                   "base": "Amuleto de Conjunto",
                   "name": "Berá da Sombra de Harash",
                   "title": "Berá da Sombra de Harash",
+                  "aspectName": "",
                   "tip": {
                     "name": "Berá da Sombra de Harash",
                     "type": "Amuleto de Conjunto",
