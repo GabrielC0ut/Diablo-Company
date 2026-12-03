@@ -188,6 +188,9 @@ async function importBuild(entry, D, T) {
       const prefix = clean(pickGender(X.affixes[aspectKeys[0]]?.prefix, g));
       const suffix = prefix ? '' : clean(pickGender(X.affixes[aspectKeys[0]]?.suffix, g));
       const aspectLabel = (prefix || suffix || '').replace(/^(of (the )?|d[aeo]s? )/i, '');
+      // Nome do aspecto como no Códice: "Aspect of Heavenly Strength" / "Crushing Aspect"; "Aspecto da Força do Paraíso" / "Aspecto Esmagador".
+      const aPre = clean(pickGender(X.affixes[aspectKeys[0]]?.prefix, 'ms')), aSuf = clean(pickGender(X.affixes[aspectKeys[0]]?.suffix, 'ms'));
+      const aspectName = !aspectKeys.length ? '' : L === 'pt' ? 'Aspecto ' + (aSuf || aPre) : (aSuf ? 'Aspect ' + aSuf : aPre + ' Aspect');
       const affixes = [];
       // Implícitos do item base (ex.: Indestrutível).
       for (const k of def.implicits || []) { const nid = D.affixes[k]?.id; const l = nid && affixLine({ nid, values: [] }, 'implicit', L); if (l) affixes.push(l); }
@@ -219,6 +222,7 @@ async function importBuild(entry, D, T) {
         slot: wslot ? wslot[L === 'pt' ? 0 : 1] : (L === 'pt' ? slotPt : slotEn),
         base: L === 'pt' ? [typeName, RARITY[L][rarity]].join(' ') : [RARITY[L][rarity], typeName].join(' '),
         name: unique ? base : sealName || (aspectLabel || base),
+        title: unique ? base : sealName || aspectName || base,
         tip: { name: unique ? base : sealName || (L === 'pt' ? [base, prefix, suffix] : [prefix, base, suffix]).filter(Boolean).join(' '),
           type: L === 'pt' ? typeName + ' ' + rlabel : rlabel + ' ' + typeName, power: it.power ? WORD[L].power(it.power) : '',
           affixes, sockets, set: setInfo(def, L), flavor: clean(txt.flavor) }

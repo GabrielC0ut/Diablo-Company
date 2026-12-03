@@ -66,7 +66,7 @@ function titlebar(build){
 function overview(ctx){
  const {build,variant,progress,items,done,item}=ctx;
  const count=items.filter(i=>done(i.id)).length;
- const slot=i=>{const s=stateOf(progress,i);return button('select',frame(i)+'<span class="slottext"><b>'+esc(i.slot)+'</b><small class="rt r-'+esc(i.rarity||'')+'">'+esc(i.base)+'</small>'+badge(i,s)+'</span>','slot'+(i.id===item.id?' selected':'')+(pendingOnly&&s==='equipado'?' dim':''),i.id);};
+ const slot=i=>{const s=stateOf(progress,i);return button('select',frame(i)+'<span class="slottext"><b class="nm r-'+esc(i.rarity||'')+'" title="'+esc(i.title||i.slot)+'">'+esc(i.title||i.slot)+'</b><small class="rt r-'+esc(i.rarity||'')+'">'+esc(i.base)+'</small>'+badge(i,s)+'</span>','slot'+(i.id===item.id?' selected':'')+(pendingOnly&&s==='equipado'?' dim':''),i.id);};
  const tile=i=>button('select',frame(i)+(i.group==='Runas'?'<b>'+esc(i.name)+'</b>':'')+(done(i.id)?'<i class="tick">'+ico('check')+'</i>':''),'tile'+(i.id===item.id?' selected':''),i.id,' title="'+esc(i.name)+'"');
  const group=g=>items.filter(i=>i.group===g);
  return '<div class="top">'+classEmblem+'<h1>'+esc(build.name)+'</h1>'+dropdown('variant',build.variants.map(v=>[v.id,v.name]),variant.id,'variant','Variante')+
@@ -78,7 +78,7 @@ function overview(ctx){
 function listPage(title,list,ctx){
  const {progress,item}=ctx;
  return '<h2 class="pagetitle">'+title+'</h2><label class="filter"><input id="pending" type="checkbox" '+(pendingOnly?'checked':'')+'> Só pendentes</label><div class="list">'+
-  list.filter(i=>!pendingOnly||stateOf(progress,i)!=='equipado').map(i=>button('select',frame(i)+'<span class="slottext"><b>'+esc(i.slot)+'</b><small><span class="rt r-'+esc(i.rarity||'')+'">'+esc(i.base)+'</span> · '+esc(i.name)+'</small>'+badge(i,stateOf(progress,i))+'</span>','slot row'+(i.id===item.id?' selected':''),i.id)).join('')+'</div>';
+  list.filter(i=>!pendingOnly||stateOf(progress,i)!=='equipado').map(i=>button('select',frame(i)+'<span class="slottext"><b class="nm r-'+esc(i.rarity||'')+'">'+esc(i.title||i.name)+'</b><small><span class="rt r-'+esc(i.rarity||'')+'">'+esc(i.base)+'</span> · '+esc(i.slot)+'</small>'+badge(i,stateOf(progress,i))+'</span>','slot row'+(i.id===item.id?' selected':''),i.id)).join('')+'</div>';
 }
 function details(ctx){
  const {build,progress,item}=ctx, s=stateOf(progress,item), equip=item.group==='Equipamentos';
