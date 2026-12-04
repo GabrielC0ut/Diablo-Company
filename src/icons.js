@@ -8,6 +8,7 @@ const iconPaths={
  skills:'<path d="M12 2l2 7 7 3-7 3-2 7-2-7-7-3 7-3z"/>',
  paragon:'<path d="M12 2l10 10-10 10L2 12z"/><path d="M12 7l5 5-5 5-5-5z"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/>',
  warplans:'<path d="M5 22V2"/><path d="M5 3h13l-3 4.5 3 4.5H5"/><path d="M9 6l2 1.5L9 9"/>',
+ mercenary:'<path d="M5 11a7 7 0 0 1 14 0v4l-2 2v3H7v-3l-2-2z"/><path d="M9 13h2M13 13h2M12 4v5"/>',
  map:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
  settings:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/>',
  star:'<path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6-4.5-4.2 6.1-.8z"/>',
