@@ -162,7 +162,7 @@ root.onclick=e=>{
  if(a.startsWith('pg')){if(paragonAction(a,v))show();return;}
  if(/^wp(node|variant|tree|zoom)$/.test(a)){if(warPlansAction(a,v))show();return;}
  if(/^mc(node|support|variant)$/.test(a)){if(mercenaryAction(a,v))show();return;}
- if(/^mc(variant|sel)$/.test(a)){if(mechanicAction(a,v))show();return;}
+ if(/^mh(variant|sel)$/.test(a)){if(mechanicAction(a,v))show();return;}
  if(a==='guidecheck'){progress.guideChecks??=[];progress.guideChecks=progress.guideChecks.includes(v)?progress.guideChecks.filter(k=>k!==v):[...progress.guideChecks,v];save();}
  if(a==='select')selected=v;
  if(a==='guidetab')guideTab=v;
