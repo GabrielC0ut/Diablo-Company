@@ -1,0 +1,72 @@
+/* Mercenários. Blocos "Contratado"/"Reforço", nós e linhas seguem o planner Maxroll (embed.css: .mercenary_ActiveMercenary,
+   .mercenary_MercenaryButton, .mercenary_SkillButton e .d4t-node-merc-root/-skill/-passive): sprite assets/skilltree/frames.webp
+   (450 × 1750), linha assets/warplans/line.webp, retratos assets/mercenary/portraits.webp (4 × 64 px) e moldura das habilidades
+   do reforço assets/mercenary/support.webp (2 × 2). Tooltip, lista e cartões reaproveitam src/warplans.css (wp*) e src/paragon.css (pg*). */
+main:has(.mcpage){overflow:hidden!important}
+main:has(.mcpage) .guide{display:flex;flex-direction:column;flex:1;min-height:0}
+.mcpage{display:flex;flex-direction:column;flex:1;min-height:0;height:100%}
+
+.mcview{position:relative;display:flex;flex-direction:column;min-height:0;padding:14px 12px 8px;user-select:none;-webkit-user-select:none;
+ background:radial-gradient(ellipse at 50% 55%,#171513 0,#0d0c0b 70%);border:1px solid #3b2f22;border-radius:4px;box-shadow:inset 0 0 60px #000}
+
+/* contratado / reforço */
+.mcactive{display:flex;justify-content:center;gap:14px;flex:none}
+.mcblock{display:flex;flex-direction:column;align-items:center;gap:7px;padding:4px 0 8px;border-radius:6px}
+.mcblock.group{padding:4px 10px 8px;background:#15130f;border:1px solid #2c2620}
+.mcbt{font:400 12px var(--caps);letter-spacing:.14em;text-transform:uppercase;color:#9b917f}
+.mcbc{display:flex;align-items:center;gap:10px}
+.mcmerc{display:flex;flex-direction:column;align-items:center;gap:4px;width:78px;padding:7px 0 5px;border:1px solid #4a3a26;border-radius:5px;
+ background:linear-gradient(180deg,#1d1914,#110f0d);box-shadow:inset 0 0 10px #000a}
+.mcmerc b{font:400 15px var(--serif);color:var(--title);white-space:nowrap}
+.mcport{display:block;width:42px;height:42px;border:1px solid #5a4529;border-radius:4px;overflow:hidden;background:#0d0c0b}
+.mcport i{display:block;width:100%;height:100%;background:url(../assets/mercenary/portraits.webp) no-repeat;background-size:auto 100%}
+.mcport .p0{background-position:0 0}
+.mcport .p1{background-position:33.333% 0}
+.mcport .p2{background-position:66.667% 0}
+.mcport .p3{background-position:100% 0}
+.mcsb{position:relative;width:52px;height:52px;padding:0;border:0;background:url(../assets/mercenary/support.webp) -52px 0/104px 104px no-repeat;cursor:pointer}
+.mcsb.trigger{background-position-y:-52px}
+.mcsb.empty{background-position-x:0;cursor:default}
+.mcsb .ic{position:absolute;inset:12px;background:center/contain no-repeat}
+.mcsb.trigger .ic{inset:14px}
+.mcsb:hover,.mcsb.sel{filter:drop-shadow(0 0 5px #e9a54a)}
+.mcsb .chk{position:absolute;right:-4px;bottom:-4px;width:18px;height:18px;border-radius:50%;background:#1f4d1a;border:2px solid var(--ok)}
+.mcsb .chk:after{content:'';position:absolute;left:5px;top:1px;width:4px;height:8px;border:solid #bff5b6;border-width:0 2px 2px 0;transform:rotate(45deg)}
+
+/* árvore */
+.mctree{position:relative;flex:1;min-height:0;overflow:hidden;margin-top:6px}
+.mcgraph{position:absolute;left:0;top:0;transform-origin:0 0}
+.mcn{position:absolute;z-index:1;transform:translate(-50%,-50%);padding:0;border:0;background:url(../assets/skilltree/frames.webp) no-repeat;cursor:pointer}
+.mcn .ic{position:absolute;background:center/contain no-repeat;filter:brightness(50%)}
+.mcn.on .ic{filter:none}
+.mcn.root{width:132px;height:132px;background-position:0 -460px}
+.mcn.root .ic{inset:43px}
+.mcn.skill{width:100px;height:100px;background-position:0 -592px}
+.mcn.skill.on{background-position-x:-200px}
+.mcn.skill .ic{inset:22px}
+.mcn.passive{width:72px;height:72px;background-position:0 -692px}
+.mcn.passive.on{background-position-x:-144px}
+.mcn.passive .ic{inset:16px;border-radius:50%}
+.mcn:hover .ic,.mcn:focus-visible .ic{filter:brightness(1.2)}
+.mcn:focus{outline:none}
+.mcn:focus-visible,.mcn.sel{filter:drop-shadow(0 0 6px #e9a54a) drop-shadow(0 0 3px #e9a54a)}
+.mcn .chk{position:absolute;right:2px;bottom:2px;width:24px;height:24px;border-radius:50%;background:#1f4d1a;border:2px solid var(--ok);box-shadow:0 0 6px #000}
+.mcn .chk:after{content:'';position:absolute;left:7px;top:2px;width:6px;height:11px;border:solid #bff5b6;border-width:0 3px 3px 0;transform:rotate(45deg)}
+.mcl{z-index:0}
+/* canto de uma conexão em ângulo: cobre a emenda entre os dois segmentos */
+.mccorner{position:absolute;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:2px;background:#4b4741;pointer-events:none}
+.mccorner.on{background:#a31c12}
+.mccap{flex:none;margin:6px 0 0;text-align:center;font:400 15px var(--caps);letter-spacing:.04em;color:var(--title)}
+
+/* tooltip / cartão: formas do ícone do topo */
+.mctop.passive{border-radius:50%}
+.mctop.skill,.mctop:not(.passive):not(.root):not(.diamond){border-radius:6px}
+.mctop.diamond{border-radius:4px;transform:rotate(45deg) scale(.86)}
+.mctop.diamond i{transform:rotate(-45deg);border-radius:0}
+.mctop.skill i,.mctop:not(.passive):not(.root):not(.diamond) i{border-radius:4px}
+.mclabel{font-size:13px;color:#9b9384;margin:0 0 4px!important}
+.wpitem .ic.skill{border-radius:4px;border-color:#5a4529}
+.wpitem .ic.diamond{border-radius:3px;transform:rotate(45deg) scale(.85);border-color:#7a0805}
+
+/* rótulo do menu lateral */
+.side nav .nav[data-value="Mercenários"]{letter-spacing:-.01em}
