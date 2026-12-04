@@ -76,8 +76,9 @@ function overview(ctx){
   '<section class="band"><h3 class="label">Habilidades</h3><div class="skillbar">'+group('Habilidades').map(tile).join('')+'</div></section>';
 }
 function listPage(title,list,ctx){
- const {progress,item}=ctx;
- return '<h2 class="pagetitle">'+title+'</h2><label class="filter"><input id="pending" type="checkbox" '+(pendingOnly?'checked':'')+'> Só pendentes</label><div class="list">'+
+ const {progress,item,build,variant}=ctx;
+ // Troca de versão da build (Starter, Midgame…) também nas listas (Itens, Runas, Talismãs).
+ return '<div class="listhead"><h2 class="pagetitle">'+title+'</h2>'+dropdown('variant',build.variants.map(v=>[v.id,v.name]),variant.id,'variant','Variante')+'</div><label class="filter"><input id="pending" type="checkbox" '+(pendingOnly?'checked':'')+'> Só pendentes</label><div class="list">'+
   list.filter(i=>!pendingOnly||stateOf(progress,i)!=='equipado').map(i=>button('select',frame(i)+'<span class="slottext"><b class="nm r-'+esc(i.rarity||'')+'">'+esc(i.title||i.name)+'</b><small><span class="rt r-'+esc(i.rarity||'')+'">'+esc(i.base)+'</span> · '+esc(i.slot)+'</small>'+badge(i,stateOf(progress,i))+'</span>','slot row'+(i.id===item.id?' selected':''),i.id)).join('')+'</div>';
 }
 function details(ctx){
@@ -172,7 +173,11 @@ root.onclick=e=>{
  if(a==='compact'||a==='overview'){if(desk)desk.mode(a);else location.search=a==='compact'?'?mode=compact':'';return;}
  show();
 };
-root.oninput=e=>{if(e.target.id==='search'){search=e.target.value;results();}};
+root.oninput=e=>{
+ if(e.target.id==='search'){search=e.target.value;results();}
+ // Opacidade aplicada na hora, sem precisar salvar.
+ if(e.target.name==='opacity'){data.opacity=Number(e.target.value);desk?.opacity?.(data.opacity);clearTimeout(root._op);root._op=setTimeout(save,300);}
+};
 root.onchange=e=>{
  if(e.target.id==='profile'){data.profile=e.target.value;selected='';save();}
  else if(e.target.id==='variant'){data.variant=e.target.value;selected='';save();}

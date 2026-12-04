@@ -48,6 +48,7 @@ function createTray() {
 function openMain() {
   main = create(false);
   if (mainBounds) main.setBounds(mainBounds);
+  main.setOpacity(overlayOpacity);
   main.once('ready-to-show', () => { main.show(); main.focus(); });
   // Fechar (X) não encerra: o app vai para a bandeja do sistema e o Ctrl+D continua funcionando.
   main.on('close', e => {
@@ -65,7 +66,7 @@ let onTop = false, overlayOpacity = 0.95;
 function setOnTop(v) {
   onTop = v; if (!main) return;
   main.setAlwaysOnTop(v, 'screen-saver');
-  main.setOpacity(v ? overlayOpacity : 1);
+  main.setOpacity(overlayOpacity);
   main.setVisibleOnAllWorkspaces?.(v);
 }
 if (process.env.SANCTUARY_TEST) global.sanctuaryToggle = () => toggleOverlay();
@@ -116,6 +117,11 @@ else {
     ipcMain.on('mode',(_,mode)=>mode==='compact'?showCompact():showOverview());
     ipcMain.handle('status',()=>updateText);
     ipcMain.handle('version',()=>app.getVersion());
+    ipcMain.on('opacity',(_,v)=>{
+      overlayOpacity=Math.max(.45,Math.min(1,Number(v)/100||.95));
+      overlay?.setOpacity(overlayOpacity);
+      main?.setOpacity(overlayOpacity);
+    });
     let checkNow=()=>{message('Atualizações disponíveis na edição instalada.');};
     ipcMain.on('check-update',()=>checkNow());
     ipcMain.on('url',(_,url)=>{try { const u=new URL(url); if(u.protocol==='https:' && ['maxroll.gg','d4guides.gg'].includes(u.hostname)) shell.openExternal(u.href); }catch{} });
@@ -137,13 +143,13 @@ else {
     const defaults=['Ctrl+D','Ctrl+Shift+F10'];
     if(!register(prefs.keys||defaults)) register(defaults);
     overlay.setOpacity(Math.max(.45,Math.min(1,(prefs.opacity||95)/100)));
-    overlayOpacity=Math.max(.45,Math.min(1,(prefs.opacity||95)/100));
+    overlayOpacity=Math.max(.45,Math.min(1,(prefs.opacity||95)/100)); main?.setOpacity(overlayOpacity);
     overlay.on('show',()=>{if(!hasShortcuts)lock(true);});
     ipcMain.handle('prefs',(_,keys,opacity)=>{
       const old=currentKeys;
       if(!register(keys)){register(old.length?old:defaults);return false;}
       overlay.setOpacity(Math.max(.45,Math.min(1,opacity/100)));
-      overlayOpacity=Math.max(.45,Math.min(1,opacity/100)); if(onTop&&main) main.setOpacity(overlayOpacity);
+      overlayOpacity=Math.max(.45,Math.min(1,opacity/100)); main?.setOpacity(overlayOpacity);
       return true;
     });
     if(app.isPackaged && fs.existsSync(path.join(process.resourcesPath,'app-update.yml'))) {

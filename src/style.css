@@ -343,3 +343,4 @@ dialog input{display:block;margin:8px 0;width:260px}
 .slottext b.nm.r-unique{color:var(--r-unique)}.slottext b.nm.r-mythic{color:var(--r-mythic)}.slottext b.nm.r-set{color:var(--r-set)}
 .slottext b.nm.r-rare{color:var(--r-rare)}.slottext b.nm.r-magic{color:var(--r-magic)}
 .slot.row .slottext b.nm{max-width:none}
+.listhead{display:flex;align-items:center;gap:18px}
