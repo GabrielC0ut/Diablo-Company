@@ -19,7 +19,7 @@ const ROOT = path.join(__dirname, '..');
 process.chdir(ROOT);
 const CACHE = '.cache/maxroll', ICON_DIR = 'assets/maxroll', CDN = 'https://assets-ng.maxroll.gg/d4-tools';
 const REGISTRY = 'data/builds.json', TM = 'data/translations/pt.json', PENDING = 'data/translations/pendente-pt.json';
-for (const d of [CACHE, ICON_DIR, 'assets/portraits', 'data/translations', 'data/generated/skilltree', 'data/generated/paragon', 'data/generated/warplans', 'assets/warplans']) fs.mkdirSync(d, { recursive: true });
+for (const d of [CACHE, ICON_DIR, 'assets/portraits', 'data/translations', 'data/generated/skilltree', 'data/generated/paragon', 'data/generated/warplans', 'assets/warplans', 'data/generated/mechanic', 'assets/mechanic']) fs.mkdirSync(d, { recursive: true });
 
 const args = process.argv.slice(2);
 const opt = (name, def) => { const i = args.indexOf('--' + name); return i >= 0 ? args[i + 1] : def; };
@@ -315,6 +315,11 @@ async function importBuild(entry, D, T) {
     '--text', path.join(CACHE, L === 'pt' ? 'data.ptbr.json' : 'data.enus.json'), '--lang', L, '--out', 'data/generated/warplans/' + buildId + '.' + L + '.json',
     '--guide', url, '--profiles', variants.map(v => v.name).join(',')], { stdio: ['ignore', 'ignore', 'ignore'] }); };
   warPlans();
+  // mecânica da classe (perícias/arsenal do Bárbaro, fragmentos de alma do Bruxo…), por idioma
+  const mechanic = () => { for (const L of ['en', 'pt']) execFileSync(process.execPath, ['scripts/extract-mechanic.cjs', '--profile', prof, '--data', path.join(CACHE, 'data.min.json'),
+    '--text', path.join(CACHE, L === 'pt' ? 'data.ptbr.json' : 'data.enus.json'), '--lang', L, '--out', 'data/generated/mechanic/' + buildId + '.' + L + '.json',
+    '--guide', url, '--profiles', variants.map(v => v.name).join(',')], { stdio: ['ignore', 'ignore', 'ignore'] }); };
+  mechanic();
   // ícones da árvore que ainda não existem em assets/skills
   const st = JSON.parse(fs.readFileSync('data/generated/skilltree/' + buildId + '.en.json'));
   const pg = JSON.parse(fs.readFileSync('data/generated/paragon/' + buildId + '.en.json'));
@@ -331,6 +336,11 @@ async function importBuild(entry, D, T) {
     try { fs.writeFileSync(f, await get(CDN + '/images/webp/' + path.basename(f), 'buffer')); wpNew++; } catch { console.warn('Ícone dos planos de guerra indisponível', f); }
   }
   if (wpNew) warPlans();
+  let mcNew = 0;
+  for (const f of JSON.parse(fs.readFileSync('data/generated/mechanic/' + buildId + '.en.json')).missingIcons || []) {
+    try { fs.writeFileSync(f, await get(CDN + '/images/webp/' + path.basename(f), 'buffer')); mcNew++; } catch { console.warn('Ícone da mecânica indisponível', f); }
+  }
+  if (mcNew) mechanic();
   console.log('✓', build.name, '(' + planner.class + ') →', variants.map(v => v.name + ' ' + v.items.length).join(', '));
   return { id: buildId, url, name: entry.name, nameEn: entry.nameEn, hero: entry.hero, portrait: entry.portrait };
 }

@@ -18,6 +18,7 @@ function guidePage(page,ctx){
  if(page==='Árvore de habilidades')return skillTreePage(progress,ctx);
  if(page==='Paragon')return paragonPage(progress,ctx.variant.name,ctx.build.id);
  if(page==='Planos de guerra')return warPlansPage(progress,ctx);
+ if(page==='Mecânica da classe')return mechanicPage(progress,ctx);
  if(page==='Mapa do mundo')return '<h2>Mapa de Santuário</h2><section class="card"><h3 data-clock>'+bossTime()+'</h3><p>Previsão do calendário · World Boss</p>'+button('worldmap','Abrir mapa do mundo','primary action')+'</section>';
  if(page==='Planejador')return plannerPage(ctx);
  if(page==='Aspectos')return '<h2>Aspectos da build</h2>'+items.filter(i=>i.group==='Equipamentos').map(i=>'<section class="card"><h3>'+esc(i.name)+'</h3><p>'+esc(i.slot)+' · '+esc(i.origin||'Origem a confirmar')+'</p>'+check('aspect/'+i.id,'Aspecto obtido')+'</section>').join('');

@@ -208,7 +208,25 @@ const UI_EN = {
 "Nós escolhidos": "Chosen nodes",
 "Nenhum ponto nesta árvore.": "No points in this tree.",
 "Feitos": "Done",
-"Escolhido nesta variante": "Chosen in this variant"
+"Escolhido nesta variante": "Chosen in this variant",
+"Mecânica da classe": "Class mechanic",
+"Mecânica": "Class mechanic",
+"Mecânica da classe ainda não importada para esta build.": "Class mechanic not imported for this build yet.",
+"Perícia com armas": "Weapon Expertise",
+"Outras perícias": "Other expertises",
+"Sem arma neste arsenal.": "No weapon in this arsenal.",
+"Nenhuma habilidade ligada.": "No skill bound.",
+"Fragmentos de alma": "Soul Shards",
+"Escolha desta variante": "This variant's choice",
+"Sub-fragmento": "Shard Fragment",
+"Fragmento de alma": "Soul Shard",
+"Nenhum fragmento escolhido nesta variante.": "No shard chosen in this variant.",
+"Valores base: o guia soma a Potência dos demônios que vem do equipamento.": "Base values: the guide adds the demon Potency granted by gear.",
+"Sem escolhas de mecânica": "No class-mechanic choices",
+"Esta build não tem escolhas de mecânica da classe no planner Maxroll.": "This build has no class-mechanic choices in the Maxroll planner.",
+"Passe o mouse num ícone para ver o efeito. Clique para ver os detalhes ao lado.": "Hover an icon to see its effect. Click to see the details on the side.",
+"Por rank": "By rank",
+"Bônus do rank 10:": "Rank 10 bonus:"
 };
 const UI_EN_RULES = [
   [/^Baixando atualização (.*)…$/, "Downloading update $1…"],
@@ -236,5 +254,6 @@ const UI_EN_RULES = [
   [/^(.+) · ✓ Concluído$/, "$1 \u00b7 \u2713 Done"],
   [/^(.+) · ✓ Feito$/, "$1 \u00b7 \u2713 Done"],
   [/^Marcar como feito (.+)$/, "Mark as done $1"],
-  [/^Desmarcar (.+)$/, "Unmark $1"]
+  [/^Desmarcar (.+)$/, "Unmark $1"],
+  [/^Outros vínculos: (.+)$/, "Other bindings: $1"]
 ];

@@ -46,6 +46,8 @@ const NAV=[
 const WIDE=['Paragon','Árvore de habilidades','Mapa do mundo','Catálogo','Configurações','Guia'];
 NAV.splice(NAV.findIndex(n=>n[0]==='Paragon')+1,0,['Planos de guerra','Planos de guerra','warplans']);
 WIDE.push('Planos de guerra');
+NAV.splice(NAV.findIndex(n=>n[0]==='Planos de guerra')+1,0,['Mecânica da classe','Mecânica','mechanic']);
+WIDE.push('Mecânica da classe');
 // Ícone do item com os engastes por cima (gemas/runas encaixadas ou espaços vazios), como no Maxroll.
 function frame(i,cls=''){
  const socks=Array.isArray(i.sockets)&&i.sockets.length?'<span class="gsocks n'+i.sockets.length+'">'+i.sockets.map(s=>'<i class="gsock'+(s?'':' empty')+'">'+(s?'<img src="'+esc(s)+'" alt="">':'')+'</i>').join('')+'</span>':'';
@@ -156,6 +158,7 @@ root.onclick=e=>{
  if(/^st(node|var|zoom)$/.test(a)&&!skillTreeAction(a,v))return;
  if(a.startsWith('pg')){if(paragonAction(a,v))show();return;}
  if(/^wp(node|variant|tree|zoom)$/.test(a)){if(warPlansAction(a,v))show();return;}
+ if(/^mc(variant|sel)$/.test(a)){if(mechanicAction(a,v))show();return;}
  if(a==='guidecheck'){progress.guideChecks??=[];progress.guideChecks=progress.guideChecks.includes(v)?progress.guideChecks.filter(k=>k!==v):[...progress.guideChecks,v];save();}
  if(a==='select')selected=v;
  if(a==='guidetab')guideTab=v;
