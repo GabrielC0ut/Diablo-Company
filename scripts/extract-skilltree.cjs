@@ -22,7 +22,7 @@ const text = JSON.parse(fs.readFileSync(textPath, 'utf8'));
 const snap = pos[3] !== '-' && fs.existsSync(snapPath) ? JSON.parse(fs.readFileSync(snapPath, 'utf8')) : { ranks: {}, tooltips: {} };
 const planner = profileFile.data || profileFile;
 const heroClass = profileFile.class || 'Barbarian';
-const tree = game.skillTrees[heroClass];
+const tree = game.skillTrees[heroClass] || game.skillTrees[heroClass + '_NEW'] || game.skillTrees[Object.keys(game.skillTrees).find(k => k.startsWith(heroClass))];
 const rewards = game.skillTreeRewards;
 
 // The planner places nodes with a linear map of the game coordinates

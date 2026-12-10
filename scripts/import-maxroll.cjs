@@ -99,7 +99,7 @@ async function importBuild(entry, D, T) {
   const skillKeyById = {}; for (const [k, s] of Object.entries(D.skills)) if (s?.id) skillKeyById[s.id] = k;
   // Nome automático: "Whirlwind Barbarian Endgame" → "Whirlwind"; em PT usa o nome oficial da habilidade se houver ("Redemoinho").
   const ascii = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-  const nameEn = entry.nameEn || planner.name.replace(new RegExp('\\b(' + planner.class + '|Endgame|Leveling|Starter|Build|Guide)\\b', 'gi'), '').replace(/\s+/g, ' ').trim() || planner.name;
+  const nameEn = entry.nameEn || planner.name.replace(new RegExp('\\b(' + planner.class + '|Sorc|Barb|Necro|Endgame|Leveling|Starter|Build|Guide)\\b', 'gi'), '').replace(/\s+/g, ' ').trim() || planner.name;
   const skillKey = Object.keys(T.en.skills).find(k => clean(T.en.skills[k]?.name) === nameEn && k.startsWith(planner.class));
   const namePt = entry.name || (skillKey && clean(T.pt.skills[skillKey]?.name)) || nameEn;
   const heroPt = entry.hero || clean(T.pt.classes?.[classIdx]?.nameMale) || planner.class;

@@ -59,7 +59,7 @@ function render(template, vars) {
     for (const [k, v] of Object.entries(vars)) e = e.split('{' + k + '}').join(String(v));
     if (!/^[\d.+\-*/() ]+$/.test(e)) return '\u0000'; // needs live character data (e.g. PlayerHealthMax)
     // eslint-disable-next-line no-new-func
-    return fmt(Function('return (' + e + ')')(), spec);
+    try { const r = Function('return (' + e + ')')(); return Number.isFinite(r) ? fmt(r, spec) : '\u0000'; } catch { return '\u0000'; }
   }).replace(/\{(value\d?)\}/g, (a, k) => vars[k] ?? a))
     .replace(/\s*\(?\u0000\)?/g, '');
 }

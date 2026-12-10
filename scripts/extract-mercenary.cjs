@@ -102,7 +102,8 @@ for (const p of planner.profiles) {
   if (wanted ? !wanted.includes(p.name) : p.hidden) continue;
   const mc = p.mercenary;
   if (!mc || !mc.id) { variants.push({ name: p.name, hired: null }); continue; }
-  const m = merc(mc.id), chosen = (mc.tree || []).filter(id => m.nodes.some(n => n.id === id && n.t !== 'joint' && n.t !== 'root'));
+  const m = merc(mc.id), chosen = (mc.tree || []).filter(id => (m?.nodes || []).some(n => n.id === id && n.t !== 'joint' && n.t !== 'root'));
+  if (!m?.nodes) { variants.push({ name: p.name, hired: null }); continue; }
   const v = { name: p.name, hired: mc.id, tree: chosen, lit: litFor(m, chosen) };
   if (mc.support) {
     const s = D.mercenaries[mc.support];

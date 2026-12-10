@@ -13,5 +13,47 @@
     "name": "Condenação",
     "nameEn": "Doom",
     "hero": "Bruxo"
+  },
+  {
+    "id": "mago-ball-lightning-sorc",
+    "url": "https://maxroll.gg/d4/build-guides/ball-lightning-sorcerer-guide",
+    "name": "Bola de Eletricidade",
+    "nameEn": "Ball Lightning",
+    "hero": "Mago"
+  },
+  {
+    "id": "druida-atropelo",
+    "url": "https://maxroll.gg/d4/build-guides/trample-druid-guide",
+    "name": "Atropelo",
+    "nameEn": "Trample",
+    "hero": "Druida"
+  },
+  {
+    "id": "renegado-danca-das-facas",
+    "url": "https://maxroll.gg/d4/build-guides/dance-of-knives-rogue-guide",
+    "name": "Dança das Facas",
+    "nameEn": "Dance of Knives",
+    "hero": "Renegado"
+  },
+  {
+    "id": "mago-meteor-sorc",
+    "url": "https://maxroll.gg/d4/build-guides/meteor-sorcerer-guide",
+    "name": "Meteoro",
+    "nameEn": "Meteor",
+    "hero": "Mago"
+  },
+  {
+    "id": "renegado-turbilhao",
+    "url": "https://maxroll.gg/d4/build-guides/flurry-rogue-guide",
+    "name": "Turbilhão",
+    "nameEn": "Flurry",
+    "hero": "Renegado"
+  },
+  {
+    "id": "paladino-investida-com-escudo",
+    "url": "https://maxroll.gg/d4/build-guides/shield-charge-paladin-guide",
+    "name": "Investida com Escudo",
+    "nameEn": "Shield Charge",
+    "hero": "Paladino"
   }
 ]

@@ -103,7 +103,7 @@ function details(ctx){
  const source=item.source?card('link','gold','Fonte confirmada','<p>Abrir a página de referência deste item.</p>','url',item.source):card('question','muted','Fonte a confirmar','<p>A fonte exata '+(equip?'deste aspecto':'deste item')+' ainda não foi confirmada.</p>','','',false);
  const pinned=progress.pin===item.id;
  return '<aside class="detail"><div class="dhead">'+frame(item,'big')+'<div class="dtitle r-'+esc(item.rarity||'')+'"><h2>'+esc(item.group==='Runas'?item.name:item.slot)+'</h2><p>'+esc(equip?item.base:item.group==='Runas'?'Runa':item.name)+'</p></div>'+badge(item,s).replace('class="status','class="status pill')+'</div>'+
-  card('checkcircle','ok',equip?'Sua peça':'Seu progresso','<p>'+esc(item.base)+(equip?' · '+esc(/Único|Mítico|Unique|Mythic/.test(item.base)||/^aspec/i.test(item.name)?item.name:'Aspecto '+item.name):'')+'</p>'+seg,'','',false)+
+  card('checkcircle','ok',equip?'Sua peça':'Seu progresso','<p>'+esc(item.base)+(equip?' · '+esc(/Único|Mítico|Unique|Mythic/.test(item.base)||/^aspec/i.test(item.name)?item.name:(item.aspectName||'Aspecto '+item.name)):'')+'</p>'+seg,'','',false)+
   card('target','gold','Objetivo da build',(goal.startsWith('<ul')?goal:'<p>'+goal+'</p>'),'url',build.guide)+aspect+where+source+
   button('pin',ico('layers','cardico muted')+'<h3>Fixar no overlay</h3><span class="switch'+(pinned?' on':'')+'" role="switch" aria-checked="'+pinned+'"></span>','dcard toggle',item.id)+
   '<div class="dlinks">'+button('compact',ico('overlay')+'Abrir overlay compacto','dlink')+button('url',ico('link')+'Guia no Maxroll','dlink',build.guide)+'</div></aside>';

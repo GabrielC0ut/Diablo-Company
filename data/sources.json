@@ -135,7 +135,7 @@
    "talisman": true
   },
   "Fists of Fate": {
-   "rarity": "unique",
+   "rarity": "mythic",
    "maxroll": [
     {
      "section": "NON-BOSS UNIQUES",
@@ -313,6 +313,770 @@
    "where": {},
    "d4g": null,
    "talisman": false
+  },
+  "Insatiable Fury": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "ANDARIEL",
+     "group": "Druid"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Andariel",
+    "map": "Hanged Man&#039;s Hall",
+    "url": "https://d4guides.gg/en/database/items/insatiable-fury"
+   }
+  },
+  "Ifeh's Dire Totem": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "HARBINGER OF HATRED",
+     "group": "Druid"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Harbinger",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/ifehs-dire-totem"
+   }
+  },
+  "Berú of the Red Wolf Moon": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Linta of the Red Wolf Moon": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Dark Howl": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "URIVAR",
+     "group": "Druid"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Urivar",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/dark-howl"
+   }
+  },
+  "Temerity": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "HARBINGER OF HATRED",
+     "group": "Multiple Classes"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Harbinger",
+    "map": "Harbinger&#039;s Den",
+    "url": "https://d4guides.gg/en/database/items/temerity"
+   }
+  },
+  "Malefic Crescent": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "THE BEAST IN THE ICE",
+     "group": "Druid"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Beast in Ice",
+    "map": "Glacial Fissure",
+    "url": "https://d4guides.gg/en/database/items/malefic-crescent"
+   }
+  },
+  "Fer of the Old Mountain": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Fer of the Red Wolf Moon": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Berú of the Old Mountain": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "The Furnace": {
+   "rarity": "unique",
+   "talisman": true,
+   "maxroll": [
+    {
+     "section": "NEW SEASON 15 UNIQUES",
+     "group": "Common items (~15% drop rate)"
+    }
+   ],
+   "where": {},
+   "d4g": null
+  },
+  "Mlor of the Old Mountain": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Linta of the Old Mountain": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Crown of Lucion": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "ASTAROTH",
+     "group": "Multiple Classes"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Astaroth",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/crown-of-lucion"
+   }
+  },
+  "The Basilisk": {
+   "rarity": "mythic",
+   "talisman": true,
+   "maxroll": [
+    {
+     "section": "GRIGOIRE, THE GALVANIC SAINT",
+     "group": "Druid"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Grigoire",
+    "map": "Hall of the Penitent",
+    "url": "https://d4guides.gg/en/database/items/the-basilisk"
+   }
+  },
+  "Fer of the Den Mother": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Phoba of the Den Mother": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Might of the Ursine": {
+   "rarity": "mythic",
+   "talisman": true,
+   "maxroll": [
+    {
+     "section": "HARBINGER OF HATRED",
+     "group": "Druid"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Harbinger",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/might-of-the-ursine"
+   }
+  },
+  "Mlor of the Red Wolf Moon": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Fer of Wild Lightning": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Mlor of Wild Lightning": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Godslayer Crown": {
+   "rarity": "mythic",
+   "talisman": true,
+   "maxroll": [
+    {
+     "section": "ANDARIEL",
+     "group": "Multiple Classes"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Andariel",
+    "map": "Hanged Man&#039;s Hall",
+    "url": "https://d4guides.gg/en/database/items/godslayer-crown"
+   }
+  },
+  "Raiment of the Infinite": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "BARTUC",
+     "group": "Sorcerer"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Bartuc",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/raiment-of-the-infinite"
+   }
+  },
+  "Esu's Heirloom": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "ASTAROTH",
+     "group": "Sorcerer"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Astaroth",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/esus-heirloom"
+   }
+  },
+  "Strike of Stormhorn": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "GRIGOIRE, THE GALVANIC SAINT",
+     "group": "Sorcerer"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Grigoire",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/strike-of-stormhorn"
+   }
+  },
+  "Orsivane": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "ANDARIEL",
+     "group": "Sorcerer"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Andariel",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/orsivane"
+   }
+  },
+  "Banished Lord's Talisman": {
+   "rarity": "mythic",
+   "talisman": true,
+   "maxroll": [
+    {
+     "section": "NON-BOSS UNIQUES",
+     "group": ""
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "General Unique Pool",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/banished-lords-talisman"
+   }
+  },
+  "Fer of the Threefold": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Mlor of the Threefold": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Phoba of the Threefold": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Linta of the Threefold": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Berú of the Threefold": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Starfall Coronet": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "THE BEAST IN THE ICE",
+     "group": "Sorcerer"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Beast in Ice",
+    "map": "Glacial Fissure",
+    "url": "https://d4guides.gg/en/database/items/starfall-coronet"
+   }
+  },
+  "Berú of the Cauldron": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Fer of the Cauldron": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Linta of the Cauldron": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Phoba of Radiant Fire": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Fer of Radiant Fire": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Mantle of the Grey": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "HARBINGER OF HATRED",
+     "group": "Paladin"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Harbinger",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/mantle-of-the-grey"
+   }
+  },
+  "Herald of Zakarum": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "ASTAROTH",
+     "group": "Paladin"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Astaroth",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/herald-of-zakarum"
+   }
+  },
+  "Razorplate": {
+   "rarity": "mythic",
+   "talisman": true,
+   "maxroll": [
+    {
+     "section": "DURIEL, KING OF MAGGOTS",
+     "group": "Multiple Classes"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Duriel",
+    "map": "Gaping Crevasse",
+    "url": "https://d4guides.gg/en/database/items/razorplate"
+   }
+  },
+  "Berú of Iron Conviction": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Mlor of Radiant Fire": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Linta of Iron Conviction": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Berú of Radiant Fire": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Phoba of Righteous Will": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Linta of Righteous Will": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Berú of Spellbound Steel": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Mlor of Spellbound Steel": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Linta of Spellbound Steel": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Cowl of the Nameless": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "THE BUTCHER",
+     "group": "Rogue"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Butcher",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/cowl-of-the-nameless"
+   }
+  },
+  "Shrouded Gift": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "HARBINGER OF HATRED",
+     "group": "Rogue"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Harbinger",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/shrouded-gift"
+   }
+  },
+  "Asheara's Khanjar": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "ASTAROTH",
+     "group": "Rogue"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Astaroth",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/ashearas-khanjar"
+   }
+  },
+  "Etna's Lost Dagger": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "HARBINGER OF HATRED",
+     "group": "Rogue"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Harbinger",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/etnas-lost-dagger"
+   }
+  },
+  "Berú of the Sightless": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Phoba of Spellbound Steel": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Sea Lord's Fine Gloves": {
+   "rarity": "mythic",
+   "talisman": true,
+   "maxroll": [
+    {
+     "section": "DURIEL, KING OF MAGGOTS",
+     "group": "Rogue"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Duriel",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/sea-lords-fine-gloves"
+   }
+  },
+  "Fer of the Sightless": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Fist of the Iron Rose": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "THE BUTCHER",
+     "group": "Rogue"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Butcher",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/fist-of-the-iron-rose"
+   }
+  },
+  "Rustbitten Dirk": {
+   "rarity": "mythic",
+   "talisman": true,
+   "maxroll": [
+    {
+     "section": "NON-BOSS UNIQUES",
+     "group": ""
+    }
+   ],
+   "where": {},
+   "d4g": null
+  },
+  "Blood-Mad Idol": {
+   "rarity": "mythic",
+   "talisman": true,
+   "maxroll": [
+    {
+     "section": "NON-BOSS UNIQUES",
+     "group": ""
+    }
+   ],
+   "where": {},
+   "d4g": null
+  },
+  "Seal of the Golden Epiphany": {
+   "rarity": "mythic",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Phoba of the Blurring Blade": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Berú of the Blurring Blade": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Deathmask of Nirmitruq": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "ANDARIEL",
+     "group": "Rogue"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Andariel",
+    "map": "Hanged Man&#039;s Hall",
+    "url": "https://d4guides.gg/en/database/items/deathmask-of-nirmitruq"
+   }
+  },
+  "Assassin's Stride": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "ANDARIEL",
+     "group": "Rogue"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Andariel",
+    "map": "Glacial Fissure",
+    "url": "https://d4guides.gg/en/database/items/assassins-stride"
+   }
+  },
+  "Linta of the Blurring Blade": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Fer of the Blurring Blade": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Mlor of the Blurring Blade": {
+   "rarity": "set",
+   "talisman": true,
+   "maxroll": [],
+   "where": {},
+   "d4g": null
+  },
+  "Condemnation": {
+   "rarity": "mythic",
+   "talisman": false,
+   "maxroll": [
+    {
+     "section": "DURIEL, KING OF MAGGOTS",
+     "group": "Rogue"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Duriel",
+    "map": "Gaping Crevasse",
+    "url": "https://d4guides.gg/en/database/items/condemnation"
+   }
+  },
+  "Signet of Pelghain": {
+   "rarity": "mythic",
+   "talisman": true,
+   "maxroll": [
+    {
+     "section": "THE BEAST IN THE ICE",
+     "group": "Multiple Classes"
+    }
+   ],
+   "where": {},
+   "d4g": {
+    "drops": "Beast in Ice",
+    "map": "",
+    "url": "https://d4guides.gg/en/database/items/signet-of-pelghain"
+   }
   }
  },
  "aspects": {
@@ -449,9 +1213,335 @@
    "dungeon": "",
    "salvage": true,
    "url": "https://d4guides.gg/en/database/aspects/bane-link"
+  },
+  "Debilitating Toxins": {
+   "how": "Salvage a Legendary item with Aspect of Debilitating Toxins to unlock Salvage a Legendary item with Aspect of Debilitating Toxins",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/debilitating-toxins"
+  },
+  "Juggernaut's": {
+   "how": "Salvage a Legendary item with Juggernaut's Aspect to unlock Salvage a Legendary item with Juggernaut's Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/juggernauts"
+  },
+  "Overcharged": {
+   "how": "Salvage a Legendary item with Overcharged Aspect to unlock Salvage a Legendary item with Overcharged Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/overcharged"
+  },
+  "Archdruid's": {
+   "how": "Unlocked by completing Endless Gates in Hawezar OR salvaging a Legendary item with Archdruid's Aspect Salvage a Legendary item with Archdruid's Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/archdruids"
+  },
+  "Conceited": {
+   "how": "Salvage a Legendary item with Conceited Aspect to unlock Salvage a Legendary item with Conceited Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/conceited"
+  },
+  "Envenomed": {
+   "how": "Unlocked by completing Forbidden City in Fractured Peaks OR salvaging a Legendary item with Envenomed Aspect Salvage a Legendary item with Envenomed Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/envenomed"
+  },
+  "Corpse Legacy": null,
+  "Glynn's Anvil": {
+   "how": "Salvage a Legendary item with Aspect of Glynn's Anvil to unlock Salvage a Legendary item with Aspect of Glynn's Anvil",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/glynns-anvil"
+  },
+  "Changeling's Debt": {
+   "how": "Unlocked by completing Conclave in Kehjistan OR salvaging a Legendary item with Aspect of the Changeling's Debt Salvage a Legendary item with Aspect of the Changeling's Debt",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/changelings-debt"
+  },
+  "Concentration": {
+   "how": "Salvage a Legendary item with Aspect of Concentration to unlock Salvage a Legendary item with Aspect of Concentration",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/concentration"
+  },
+  "Arcane Ward": {
+   "how": "Salvage a Legendary item with Aspect of Arcane Ward to unlock Salvage a Legendary item with Aspect of Arcane Ward",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/arcane-ward"
+  },
+  "Mage-Lord's": {
+   "how": "Salvage a Legendary item with Mage-Lord's Aspect to unlock Salvage a Legendary item with Mage-Lord's Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/mage-lords"
+  },
+  "Shredding Blades": {
+   "how": "Salvage a Legendary item with Aspect of Shredding Blades to unlock Salvage a Legendary item with Aspect of Shredding Blades",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/shredding-blades"
+  },
+  "Storm Splitter's": {
+   "how": "Salvage a Legendary item with Storm Splitter's Aspect to unlock Salvage a Legendary item with Storm Splitter's Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/storm-splitters"
+  },
+  "Lingering": {
+   "how": "Salvage a Legendary item with Lingering Aspect to unlock Salvage a Legendary item with Lingering Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/lingering"
+  },
+  "Prodigy's": {
+   "how": "Unlocked by completing Witchwater in Hawezar OR salvaging a Legendary item with Prodigy's Aspect Salvage a Legendary item with Prodigy's Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/prodigys"
+  },
+  "Elemental Acuity": {
+   "how": "Salvage a Legendary item with Aspect of Elemental Acuity to unlock Salvage a Legendary item with Aspect of Elemental Acuity",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/elemental-acuity"
+  },
+  "Duelist's": {
+   "how": "Salvage a Legendary item with Duelist's Aspect to unlock Salvage a Legendary item with Duelist's Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/duelists"
+  },
+  "Rumbling Aim": null,
+  "Inner Calm": {
+   "how": "Unlocked by completing Raethwind Wilds in Scosglen OR salvaging a Legendary item with Aspect of Inner Calm Salvage a Legendary item with Aspect of Inner Calm",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/inner-calm"
+  },
+  "Arrogance": {
+   "how": "Salvage a Legendary item with Aspect of Arrogance to unlock Salvage a Legendary item with Aspect of Arrogance",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/arrogance"
+  },
+  "Combustion": {
+   "how": "Salvage a Legendary item with Aspect of Combustion to unlock Salvage a Legendary item with Aspect of Combustion",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/combustion"
+  },
+  "Scornful": {
+   "how": "Salvage a Legendary item with Scornful Aspect to unlock Salvage a Legendary item with Scornful Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/scornful"
+  },
+  "Blasting": {
+   "how": "Salvage a Legendary item with Blasting Aspect to unlock Salvage a Legendary item with Blasting Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/blasting"
+  },
+  "Searing Impact": {
+   "how": "Salvage a Legendary item with Aspect of Searing Impact to unlock Salvage a Legendary item with Aspect of Searing Impact",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/searing-impact"
+  },
+  "Empyrian Inception": null,
+  "Armageddon": {
+   "how": "Salvage a Legendary item with Aspect of Armageddon to unlock Salvage a Legendary item with Aspect of Armageddon",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/armageddon"
+  },
+  "Defiant Omen": null,
+  "Excellence": {
+   "how": "Salvage a Legendary item with Aspect of Excellence to unlock Salvage a Legendary item with Aspect of Excellence",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/excellence"
+  },
+  "Virtuous": {
+   "how": "Salvage a Legendary item with Virtuous Aspect to unlock Salvage a Legendary item with Virtuous Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/virtuous"
+  },
+  "Spiked Armor": {
+   "how": "Salvage a Legendary item with Aspect of Spiked Armor to unlock Salvage a Legendary item with Aspect of Spiked Armor",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/spiked-armor"
+  },
+  "Sticker-thought": {
+   "how": "Salvage a Legendary item with Sticker-thought Aspect to unlock Salvage a Legendary item with Sticker-thought Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/sticker-thought"
+  },
+  "Juggernaut's Covenant": {
+   "how": "Salvage a Legendary item with Aspect of the Juggernaut's Covenant to unlock Salvage a Legendary item with Aspect of the Juggernaut's Covenant",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/juggernauts-covenant"
+  },
+  "Lapa's Scripture": {
+   "how": "Salvage a Legendary item with Aspect of Lapa's Scripture to unlock Salvage a Legendary item with Aspect of Lapa's Scripture",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/lapas-scripture"
+  },
+  "Redirected Force": {
+   "how": "Salvage a Legendary item with Aspect of Redirected Force to unlock Salvage a Legendary item with Aspect of Redirected Force",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/redirected-force"
+  },
+  "Chastisement": {
+   "how": "Salvage a Legendary item with Aspect of Chastisement to unlock Salvage a Legendary item with Aspect of Chastisement",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/chastisement"
+  },
+  "Cruel Favor": null,
+  "Holy Cadence": {
+   "how": "Salvage a Legendary item with Aspect of Holy Cadence to unlock Salvage a Legendary item with Aspect of Holy Cadence",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/holy-cadence"
+  },
+  "Mending Obscurity": {
+   "how": "Salvage a Legendary item with Aspect of Mending Obscurity to unlock Salvage a Legendary item with Aspect of Mending Obscurity",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/mending-obscurity"
+  },
+  "Imitated Imbuement": {
+   "how": "Salvage a Legendary item with Aspect of Imitated Imbuement to unlock Salvage a Legendary item with Aspect of Imitated Imbuement",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/imitated-imbuement"
+  },
+  "Disobedience": {
+   "how": "Salvage a Legendary item with Aspect of Disobedience to unlock Salvage a Legendary item with Aspect of Disobedience",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/disobedience"
+  },
+  "Accursed Touch": {
+   "how": "Salvage a Legendary item with Aspect of Accursed Touch to unlock Salvage a Legendary item with Aspect of Accursed Touch",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/accursed-touch"
+  },
+  "Orange Herald": {
+   "how": "Salvage a Legendary item with Aspect of the Orange Herald to unlock Salvage a Legendary item with Aspect of the Orange Herald",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/orange-herald"
+  },
+  "Alchemical Advantage": {
+   "how": "Salvage a Legendary item with Aspect of Alchemical Advantage to unlock Salvage a Legendary item with Aspect of Alchemical Advantage",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/alchemical-advantage"
+  },
+  "Malice": {
+   "how": "Salvage a Legendary item with Aspect of Malice to unlock Salvage a Legendary item with Aspect of Malice",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/malice"
+  },
+  "Neurotoxic": {
+   "how": "Salvage a Legendary item with Neurotoxic Aspect to unlock Salvage a Legendary item with Neurotoxic Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/neurotoxic"
+  },
+  "Teeming Strike": null,
+  "Writhing": {
+   "how": "Salvage a Legendary item with Writhing Aspect to unlock Salvage a Legendary item with Writhing Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/writhing"
+  },
+  "Cheat's": {
+   "how": "Unlocked by completing Luban's Rest in Scosglen OR salvaging a Legendary item with Cheat's Aspect Salvage a Legendary item with Cheat's Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/cheats"
+  },
+  "Siphoning Strikes": {
+   "how": "Salvage a Legendary item with Aspect of Siphoning Strikes to unlock Salvage a Legendary item with Aspect of Siphoning Strikes",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/siphoning-strikes"
+  },
+  "Galvanized Slasher's ": {
+   "how": "Salvage a Legendary item with Galvanized Slasher's Aspect to unlock Salvage a Legendary item with Galvanized Slasher's Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/galvanized-slashers"
+  },
+  "Toxic Alchemist's": {
+   "how": "Salvage a Legendary item with Toxic Alchemist's Aspect to unlock Salvage a Legendary item with Toxic Alchemist's Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/toxic-alchemists"
+  },
+  "Prism Inception": null,
+  "Breakneck Bandit's": {
+   "how": "Salvage a Legendary item with Breakneck Bandit's Aspect to unlock Salvage a Legendary item with Breakneck Bandit's Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/breakneck-bandits"
+  },
+  "Encased": {
+   "how": "Salvage a Legendary item with Encased Aspect to unlock Salvage a Legendary item with Encased Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/encased"
+  },
+  "Encircling Blades": {
+   "how": "Unlocked by completing Forsaken Quarry in Fractured Peaks OR salvaging a Legendary item with Aspect of Encircling Blades Salvage a Legendary item with Aspect of Encircling Blades",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/encircling-blades"
+  },
+  "Frozen Memories": {
+   "how": "Salvage a Legendary item with Aspect of Frozen Memories to unlock Salvage a Legendary item with Aspect of Frozen Memories",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/frozen-memories"
+  },
+  "Hearthless Dawn": null,
+  "Biting Cold": {
+   "how": "Salvage a Legendary item with Aspect of Biting Cold to unlock Salvage a Legendary item with Aspect of Biting Cold",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/biting-cold"
+  },
+  "Shivering": {
+   "how": "Salvage a Legendary item with Shivering Aspect to unlock Salvage a Legendary item with Shivering Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/shivering"
+  },
+  "Vanquishing": {
+   "how": "Unlocked by completing Sunken Library in Kehjistan OR salvaging a Legendary item with Vanquishing Aspect Salvage a Legendary item with Vanquishing Aspect",
+   "dungeon": "",
+   "salvage": true,
+   "url": "https://d4guides.gg/en/database/aspects/vanquishing"
   }
  },
- "updated": "2026-12-03",
+ "updated": "2026-12-10",
  "sources": [
   "https://maxroll.gg/d4/resources/boss-loot-table-cheat-sheet",
   "https://d4guides.gg/en/database/"
