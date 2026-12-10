@@ -70,7 +70,7 @@ function titlebar(build){
 function overview(ctx){
  const {build,variant,progress,items,done,item}=ctx;
  const count=items.filter(i=>done(i.id)).length;
- const slot=i=>{const s=stateOf(progress,i);return button('select',frame(i)+'<span class="slottext"><b class="nm r-'+esc(i.rarity||'')+'" title="'+esc(i.title||i.slot)+'">'+esc(i.title||i.slot)+'</b><small class="rt r-'+esc(i.rarity||'')+'">'+esc(i.base)+'</small>'+badge(i,s)+'</span>','slot'+(i.id===item.id?' selected':'')+(pendingOnly&&s==='equipado'?' dim':''),i.id);};
+ const slot=i=>{const s=stateOf(progress,i);return button('select',frame(i)+'<span class="slottext"><b class="nm r-'+esc(i.rarity||'')+'" title="'+esc(i.title||i.slot)+'">'+esc(i.title||i.slot)+'</b><small class="rt r-'+esc(i.rarity||'')+'">'+esc(i.base)+((i.tip?.affixes||[]).some(a=>a.kind==='horadric')?' <i class="horbadge" title="Afixo horádrico">◈ Horádrico</i>':'')+'</small>'+badge(i,s)+'</span>','slot'+(i.id===item.id?' selected':'')+(pendingOnly&&s==='equipado'?' dim':''),i.id);};
  const tile=i=>button('select',frame(i)+(i.group==='Runas'?'<b>'+esc(i.name)+'</b>':'')+(done(i.id)?'<i class="tick">'+ico('check')+'</i>':''),'tile'+(i.id===item.id?' selected':''),i.id,' title="'+esc(i.name)+'"');
  const group=g=>items.filter(i=>i.group===g);
  return '<div class="top">'+classEmblem+'<h1>'+esc(build.name)+'</h1>'+dropdown('variant',build.variants.map(v=>[v.id,v.name]),variant.id,'variant','Variante')+
@@ -96,6 +96,9 @@ function details(ctx){
  const goal=stats.length?'<ul class="goal">'+stats.map(a=>'<li class="'+(a.kind||'')+(a.greater?' greater':'')+'">'+fmt(a.text)+'</li>').join('')+'</ul>'
   :equip?esc(item.base)+'. Atributos a conferir no guia da build.':item.group==='Runas'?'Engastar a runa '+esc(item.name)+' conforme o guia da build.':'Colocar esta habilidade na barra conforme o guia da build.';
  const aspectText=(item.tip?.affixes||[]).filter(a=>a.kind==='aspect').map(a=>fmt(a.text)).join('<br>');
+ // Mecânica da temporada: afixo horádrico (bônus que vale com o conjunto ativo no Selo).
+ const hor=(item.tip?.affixes||[]).filter(a=>a.kind==='horadric');
+ const horadric=hor.length?'<section class="dcard horcard">'+ico('aspects','cardico set')+'<div class="cardbody"><h3>Afixo horádrico</h3>'+hor.map(a=>{const [set,...rest]=a.text.split('\n');return '<p class="horset">'+fmt(set.replace(/:$/,''))+'</p><p>'+fmt(rest.join(' ')||set)+'</p>';}).join('')+'<p class="muted small">Ativo quando o conjunto correspondente está ativo no Selo (Talismãs).</p></div></section>':'';
  const aspectId='aspect/'+item.id, aspectDone=progress.guideChecks?.includes(aspectId);
  const aspect=equip?button('guidecheck',ico('flame','cardico fire')+'<div class="cardbody"><h3>'+(/Único|Mítico/.test(item.base)?(aspectDone?'Poder único obtido':'Poder único'):(aspectDone?'Aspecto obtido':'Aspecto pendente'))+'</h3><div class="aspect"><span class="frame small">'+ico('aspects')+'</span><div><b>'+esc(item.name)+'</b><p>'+(aspectText||(aspectDone?'Marcado como obtido. Clique para desmarcar.':'Clique quando tiver o aspecto no Códice ou numa peça.'))+'</p></div></div></div>'+ico(aspectDone?'check':'chevron','chev'),'dcard',aspectId):'';
  const chips=item.origin?'<p>'+esc(item.origin)+'</p>':'<div class="chips"><span class="chip">'+ico('dungeon')+'Origem ainda não cadastrada</span></div>';
@@ -104,7 +107,7 @@ function details(ctx){
  const pinned=progress.pin===item.id;
  return '<aside class="detail"><div class="dhead">'+frame(item,'big')+'<div class="dtitle r-'+esc(item.rarity||'')+'"><h2>'+esc(item.group==='Runas'?item.name:item.slot)+'</h2><p>'+esc(equip?item.base:item.group==='Runas'?'Runa':item.name)+'</p></div>'+badge(item,s).replace('class="status','class="status pill')+'</div>'+
   card('checkcircle','ok',equip?'Sua peça':'Seu progresso','<p>'+esc(item.base)+(equip?' · '+esc(/Único|Mítico|Unique|Mythic/.test(item.base)||/^aspec/i.test(item.name)?item.name:(item.aspectName||'Aspecto '+item.name)):'')+'</p>'+seg,'','',false)+
-  card('target','gold','Objetivo da build',(goal.startsWith('<ul')?goal:'<p>'+goal+'</p>'),'url',build.guide)+aspect+where+source+
+  card('target','gold','Objetivo da build',(goal.startsWith('<ul')?goal:'<p>'+goal+'</p>'),'url',build.guide)+aspect+horadric+where+source+
   button('pin',ico('layers','cardico muted')+'<h3>Fixar no overlay</h3><span class="switch'+(pinned?' on':'')+'" role="switch" aria-checked="'+pinned+'"></span>','dcard toggle',item.id)+
   '<div class="dlinks">'+button('compact',ico('overlay')+'Abrir overlay compacto','dlink')+button('url',ico('link')+'Guia no Maxroll','dlink',build.guide)+'</div></aside>';
 }
@@ -222,7 +225,7 @@ const runeSrc=r=>r.includes('/')?r:'assets/'+r+'.webp';
 function tipHtml(i){
  const t=i.tip;
  if(!t)return '<h4>'+esc(i.slot)+'</h4><p class="tip-type">'+esc(i.base)+'</p><hr><p class="tip-aspect">'+(i.group==='Equipamentos'?esc(/^aspecto/i.test(i.name)?i.name:'Aspecto: '+i.name):esc(i.name))+'</p><p class="tip-muted">Atributos ainda não cadastrados para esta peça.</p>';
- const mark={cube:'<i class="mk cube">◈</i>',implicit:'<i class="mk dot">◇</i>',horadric:'<i class="mk cube">◈</i>',skill:'<i class="mk dot">·</i>',tempered:'<i class="mk anvil"><svg viewBox="0 0 24 14"><path d="M0 2h18l6-2v3l-5 3v3h-4l2 5H7l2-5H5C2 9 0 6 0 2z"/></svg></i>',aspect:'<i class="mk star">★</i>'};
+ const mark={cube:'<i class="mk cube">◈</i>',implicit:'<i class="mk dot">◇</i>',horadric:'<i class="mk hor">◈</i>',skill:'<i class="mk dot">·</i>',tempered:'<i class="mk anvil"><svg viewBox="0 0 24 14"><path d="M0 2h18l6-2v3l-5 3v3h-4l2 5H7l2-5H5C2 9 0 6 0 2z"/></svg></i>',aspect:'<i class="mk star">★</i>'};
  return '<h4>'+esc(t.name)+'</h4><p class="tip-type">'+esc(t.type)+'</p>'+(t.power?'<p class="tip-power">'+esc(t.power)+'</p>':'')+'<hr>'+
   (t.base?'<p class="tip-base">'+esc(t.base)+'</p>':'')+
   '<ul>'+(t.affixes||[]).map(a=>'<li class="'+(a.kind||'')+(a.greater?' greater':'')+'">'+(a.greater&&!a.kind?'<i class="mk gr">✦</i>':mark[a.kind]||'<i class="mk dot">◆</i>')+'<span>'+fmt(a.text)+(a.range?' <span class="rng">'+esc(a.range)+'</span>':'')+'</span></li>').join('')+'</ul>'+

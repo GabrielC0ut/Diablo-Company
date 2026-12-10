@@ -344,3 +344,11 @@ dialog input{display:block;margin:8px 0;width:260px}
 .slottext b.nm.r-rare{color:var(--r-rare)}.slottext b.nm.r-magic{color:var(--r-magic)}
 .slot.row .slottext b.nm{max-width:none}
 .listhead{display:flex;align-items:center;gap:18px}
+/* Afixo horádrico (mecânica da temporada) */
+.cardico.set{color:var(--r-set)}
+.horcard{border-color:#2f5a2c}
+.horcard .horset{color:var(--r-set);font-weight:600;margin-bottom:2px}
+.horbadge{font-style:normal;color:var(--r-set);font-size:12px;margin-left:6px;vertical-align:middle}
+.tip li.horadric span{color:#8fe08a}
+.tip .mk.cube+span{}
+.tip .mk.hor{color:var(--r-set);font-size:13px}

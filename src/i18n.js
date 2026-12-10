@@ -50,6 +50,9 @@ new MutationObserver(list => {
 }).observe(document.documentElement, { childList: true, subtree: true });
 
 const UI_EN = {
+"◈ Horádrico": "◈ Horadric",
+"Afixo horádrico": "Horadric affix",
+"Ativo quando o conjunto correspondente está ativo no Selo (Talismãs).": "Active while the matching set is active in your Seal (Talismans).",
 "Atalho do overlay (mostra/esconde o app por cima do jogo)": "Overlay shortcut (shows/hides the app over the game)",
 "Atalho de interação (só no overlay compacto)": "Interaction shortcut (compact overlay only)",
 "Use o jogo em \"Tela cheia em janela\" (sem bordas) para o overlay aparecer por cima.": "Run the game in \"Windowed Fullscreen\" (borderless) so the overlay shows on top.",
