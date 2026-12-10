@@ -1,5 +1,13 @@
 # Importar builds do Maxroll
 
+## Jeito rápido (várias de uma vez)
+```bash
+npm run add -- https://maxroll.gg/d4/build-guides/<guia1> https://maxroll.gg/d4/build-guides/<guia2>
+npm run add -- --file links.txt
+```
+Nome, classe e id saem do próprio guia. Se um link falhar, os outros continuam e o resumo no fim mostra o que deu errado.
+
+
 ```bash
 npm run import -- <url-do-guia> --id <id-unico> --name "<Nome PT>" --nameEn "<Name EN>" --hero "<Classe PT>" [--portrait assets/<retrato>.webp]
 npm run import            # reimporta todas as builds de data/builds.json

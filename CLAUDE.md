@@ -12,11 +12,18 @@ JS/CSS puro, sem framework nem bundler. UI em português; inglês via dicionári
 ```bash
 npm test                          # valida catálogo, gera src/*-data.js, checa sintaxe/versões
 npm run import                    # reimporta todas as builds de data/builds.json (Maxroll)
-npm run import -- <url-maxroll> --id <id> --name "<Nome PT>" --nameEn "<Name>" --hero "<Classe PT>"
+npm run add -- <url1> <url2> ...    # várias builds de uma vez (nome, classe e id automáticos)
+npm run add -- --file links.txt     # um link por linha
 node scripts/import-sources.cjs [--refresh]   # "onde conseguir" (chefes/aspectos)
 ```
 - Atrás do proxy desta nuvem: prefixe `NODE_USE_ENV_PROXY=1` e `node --no-warnings`.
 - Cache de dados do jogo: `.cache/maxroll/` (data.min.json, data.enus.json, data.ptbr.json, profile-<id>.json).
+
+## Adicionar builds (pedido do usuário: "adicione estas builds: <links>")
+1. `NODE_USE_ENV_PROXY=1 npm run add -- <links>` → importa tudo, baixa ícones/retrato/fundo, gera os arquivos do app e lista o que falhou.
+2. `npm test`, commit, push (publica sozinho). Não abrir arquivos nem tirar prints, salvo erro.
+3. Notas do guia ficam em inglês até traduzir (`data/translations/pendente-pt.json` → `pt.json`). Só traduzir se o usuário pedir.
+4. Nome PT automático = nome da habilidade em PT quando existir; para outro nome: `npm run add -- <url> --name "X"` (só com 1 link).
 
 ## Publicar
 - Cada push na `main` → GitHub Actions (`.github/workflows/release.yml`) compila no Windows e substitui a release `latest` com versão `0.4.<run_number>`.
