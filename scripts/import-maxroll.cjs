@@ -83,6 +83,7 @@ const WORD = {
 };
 
 async function importBuild(entry, D, T) {
+  entry = { ...entry };
   const url = entry.url;
   const html = await get(url);
   const i = html.indexOf('window.__remixContext =');
@@ -96,7 +97,27 @@ async function importBuild(entry, D, T) {
   // Parâmetros de categoria (paramType 33) são o hash djb33 do nome da tag em minúsculas.
   const tagByHash = {}; for (const k of Object.keys(D.skillTags || {})) { let h = 0; for (const c of k.toLowerCase()) h = (h * 33 + c.charCodeAt(0)) >>> 0; tagByHash[h] = k; }
   const skillKeyById = {}; for (const [k, s] of Object.entries(D.skills)) if (s?.id) skillKeyById[s.id] = k;
-  const buildId = entry.id || planner.name.toLowerCase().replace(/[^\w]+/g, '-');
+  // Nome automático: "Whirlwind Barbarian Endgame" → "Whirlwind"; em PT usa o nome oficial da habilidade se houver ("Redemoinho").
+  const ascii = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  const nameEn = entry.nameEn || planner.name.replace(new RegExp('\\b(' + planner.class + '|Endgame|Leveling|Starter|Build|Guide)\\b', 'gi'), '').replace(/\s+/g, ' ').trim() || planner.name;
+  const skillKey = Object.keys(T.en.skills).find(k => clean(T.en.skills[k]?.name) === nameEn && k.startsWith(planner.class));
+  const namePt = entry.name || (skillKey && clean(T.pt.skills[skillKey]?.name)) || nameEn;
+  const heroPt = entry.hero || clean(T.pt.classes?.[classIdx]?.nameMale) || planner.class;
+  entry = { ...entry, name: namePt, nameEn, hero: heroPt };
+  const buildId = entry.id || ascii(heroPt + ' ' + namePt);
+
+  // fundo da árvore de habilidades da classe (bg-<classe>.webp do planner, faixa central de 2560 px)
+  const bg = 'assets/skilltree/bg-' + planner.class.toLowerCase() + '.webp';
+  if (!fs.existsSync(bg)) {
+    try {
+      const css = await get(CDN + '/static/css/embed.css');
+      const m = new RegExp('bg-' + planner.class.toLowerCase() + '\\.[0-9a-f]+\\.webp').exec(css);
+      if (m) {
+        const tmp = path.join(CACHE, m[0]); fs.writeFileSync(tmp, await get(CDN + '/static/media/' + m[0], 'buffer'));
+        execFileSync(process.platform === 'win32' ? 'python' : 'python3', ['-c', "import sys;from PIL import Image;im=Image.open(sys.argv[1]);W,H=im.size;im=im.crop(((W-2560)//2,0,(W+2560)//2,H)) if W>2560 else im;im.resize((2560,5120)).save(sys.argv[2],'WEBP',quality=80)", tmp, bg]);
+      }
+    } catch { console.warn('Fundo da árvore não baixado para', planner.class); }
+  }
 
   // retrato: o informado, ou a arte da classe usada pelo planner do Maxroll
   let portrait = entry.portrait;
@@ -360,16 +381,20 @@ async function importBuild(entry, D, T) {
   const D = await cached('data.min.json', CDN + '/game/data.min.json');
   const T = { en: await cached('data.enus.json', CDN + '/game/data.enus.json'), pt: await cached('data.ptbr.json', CDN + '/game/data.ptbr.json') };
   const registry = readJson(REGISTRY, []);
-  const url = args.find(a => a.startsWith('http'));
+  // Várias de uma vez: links como argumentos e/ou --file arquivo.txt (um link por linha).
+  const urls = [...args.filter(a => a.startsWith('http')), ...(opt('file') ? fs.readFileSync(opt('file'), 'utf8').split(/\s+/).filter(u => u.startsWith('http')) : [])];
   let list = registry;
-  if (url) {
-    const entry = { ...(registry.find(r => r.url === url || r.id === opt('id')) || {}), url };
-    for (const k of ['id', 'name', 'nameEn', 'hero', 'portrait']) if (opt(k)) entry[k] = opt(k);
-    list = [entry];
-  }
+  if (urls.length) list = urls.map(url => {
+    const entry = { ...(registry.find(r => r.url === url) || {}), url };
+    if (urls.length === 1) for (const k of ['id', 'name', 'nameEn', 'hero', 'portrait']) if (opt(k)) entry[k] = opt(k);
+    return entry;
+  });
   if (!list.length) { console.error('Nenhuma build: informe a URL do guia do Maxroll.'); process.exit(1); }
+  const ok = [], failed = [];
   for (const entry of list) {
-    const saved = await importBuild(entry, D, T);
+    let saved;
+    try { saved = await importBuild(entry, D, T); ok.push(saved.name || saved.id); }
+    catch (e) { failed.push(entry.url + ' → ' + e.message); console.warn('✗', entry.url, e.message); continue; }
     const k = registry.findIndex(r => r.id === saved.id || r.url === saved.url);
     const clean = Object.fromEntries(Object.entries(saved).filter(([, v]) => v));
     if (k >= 0) registry[k] = clean; else registry.push(clean);
@@ -383,4 +408,8 @@ async function importBuild(entry, D, T) {
   }
   const pend = Object.keys(readJson(PENDING, {})).length;
   if (pend) console.log('Notas sem tradução PT:', pend, '→', PENDING);
+  console.log('\nImportadas:', ok.length, ok.join(', '));
+  if (failed.length) { console.log('Falharam:', failed.length); failed.forEach(f => console.log('  ' + f)); process.exitCode = 1; }
+  // Gera os arquivos do app e valida.
+  try { execFileSync(process.execPath, ['scripts/catalog.cjs'], { stdio: 'inherit' }); } catch { process.exitCode = 1; }
 })().catch(e => { console.error(e.message); process.exit(1); });
